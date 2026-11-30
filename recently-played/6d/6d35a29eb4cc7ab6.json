@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "6d35a29eb4cc7ab6",
-  "updated_at": "2026-11-30T06:33:14.963Z",
+  "updated_at": "2026-11-30T06:34:17.411Z",
   "songs": [
+    {
+      "id": "i1o1p_DD6TU",
+      "title": "Gehra Hua (From \"Dhurandhar\")",
+      "artist": "Shashwat Sachdev, Arijit Singh, Armaan Khan, Irshad Kamil",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/B1p2-JcIuomNuey91o6bvshtrtw2gr0pH1bIviJxDqNZiT9et79lCgY4-pU-6FhVNWbi9FrnOtJ35t8=w1024-h1024-p-l90-rj",
+      "duration": 363,
+      "played_at": "2026-11-30T12:04:16.433915"
+    },
     {
       "id": "DLzbk7SPxWI",
       "title": "Saamnay",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/Pjr4ttZ-KXMIj_mme1xTg_zf6_1se6Ff2FDgk1J_kIJ_BTSWeAotVrUoWPHcM3tFZVYXUVmWmogoRCsA=w1024-h1024-p-l90-rj",
       "duration": 206,
       "played_at": "2026-11-29T16:58:06.884925"
-    },
-    {
-      "id": "Whtp4awuu20",
-      "title": "🎧 Tere Naal & Tum Ho To – Mashup 💕",
-      "artist": "𝐑𝐏 𝐒𝐓𝐔𝐃𝐈𝐎 𝐃𝐑𝐊𝐑",
-      "album": "",
-      "album_art": "https://i.ytimg.com/vi/Whtp4awuu20/hq720.jpg?sqp=-oaymwEKCNUGEN8DIABIWg&rs=AMzJL3nkCGMrEhVGZDcYPbYravXTamCEeg",
-      "duration": 312,
-      "played_at": "2026-11-29T16:58:06.884935"
     }
   ]
 }
