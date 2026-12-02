@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "b206d1e93437a942",
-  "updated_at": "2026-12-02T08:00:35.117Z",
+  "updated_at": "2026-12-02T08:01:32.925Z",
   "songs": [
+    {
+      "id": "znxqvAEkpMQ",
+      "title": "AZUL",
+      "artist": "Guru Randhawa, Gurjit Gill, Lavish Dhiman",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/yLhbDGXBtNLXSHlG1KaBk-x3L_e1Ewg1a4SQp5Om4-LHMYcpYZ-NipZf7OrcjEVkL7HxF4VZ9b2Lb4fFsA=w1024-h1024-p-l90-rj",
+      "duration": 139,
+      "played_at": "2026-12-02T13:31:30.767723"
+    },
     {
       "id": "H2U0srQkFnY",
       "title": "The Beast",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/KyKnOQ8QpNiek4-0RBYSBCV8Mh-U4PYPRuadLy66CITwkVSQQUowRqFLPJTXbgZozQjTMf1Ij59SozFh=w1024-h1024-p-l90-rj",
       "duration": 285,
       "played_at": "2026-12-02T12:49:33.162883"
-    },
-    {
-      "id": "fq6bNzloXo0",
-      "title": "O Mere Khuda",
-      "artist": "Atif Aslam, Garima Jhingon, Sachin Gupta",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/8rcPUY_axCJpmXE7z1tW3ipwgiVVJBmkH05BZTbzUkQ1zYooRjIb2Zfoqj9_hdQPIp0wuV3NJmMbLVA=w1024-h1024-p-l90-rj",
-      "duration": 203,
-      "played_at": "2026-12-02T12:49:33.162886"
     }
   ]
 }
