@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "b206d1e93437a942",
-  "updated_at": "2026-12-02T07:23:57.865Z",
+  "updated_at": "2026-12-02T07:25:21.511Z",
   "songs": [
+    {
+      "id": "1gcG6j_RD1k",
+      "title": "Aarzu",
+      "artist": "Noor, Khan, Madhurxo",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/kIG_Ks5fsPd9dHNttIv9_v-LG4y_3T-C97N-LQbahylnlmxJuXbYJkE57-XHnqLgFRAAT6gvlbMOJ6Y8=w1024-h1024-p-l90-rj",
+      "duration": 188,
+      "played_at": "2026-12-02T12:55:19.325792"
+    },
     {
       "id": "M47Bgb4kNUo",
       "title": "Ehsaas (Acoustic)",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/g4HFnSyCtM2C81Aig-iX8SvRqryPiDIuyAW5aJpAT34vX5q1o5wG5W4HZ4sCcWEnRKh8Q4Y0vszQtgU=w1024-h1024-p-l90-rj",
       "duration": 252,
       "played_at": "2026-12-02T12:49:33.162904"
-    },
-    {
-      "id": "39BOqZO8xaM",
-      "title": "Tera Ban Jaunga",
-      "artist": "Akhil Sachdeva, Tulsi Kumar",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/loAKTa9XpvZzV-TORspRPC978Kk_u2l6tYlHTHm-sYfwjmKsJdShoxbmLoPKoq9eZgq-uzpoRPtqEWX09w=w1024-h1024-p-l90-rj",
-      "duration": 237,
-      "played_at": "2026-12-02T12:49:33.162907"
     }
   ]
 }
