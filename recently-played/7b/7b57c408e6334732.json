@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "7b57c408e6334732",
-  "updated_at": "2026-12-04T11:48:01.553Z",
+  "updated_at": "2026-12-04T11:52:54.429Z",
   "songs": [
+    {
+      "id": "r_hiM42nGZM",
+      "title": "Bang Bang",
+      "artist": "Vishal-Shekhar, Benny Dayal, Neeti Mohan",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/fH_ULNN0tHxvJfGyEfnQUE3hHhY5OAieK2-mMUkoPm-xJ13rgFh01ICCRmlTGukRXG0WvNmMs4-HjSGD=w1024-h1024-p-l90-rj",
+      "duration": 320,
+      "played_at": "2026-12-04T17:22:55.355646"
+    },
     {
       "id": "Thk-CR6nSKA",
       "title": "Aa Zara",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/ZlDsnoxUNsZg5aljV_sB3Vy_ZK9amVLlAIQvg0K4TOd-RZj7HuD4iEOMNqLfZl554R8cs38YYhYFcVNVtg=w1024-h1024-p-l90-rj",
       "duration": 316,
       "played_at": "2026-12-04T17:16:12.849457"
-    },
-    {
-      "id": "FMeIgdAL",
-      "title": "Khalbali",
-      "artist": "Mithoon, Arijit Singh, Shilpa Rao, Tochi Raina",
-      "album": "3G",
-      "album_art": "https://c.saavncdn.com/222/3G-Hindi-2025-20250930143925-150x150.webp",
-      "duration": 341,
-      "played_at": "2026-12-04T17:16:12.849464"
     }
   ]
 }
