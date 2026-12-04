@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "b206d1e93437a942",
-  "updated_at": "2026-12-04T11:56:50.507Z",
+  "updated_at": "2026-12-04T11:59:40.526Z",
   "songs": [
+    {
+      "id": "w_-o9RP8V7s",
+      "title": "Hero Handa (feat. Punit Choudhary)",
+      "artist": "Khushi Baliyan, Ashu Twinkle, Raj Mawar",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/FDtNdfDv2cDG_UlsdHVIa2a6qiaThKNT0H5ORrPkBY7C0AJ_DeRfc1nQoM_PW5dlTD9Tgu3_gK7x8fGouA=w1024-h1024-p-l90-rj",
+      "duration": 142,
+      "played_at": "2026-12-04T17:29:37.103771"
+    },
     {
       "id": "XEgO1xklfRQ",
       "title": "Nach Bindani Dj Pe (feat. Gulshan Music & Jaat Nia)",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/Ul_rEl0e18WiBv-HIKRla87l0-K8uNSrKmFIwR6N0206bAAF27juOMDfBydQK1UOjRJ1SCxNuCPd2l56=w1024-h1024-p-l90-rj",
       "duration": 191,
       "played_at": "2026-12-02T14:12:54.674656"
-    },
-    {
-      "id": "U04qjtXo7V0",
-      "title": "Paro",
-      "artist": "Aditya Rikhari, UNPLG'd",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/YLIBg-fDFvMkLJIpLzH1mRvLrtjo4Tm1qtQnJaLqMltMqkc9gXvxQkFU3-KYZ2ax70C5l0Fmfl3rVCCB=w1024-h1024-p-l90-rj",
-      "duration": 71,
-      "played_at": "2026-12-02T14:12:54.674662"
     }
   ]
 }
