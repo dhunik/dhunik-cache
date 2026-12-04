@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "1b2019e1d15d4f99",
-  "updated_at": "2026-12-04T08:03:33.163Z",
+  "updated_at": "2026-12-04T08:03:49.131Z",
   "songs": [
+    {
+      "id": "duOH5cKyS2A",
+      "title": "Lutt Le Gaya (From \"Dhurandhar\")",
+      "artist": "Shashwat Sachdev, Simran Choudhary",
+      "album": "Shashwat Sachdev, Simran Choudhary",
+      "album_art": "https://yt3.googleusercontent.com/md9ovLK0Sq8mpU-REuzCkWyj6pKSPUETny0goj91-WZ6uZxrCKlCgg6tDWBav1jmSIXo8jE3v-EtX6jS=w1024-h1024-p-l90-rj",
+      "duration": 0,
+      "played_at": "2026-12-04T13:33:47.982840"
+    },
     {
       "id": "ELZYwzTPUw4",
       "title": "TUMSE MILKE DIL KA",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/Cu0Ay8382OZmkK7n6gwfeRTBQ9q6qUwEVZGFHjMCbzMQYEAGbb-sgZKIJDd28iSfRvzmEinBz9mDMFzz=w1024-h1024-p-l90-rj",
       "duration": 343,
       "played_at": "2026-12-04T13:33:31.927742"
-    },
-    {
-      "id": "oRVkqNEz9XM",
-      "title": "Tera Naam Liya - Reprise",
-      "artist": "JalRaj, Anuradha Paudwal",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/G8RwGrMIkdY3MnT0T5ZHaN7gyvnCOmWi4RJC2alphrlRcIlHaAzAcxN1pbjsv77AIDg1AYsmMUAa4OUW=w1024-h1024-p-l90-rj",
-      "duration": 75,
-      "played_at": "2026-12-04T13:33:31.927745"
     }
   ]
 }
