@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "b12f04a216fbe20c",
-  "updated_at": "2026-12-04T14:06:48.839Z",
+  "updated_at": "2026-12-04T14:06:53.814Z",
   "songs": [
+    {
+      "id": "D9zidy7SxPE",
+      "title": "Luka Chuppi",
+      "artist": "A.R. Rahman, Lata Mangeshkar",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/yHEQOZJAIi7wZ4vgBF6VFMRhIiwqCGrnapNPa2SyG7htt_FiXU7QbMrWyZ3USDliDRaovbUVe1YlG6v5qQ=w1024-h1024-p-l90-rj",
+      "duration": 397,
+      "played_at": "2026-12-04T19:36:53.088776"
+    },
     {
       "id": "eLDa7Kshur4",
       "title": "Ghalat Fehmi (From \"Superstar\")",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/kE8qwyWQzLnHd-y5tk8Pc9HcqFGWqVKDxqbH_4-OISznuLd2NhcpFGMCOycLPyobgasNqPY12SoFUR89=w1024-h1024-p-l90-rj",
       "duration": 290,
       "played_at": "2026-12-04T19:13:22.692181"
-    },
-    {
-      "id": "Bcy2xpAw",
-      "title": "Phir Mohabbat (From &quot;Murder 2&quot;)",
-      "artist": "Mohammed Irfan, Arijit Singh, Saim Bhat, Mithoon, Sayeed Quadri",
-      "album": "Emraan Hashmi Hits",
-      "album_art": "https://c.saavncdn.com/106/Emraan-Hashmi-Hits-Hindi-2026-20260905191028-150x150.webp",
-      "duration": 329,
-      "played_at": "2026-12-04T19:13:22.692183"
     }
   ]
 }
