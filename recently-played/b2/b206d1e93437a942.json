@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "b206d1e93437a942",
-  "updated_at": "2026-12-03T04:53:46.882Z",
+  "updated_at": "2026-12-04T11:01:29.137Z",
   "songs": [
+    {
+      "id": "aVFmgUeM",
+      "title": "Tejal Super Duper",
+      "artist": "Dilip Rawat",
+      "album": "Tejal Super Duper",
+      "album_art": "https://c.saavncdn.com/479/Tejal-Super-Duper-Rajasthani-2023-20231201014533-150x150.webp",
+      "duration": 314,
+      "played_at": "2026-12-04T16:31:25.582236"
+    },
     {
       "id": "drEgWONDeBE",
       "title": "Elevated",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/-Y5CzgXQ9JWxkSEXX5XIZx4tsTxUsDRFzN6iuQdzCrWenDK1tNFHHr0oCUMeR1DRR27WCb5FufW_yjtV=w1024-h1024-p-l90-rj",
       "duration": 180,
       "played_at": "2026-12-02T14:12:54.674701"
-    },
-    {
-      "id": "RhiQ3e6ygOQ",
-      "title": "Mere Wali Sardarni (feat. Neha Malik)",
-      "artist": "Jugraj Sandhu",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/MA0KxvXJmFMPjUECviB8Y4v7hCtt45hL2lozTX_0IG8tCsfOvu4j4X6cJYlGli9yyxCTGyCHaRfH7v081g=w1024-h1024-p-l90-rj",
-      "duration": 256,
-      "played_at": "2026-12-02T14:12:54.674705"
     }
   ]
 }
