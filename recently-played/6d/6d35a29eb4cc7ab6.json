@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "6d35a29eb4cc7ab6",
-  "updated_at": "2026-12-05T10:17:39.529Z",
+  "updated_at": "2026-12-06T05:34:22.710Z",
   "songs": [
+    {
+      "id": "E0ieuw9Y",
+      "title": "Jhol",
+      "artist": "Revel",
+      "album": "Jhol",
+      "album_art": "https://c.saavncdn.com/737/Jhol-Hindi-2026-20260620091331-150x150.webp",
+      "duration": 141,
+      "played_at": "2026-12-06T11:04:21.650462"
+    },
     {
       "id": "_9FyH8PmRSU",
       "title": "Maan Meri Jaan",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/jm8eCdG8nXSZf_GCozvo4hjFs1IHiKzdIoDJmj70xIgMnj5BkX93BaFmqP1LZK_oytR1KngKuZ5edqoM=w1024-h1024-p-l90-rj",
       "duration": 185,
       "played_at": "2026-12-05T15:47:38.696708"
-    },
-    {
-      "id": "1gcG6j_RD1k",
-      "title": "Aarzu",
-      "artist": "Noor, Khan, Madhurxo",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/kIG_Ks5fsPd9dHNttIv9_v-LG4y_3T-C97N-LQbahylnlmxJuXbYJkE57-XHnqLgFRAAT6gvlbMOJ6Y8=w1024-h1024-p-l90-rj",
-      "duration": 188,
-      "played_at": "2026-12-05T15:47:38.696719"
     }
   ]
 }
