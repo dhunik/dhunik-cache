@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "7b57c408e6334732",
-  "updated_at": "2026-12-06T15:31:30.673Z",
+  "updated_at": "2026-12-06T15:31:48.397Z",
   "songs": [
+    {
+      "id": "YiVML4Zo",
+      "title": "Gehra Hua (From &quot;Dhurandhar&quot;)",
+      "artist": "Shashwat Sachdev, Arijit Singh, Irshad Kamil, Armaan Khan",
+      "album": "Gehra Hua (From &quot;Dhurandhar&quot;)",
+      "album_art": "https://c.saavncdn.com/450/Gehra-Hua-From-Dhurandhar-Hindi-2025-20251205154217-150x150.webp",
+      "duration": 362,
+      "played_at": "2026-12-06T21:01:49.203951"
+    },
     {
       "id": "fTCoRU_l",
       "title": "Hey Kharari",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/mvA5gcTNBLwbYHS6K_ag6UdHxtbYZDWgUXzDXA4eMDh-q2kTS4HKxXakAQzw4PsH3IBdLLrBCUuhQK3d=w1024-h1024-p-l90-rj",
       "duration": 186,
       "played_at": "2026-12-05T15:37:16.122580"
-    },
-    {
-      "id": "t9CoB0xBalc",
-      "title": "Sooraj Dooba Hai",
-      "artist": "Arijit Singh",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/FQO7UJbtdSEGZ_bfB4dbsvi6InJqBISZ3CQ49Z1NdjAojthYUjQq4paGBTkK_jKHQp--47_0Ht3puQVX=w1024-h1024-p-l90-rj",
-      "duration": 266,
-      "played_at": "2026-12-05T15:37:16.122618"
     }
   ]
 }
