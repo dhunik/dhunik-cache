@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "6d35a29eb4cc7ab6",
-  "updated_at": "2026-12-06T07:50:37.705Z",
+  "updated_at": "2026-12-06T07:53:43.388Z",
   "songs": [
+    {
+      "id": "Vug4YLiIsaU",
+      "title": "Alfaaz",
+      "artist": "Hamza Malik, Zain Zohaib",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/jm8eCdG8nXSZf_GCozvo4hjFs1IHiKzdIoDJmj70xIgMnj5BkX93BaFmqP1LZK_oytR1KngKuZ5edqoM=w1024-h1024-p-l90-rj",
+      "duration": 185,
+      "played_at": "2026-12-06T13:23:42.152381"
+    },
     {
       "id": "9lvaV_DklFI",
       "title": "Aarzu (with Asim Azhar)",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/BzOBERVwxHIkVDpePVN8mnT0MID3cySSHcZvY84FHusBL78dxkdpWBBk8o4O5e8BaenNlHKlI9fWb_Rccw=w1024-h1024-p-l90-rj",
       "duration": 161,
       "played_at": "2026-12-05T15:47:38.696540"
-    },
-    {
-      "id": "i1o1p_DD6TU",
-      "title": "Gehra Hua (From \"Dhurandhar\")",
-      "artist": "Shashwat Sachdev, Arijit Singh, Armaan Khan, Irshad Kamil",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/B1p2-JcIuomNuey91o6bvshtrtw2gr0pH1bIviJxDqNZiT9et79lCgY4-pU-6FhVNWbi9FrnOtJ35t8=w1024-h1024-p-l90-rj",
-      "duration": 363,
-      "played_at": "2026-12-05T15:47:38.696553"
     }
   ]
 }
