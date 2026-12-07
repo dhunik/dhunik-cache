@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "b206d1e93437a942",
-  "updated_at": "2026-12-07T03:29:51.275Z",
+  "updated_at": "2026-12-07T03:30:32.528Z",
   "songs": [
+    {
+      "id": "_3jL7WuB",
+      "title": "Boli Pyari Laage",
+      "artist": "Thanu Khan",
+      "album": "Boli Pyari Laage",
+      "album_art": "https://c.saavncdn.com/254/Boli-Pyari-Laage-Rajasthani-2022-20220623165304-150x150.webp",
+      "duration": 225,
+      "played_at": "2026-12-07T09:00:31.538626"
+    },
     {
       "id": "0-WuTTx5E1A",
       "title": "Bole To Mitho Laage (From \"Chakka Jaam\")",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/V_w7m2kuoVshpqcS1-RlEl-aONMQcGjP84WSo1tJS5IU8IDCr0v0s0NBMMGrLXtlL4CNjUKEdXcN3gAy=w1024-h1024-p-l90-rj",
       "duration": 184,
       "played_at": "2026-12-07T08:59:50.269020"
-    },
-    {
-      "id": "P4UnrmPFPA4",
-      "title": "Naal Nachna (From \"Dhurandhar\")",
-      "artist": "Shashwat Sachdev, Afsana Khan, Reble, Irshad Kamil",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/_ksaFVK9w3isUnNm7VD9XbRRHbyS_f7GgqDNIEZnnyw9B8FOKdkhhWC_-_QLeJqDuuDWDuwunrZ5xGOQ=w1024-h1024-p-l90-rj",
-      "duration": 156,
-      "played_at": "2026-12-07T08:59:50.269023"
     }
   ]
 }
