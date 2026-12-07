@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "1b2019e1d15d4f99",
-  "updated_at": "2026-12-07T13:57:10.683Z",
+  "updated_at": "2026-12-07T13:57:18.333Z",
   "songs": [
+    {
+      "id": "V8ABATns",
+      "title": "Bohemian Rhapsody",
+      "artist": "Queen",
+      "album": "Epic",
+      "album_art": "https://c.saavncdn.com/285/Epic-English-2026-20260701222418-150x150.jpg",
+      "duration": 358,
+      "played_at": "2026-12-07T19:27:17.182595"
+    },
     {
       "id": "yqtGt2IjyKg",
       "title": "Main Yahaan Hoon",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/IUv04nodzvmgrok70A5QLxPEEl2RClnTqrPCcQtPO2iXzJ1lkL1IFrlhvBxC2AYGb0Qn0VHgiCy109EcSw=w1024-h1024-p-l90-rj",
       "duration": 223,
       "played_at": "2026-12-07T19:27:10.243764"
-    },
-    {
-      "id": "jQkauqFt",
-      "title": "BARE MINIMUM",
-      "artist": "Mira Azawt Wez",
-      "album": "BARE MINIMUM",
-      "album_art": "https://c.saavncdn.com/295/BARE-MINIMUM-English-2026-20260926160806-150x150.webp",
-      "duration": 136,
-      "played_at": "2026-12-07T19:27:10.243767"
     }
   ]
 }
