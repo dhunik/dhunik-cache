@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "7b57c408e6334732",
-  "updated_at": "2026-12-09T17:04:26.946Z",
+  "updated_at": "2026-12-09T17:26:06.397Z",
   "songs": [
+    {
+      "id": "yiJ5k2vBtlw",
+      "title": "Teri Jhuki Nazar (Film Version)",
+      "artist": "Shafqat Amanat Ali, Sayeed Quadri",
+      "album": "Murder 3 (Original Motion Picture Soundtrack)",
+      "album_art": "https://yt3.googleusercontent.com/kOwPjg5uAXZ90G-ih5KzEBO8T_B-EC3uZeiTZYpeSBHOm5RTiLMQh4OgjSvfcedp7Nr1BFVuGSZOzKzb=w1024-h1024-p-l90-rj",
+      "duration": 279,
+      "played_at": "2026-12-09T22:56:07.295176"
+    },
     {
       "id": "C14askJ1tO8",
       "title": "Haareya",
@@ -20,15 +29,6 @@
       "album_art": "https://yt3.googleusercontent.com/slFe--bLqjahnjNVZlpxMV19CBNMvy3Dc5hQkDIcRL56PCxUrOy7xAPdA9_i4UE0MesnN93v8t3O8cxJUA=w1024-h1024-p-l90-rj",
       "duration": 201,
       "played_at": "2026-12-09T22:31:01.048663"
-    },
-    {
-      "id": "yiJ5k2vBtlw",
-      "title": "Teri Jhuki Nazar (Film Version)",
-      "artist": "Pritam, Shafqat Amanat Ali, Sayeed Quadri",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/kOwPjg5uAXZ90G-ih5KzEBO8T_B-EC3uZeiTZYpeSBHOm5RTiLMQh4OgjSvfcedp7Nr1BFVuGSZOzKzb=w1024-h1024-p-l90-rj",
-      "duration": 279,
-      "played_at": "2026-12-09T22:30:14.422441"
     },
     {
       "id": "Idn7etEoimg",
