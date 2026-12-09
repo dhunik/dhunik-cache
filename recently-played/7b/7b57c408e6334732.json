@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "7b57c408e6334732",
-  "updated_at": "2026-12-09T16:59:53.069Z",
+  "updated_at": "2026-12-09T16:59:58.458Z",
   "songs": [
+    {
+      "id": "Idn7etEoimg",
+      "title": "Tu Hi Hai Aashiqui (Duet)",
+      "artist": "Palash Muchhal, Arijit Singh, Palak Muchhal",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/VWql3A5gyAOtgQP9i2xT6HhSqgZ5ukBtsWCYSK3-DFbCdcOiVxU5XMo0jydki3hzcSESub9r-G7LY6CK=w1024-h1024-p-l90-rj",
+      "duration": 301,
+      "played_at": "2026-12-09T22:29:59.345618"
+    },
     {
       "id": "AsLPGPs5iQk",
       "title": "Jeena Jeena",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/PhPhKD8DdRGa_07w2-NqvVXvLoH-O8lmAaoNEwTjoEsJqAPjVJGK8-8jZYXyH7EodYwNXAe1BKcOOFfi=w1024-h1024-p-l90-rj",
       "duration": 183,
       "played_at": "2026-12-08T22:10:34.589222"
-    },
-    {
-      "id": "ZDrPnCUJ",
-      "title": "GF BF",
-      "artist": "Gurinder Seagal",
-      "album": "GF BF",
-      "album_art": "https://c.saavncdn.com/907/GF-BF-Hindi-2016-150x150.jpg",
-      "duration": 314,
-      "played_at": "2026-12-08T22:10:34.589231"
     }
   ]
 }
