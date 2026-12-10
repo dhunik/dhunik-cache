@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "b206d1e93437a942",
-  "updated_at": "2026-12-10T03:09:11.449Z",
+  "updated_at": "2026-12-10T03:13:41.708Z",
   "songs": [
+    {
+      "id": "OhnxgY6_",
+      "title": "Khairiyat",
+      "artist": "Pritam, Arijit Singh - Chhichhore",
+      "album": "Chhichhore",
+      "album_art": "https://c.saavncdn.com/937/Chhichhore-Hindi-2019-20190904104023-150x150.jpg",
+      "duration": 280,
+      "played_at": "2026-12-10T08:43:39.837026"
+    },
     {
       "id": "QxwNhFvP",
       "title": "Ae Dil Hai Mushkil Title Track",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/1fegSGDbt1EqqE77JzukokrN88w__6RPCQa2vRP8oO6LPFY9NoINCcIZwpke1frCP3d-WTMFPHlsBZZYwQ=w1024-h1024-p-l90-rj",
       "duration": 132,
       "played_at": "2026-12-10T07:58:05.440262"
-    },
-    {
-      "id": "R-L6565NJFU",
-      "title": "Ghoomar Nachu",
-      "artist": "Rashmi Nishad",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/UPdEuOV0jvLKULc2elL4I4Hwg2sqSq8Od1WypZP3cgZxghT1Eizdt8x6L1FH5Lnc6SU4nnJufbHbK5g=w1024-h1024-p-l90-rj",
-      "duration": 224,
-      "played_at": "2026-12-10T07:58:05.440265"
     }
   ]
 }
