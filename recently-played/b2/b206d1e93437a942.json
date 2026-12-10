@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "b206d1e93437a942",
-  "updated_at": "2026-12-10T04:06:02.866Z",
+  "updated_at": "2026-12-10T04:06:58.176Z",
   "songs": [
+    {
+      "id": "tbluAOr3DnA",
+      "title": "Legends Of 70s",
+      "artist": "Various Artists, Abhishek Raina, Anurag Ranga, Varsha Tripathi",
+      "album": "Legends Of 70s",
+      "album_art": "https://yt3.googleusercontent.com/ckouNwrs_C98DklYD7kJNiswSzjRjtUWpL1M4_TKRNy_fk3XhLhqgN45HZj9jt2XrOhtPXYjz80cwV4=w1024-h1024-p-l90-rj",
+      "duration": 539,
+      "played_at": "2026-12-10T09:36:56.491475"
+    },
     {
       "id": "no4U0SP0",
       "title": "Dil Ibaadat",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/eQqtccBs8Kf94YYn0FNay5tEHnvpjP0koTTSB0FHyR-ezmkk5yyFlkJYMQYLir1LfMgWF6JnOeEZmmku=w1024-h1024-p-l90-rj",
       "duration": 150,
       "played_at": "2026-12-10T09:36:01.039799"
-    },
-    {
-      "id": "aSPppivY3Lg",
-      "title": "Uchi Medi Adhar Jharokha",
-      "artist": "Aslam Khan",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/VheT6R4r2uN3TaQ65-JrI6o3vMrEBArnl2L_ZugS344-CheZ0IQTRMShzDQDTpAE4dHTlhs6pEdm6uE=w1024-h1024-p-l90-rj",
-      "duration": 217,
-      "played_at": "2026-12-10T09:36:01.039802"
     }
   ]
 }
