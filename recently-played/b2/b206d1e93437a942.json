@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "b206d1e93437a942",
-  "updated_at": "2026-12-11T16:45:08.965Z",
+  "updated_at": "2026-12-11T16:45:58.132Z",
   "songs": [
+    {
+      "id": "28jj34zj",
+      "title": "Ji Ji Re Ji (From &quot;Eetha&quot;)",
+      "artist": "Ajay-Atul, Ajay Gogavale, Shreya Ghoshal, Amitabh Bhattacharya - Ji Ji Re Ji (From &quot;Eetha&quot;)",
+      "album": "Ji Ji Re Ji (From &quot;Eetha&quot;)",
+      "album_art": "https://c.saavncdn.com/881/Ji-Ji-Re-Ji-From-Eetha-Hindi-2026-20261117110734-150x150.jpg",
+      "duration": 345,
+      "played_at": "2026-12-11T22:15:56.062108"
+    },
     {
       "id": "ad7PmdB4",
       "title": "Bepanah",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/Ts7Cq8wZLet-n5aiCpntn1G2GNqq3kTHqhp4ERaY5lmowCuAlmEhiuOGb3EITX8RxMJQ3g0Cm8S5Vpee=w1024-h1024-p-l90-rj",
       "duration": 281,
       "played_at": "2026-12-10T09:36:01.039749"
-    },
-    {
-      "id": "uitzykz8",
-      "title": "Tere Bina ",
-      "artist": "A.R. Rahman, Chinmayi, Murtuza Khan, Qadir Khan",
-      "album": "Guru",
-      "album_art": "https://c.saavncdn.com/020/Guru-Hindi-2006-20190516131307-150x150.webp",
-      "duration": 309,
-      "played_at": "2026-12-10T09:36:01.039752"
     }
   ]
 }
