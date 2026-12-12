@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "363fb4e641660e20",
-  "updated_at": "2026-12-12T12:31:26.243Z",
+  "updated_at": "2026-12-12T12:31:28.375Z",
   "songs": [
+    {
+      "id": "AkXdmOfc0mc",
+      "title": "Sweater Weather",
+      "artist": "The Neighbourhood",
+      "album": "",
+      "album_art": "https://i.ytimg.com/vi/AkXdmOfc0mc/hq720.jpg?sqp=-oaymwEKCNUGEN8DIABIWg&rs=AMzJL3kn925OBXPk0o6ga19GfwlVHsAJCw",
+      "duration": 240,
+      "played_at": "2026-12-12T18:01:27.696265"
+    },
     {
       "id": "Kf5pXDhx5Vc",
       "title": "End of Beginning",
