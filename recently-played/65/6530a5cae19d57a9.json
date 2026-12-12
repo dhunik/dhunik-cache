@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "6530a5cae19d57a9",
-  "updated_at": "2026-12-12T03:16:10.748Z",
+  "updated_at": "2026-12-12T03:16:11.730Z",
   "songs": [
+    {
+      "id": "6U7TU1RI3oE",
+      "title": "Wake Up",
+      "artist": "Krish Rao",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/xW4RdSG_XMYQc-Zh3xXkofZXEpPh_6Q9XHn5raDQuqBqZhVIPyzTWYOO6PKvkG_a6uEhMI8WloyK70DM6Q=w1024-h1024-p-l90-rj",
+      "duration": 167,
+      "played_at": "2026-12-12T08:46:10.938578"
+    },
     {
       "id": "DEfVfXq4",
       "title": "Mexico",
@@ -10,7 +19,7 @@
       "album": "Mexico",
       "album_art": "https://c.saavncdn.com/957/Mexico-Unknown-2026-20261113213906-150x150.webp",
       "duration": 179,
-      "played_at": "2026-12-12T08:46:09.902575"
+      "played_at": "2026-12-12T08:43:59.404775"
     },
     {
       "id": "VrIf8Rxssgc",
