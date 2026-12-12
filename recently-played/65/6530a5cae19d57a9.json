@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "6530a5cae19d57a9",
-  "updated_at": "2026-12-12T04:12:43.043Z",
+  "updated_at": "2026-12-12T04:12:59.747Z",
   "songs": [
+    {
+      "id": "cK9h5PVzRpk",
+      "title": "GUZARISH",
+      "artist": "JAVED ALI, A.R. RAHMAN, PRASOON JOSHI",
+      "album": "JAVED ALI, A.R. RAHMAN, PRASOON JOSHI",
+      "album_art": "/storage/emulated/0/Android/data/com.dhunik.app/files/Music/DhunikMusic/JAVED ALI AR RAHMAN PRASOON JOSHI - GUZARISH.jpg",
+      "duration": 0,
+      "played_at": "2026-12-12T09:42:58.885829"
+    },
     {
       "id": "3CDOd4GdcUQ",
       "title": "Ucha Lamba Kad Forever (From \"Welcome To The Jungle\")",
@@ -182,15 +191,6 @@
       "album_art": "https://yt3.googleusercontent.com/2_0MIu6f5PUC3VO5R5vw_U1CTPBcRtDhbzOW1rgAd4QmiKMommcDYbL1CrV78AzP-6EkaR-MzF673WwJ0w=w1024-h1024-p-l90-rj",
       "duration": 300,
       "played_at": "2026-12-04T21:44:21.181004"
-    },
-    {
-      "id": "cK9h5PVzRpk",
-      "title": "GUZARISH",
-      "artist": "JAVED ALI, A.R. RAHMAN, PRASOON JOSHI",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/2rrBcBw8smJUdyTofOS7r9RZuOdhygYclvcP4HPS1JUVeK2j8DhCvMmbK45RTtoFKFux18GvUzYlPIg9=w1024-h1024-p-l90-rj",
-      "duration": 328,
-      "played_at": "2026-12-04T21:44:21.181008"
     },
     {
       "id": "GeWnEyQRCUs",
