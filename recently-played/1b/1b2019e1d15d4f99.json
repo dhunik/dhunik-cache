@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "1b2019e1d15d4f99",
-  "updated_at": "2026-12-12T09:26:11.520Z",
+  "updated_at": "2026-12-12T09:29:05.052Z",
   "songs": [
+    {
+      "id": "JzYNiDvd_V8",
+      "title": "Gazab",
+      "artist": "Pritam, Sunidhi Chauhan, Shaan",
+      "album": "Aa Dekhen Zara (Original Motion Picture Soundtrack)",
+      "album_art": "https://yt3.googleusercontent.com/4lt_1H-ny9L52sWAfKLz-qB6qX5EojiFj-i9dKvXQzmWRKhymu3fuOdXJJk41M4oONSIXNzrGw8ydumU=w1024-h1024-p-l90-rj",
+      "duration": 249,
+      "played_at": "2026-12-12T14:59:03.455519"
+    },
     {
       "id": "a4XY68RLs_o",
       "title": "Kisi Disco Mein Jaaye",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/9qFfsVs_ZuwP2kEk0VAiOVgmgPyRmiCIzAon1WTD4PpRGeGp-cLYQR8vkmO8Bo3zRpIpi893w3hpayp8=w1024-h1024-p-l90-rj",
       "duration": 282,
       "played_at": "2026-12-12T14:45:17.189514"
-    },
-    {
-      "id": "aG7MaqtWxT8",
-      "title": "Khuda Jaane (From \"Bachna Ae Haseeno\")",
-      "artist": "Vishal and Sheykhar, KK, Shilpa Rao",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/nlWd_hDqIbAfP3G_alRifQ83MU3IgcTFA03QZIOjZKiTcdpGC0EqScRaoc4l27nMjB_V8ky7xo2JrTs=w1024-h1024-p-l90-rj",
-      "duration": 334,
-      "played_at": "2026-12-12T14:45:17.189517"
     }
   ]
 }
