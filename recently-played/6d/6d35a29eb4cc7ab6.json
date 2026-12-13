@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "6d35a29eb4cc7ab6",
-  "updated_at": "2026-12-13T20:35:17.750Z",
+  "updated_at": "2026-12-13T20:39:26.317Z",
   "songs": [
+    {
+      "id": "GC6HBHb8",
+      "title": "Dil Lagana Mana Tha",
+      "artist": "Krish Mondal, Kishore Mondal, Kunaal Vermaa, Devv Sadaana - Dil Lagana Mana Tha",
+      "album": "Devv Sadaana",
+      "album_art": "https://c.saavncdn.com/661/Dil-Lagana-Mana-Tha-Hindi-2026-20260114085211-150x150.jpg",
+      "duration": 198,
+      "played_at": "2026-12-14T02:09:24.844501"
+    },
     {
       "id": "Jt-2mkGt",
       "title": "Waade Saare",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/VB6yl5tJbF-uycZQi57Vzuvf3w6inTzdCQeGVqsQlKaDZmD50UrhwP5wl6vg3QmOsO-gET7lx88Ceitw=w1024-h1024-p-l90-rj",
       "duration": 264,
       "played_at": "2026-12-14T00:19:48.099249"
-    },
-    {
-      "id": "-BJt4fCAtZE",
-      "title": "Arz Kiya Hai | Coke Studio Bharat",
-      "artist": "Anuv Jain",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/D8zrTH1RKP2TDB_Zg60FO9CLeb8WehGyT7wnSKjc0cXEwgt9AYcRuWWIg3UMkmIZJsO2SMOg6l1J8bV-=w1024-h1024-p-l90-rj",
-      "duration": 295,
-      "played_at": "2026-12-14T00:19:48.099255"
     }
   ]
 }
