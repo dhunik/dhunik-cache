@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "6d35a29eb4cc7ab6",
-  "updated_at": "2026-12-13T19:48:55.415Z",
+  "updated_at": "2026-12-13T19:49:04.639Z",
   "songs": [
+    {
+      "id": "uQQn_GHl",
+      "title": "Tujhe Bhula Diya Phir",
+      "artist": "Vishal &amp; Shekhar, Shekhar Ravjiani, Mohit Chauhan, Shruti Pathak - Anjaana Anjaani",
+      "album": "Vishal &amp; Shekhar",
+      "album_art": "https://c.saavncdn.com/113/Anjaana-Anjaani-Hindi-2010-20241205131037-150x150.jpg",
+      "duration": 281,
+      "played_at": "2026-12-14T01:19:03.019533"
+    },
     {
       "id": "hYv3eSMM",
       "title": "Tere Naam (Sad)",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/qSLRDoW9xku1Tn0g5cH-1Xfw4NF7HjSdPU8j0rfsNoPSl3r5TN-5OEC8g8mF_I1TbpxDDMZp4t_mlE6y=w1024-h1024-p-l90-rj",
       "duration": 197,
       "played_at": "2026-12-14T00:19:48.099337"
-    },
-    {
-      "id": "TsCCCOlo-aI",
-      "title": "Tere Bina Na Guzara E",
-      "artist": "Josh Brar",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/RjjrZBf898wUvc8SCwUzVO-DYuegWxlTvKaTIyRQugjGXLkD4ZM1iOyxgqZMrGvptcQfmjNeG6lwrmXUhw=w1024-h1024-p-l90-rj",
-      "duration": 221,
-      "played_at": "2026-12-14T00:19:48.099343"
     }
   ]
 }
