@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "6d35a29eb4cc7ab6",
-  "updated_at": "2026-12-13T20:39:26.317Z",
+  "updated_at": "2026-12-13T20:42:45.687Z",
   "songs": [
+    {
+      "id": "JeJzcuDx",
+      "title": "Toota Rahunga",
+      "artist": "Garvit-Priyansh, Garvit Soni, Aniket Shukla - Musafir Cafe (Songs from the Netflix Series)",
+      "album": "Garvit-Priyansh",
+      "album_art": "https://c.saavncdn.com/978/Musafir-Cafe-Songs-from-the-Netflix-Series-Hindi-2026-20260727151003-150x150.jpg",
+      "duration": 244,
+      "played_at": "2026-12-14T02:12:44.190580"
+    },
     {
       "id": "GC6HBHb8",
       "title": "Dil Lagana Mana Tha",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/FMv7FYqkppHAM9Sn43aneV3eql6nCHldW0OO4ZvoimckHHKwM4Io8NWCdLjarWnh-ecC_LrdpYs3PJ_v=w1024-h1024-p-l90-rj",
       "duration": 172,
       "played_at": "2026-12-14T00:19:48.099243"
-    },
-    {
-      "id": "Y5m3FAxatX4",
-      "title": "Tu hai kahan",
-      "artist": "AUR",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/VB6yl5tJbF-uycZQi57Vzuvf3w6inTzdCQeGVqsQlKaDZmD50UrhwP5wl6vg3QmOsO-gET7lx88Ceitw=w1024-h1024-p-l90-rj",
-      "duration": 264,
-      "played_at": "2026-12-14T00:19:48.099249"
     }
   ]
 }
