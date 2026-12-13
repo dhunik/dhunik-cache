@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "6d35a29eb4cc7ab6",
-  "updated_at": "2026-12-13T19:49:24.417Z",
+  "updated_at": "2026-12-13T19:56:36.219Z",
   "songs": [
+    {
+      "id": "9sVLrvSw",
+      "title": "Nazar Lagi",
+      "artist": "Goldie Sohel, Asees Kaur - Nazar Lagi",
+      "album": "Goldie Sohel",
+      "album_art": "https://c.saavncdn.com/751/Nazar-Lagi-Hindi-2026-20260813170511-150x150.jpg",
+      "duration": 207,
+      "played_at": "2026-12-14T01:26:34.833055"
+    },
     {
       "id": "84GPI4v4",
       "title": "TMRC (From &quot;Awarapan 2&quot;)",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/0sDz8jO5js0Ucmt9BkRkylMEv-mWOxNXQhAySrwWdzoMqNvSq8IoXo47eU1UuhISwvcLlCKBpmqt-bWs=w1024-h1024-p-l90-rj",
       "duration": 215,
       "played_at": "2026-12-14T00:19:48.099324"
-    },
-    {
-      "id": "-IrHSWo-MIY",
-      "title": "High On You",
-      "artist": "Jind Universe",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/Eavf4u9mpASWVfdX81COcQkeIenzQAgg-9yrios_G_h0cGHL-NfGUrY9teyKnVSuxlx2-GPWy1jCVME6=w1024-h1024-p-l90-rj",
-      "duration": 141,
-      "played_at": "2026-12-14T00:19:48.099331"
     }
   ]
 }
