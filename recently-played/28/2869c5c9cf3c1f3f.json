@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "2869c5c9cf3c1f3f",
-  "updated_at": "2026-12-14T10:38:14.278Z",
+  "updated_at": "2026-12-14T10:39:18.453Z",
   "songs": [
+    {
+      "id": "XZEy3NQ7",
+      "title": "Aa Zara (From &quot;Murder 2&quot;)",
+      "artist": "Sunidhi Chauhan, Sangeet-Siddharth, Kumaar",
+      "album": "Emraan Hashmi Hits",
+      "album_art": "https://c.saavncdn.com/106/Emraan-Hashmi-Hits-Hindi-2026-20260905191028-150x150.webp",
+      "duration": 297,
+      "played_at": "2026-12-14T16:09:17.868007"
+    },
     {
       "id": "Q6u8dn8u",
       "title": "Murder 2",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/cw3zgQ20iR2I5ySn3rXTmI7hYPDELDhAE8XU9t69SZ1FK4yVnNzginiNJ0TdWel9yaU4WkBATYAV8E0=w1024-h1024-p-l90-rj",
       "duration": 179,
       "played_at": "2026-12-14T13:48:34.937243"
-    },
-    {
-      "id": "NajmHZ6kcUg",
-      "title": "Love Me (feat. Drake & Future)",
-      "artist": "Lil Wayne",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/41PsASnG6kJNRbgAy-1jWpAbw7XEqwoyk1z8tlzVf2bqEQN5-uQvRxfNkJ7E9WyWmD0oJ0RwBtRnxLs=w1024-h1024-p-l90-rj",
-      "duration": 256,
-      "played_at": "2026-12-14T13:48:34.937246"
     }
   ]
 }
