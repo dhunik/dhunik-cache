@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "2869c5c9cf3c1f3f",
-  "updated_at": "2026-12-14T08:38:54.768Z",
+  "updated_at": "2026-12-14T08:38:57.270Z",
   "songs": [
+    {
+      "id": "vxUBYHz_q1I",
+      "title": "Attention",
+      "artist": "Charlie Puth",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/NKlH7KeOPLMlThGHGupDbB8d1RMFzL2_I2LsL2Nmw5yvuQWXda7aLV13yfUMfCc_2wkf0Ktg-qCRo54=w1024-h1024-p-l90-rj",
+      "duration": 212,
+      "played_at": "2026-12-14T14:08:56.861531"
+    },
     {
       "id": "-sI8KljsMyY",
       "title": "No Lie (feat. Dua Lipa)",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/YV7PApb2Darso5SCVlx7VzJJunWNXiohh9m4172J2iuxPJYguQIkgqg1fiMwX56zt07Cx8CAlNrbP13B=w1024-h1024-p-l90-rj",
       "duration": 225,
       "played_at": "2026-12-14T13:48:34.937255"
-    },
-    {
-      "id": "yUZeZNxiD-M",
-      "title": "Get Low (feat. Ying Yang Twins)",
-      "artist": "Lil Jon & The East Side Boyz",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/Y1cHh5cK7gI6sxEzxHN7rQgRm8DFgRwYi9XRx9RUSPvYFil3nzKhMwigRAt0DvXstWIA0LOonI8flDU=w1024-h1024-p-l90-rj",
-      "duration": 335,
-      "played_at": "2026-12-14T13:48:34.937256"
     }
   ]
 }
