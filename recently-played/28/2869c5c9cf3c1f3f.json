@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "2869c5c9cf3c1f3f",
-  "updated_at": "2026-12-14T08:11:33.567Z",
+  "updated_at": "2026-12-14T08:11:35.267Z",
   "songs": [
+    {
+      "id": "95NlDaWI9Y0",
+      "title": "Anjaana Anjaani (From \"The Paradise\") (Telugu)",
+      "artist": "Anirudh Ravichander, Sublahshini, Kittu Vissapragada",
+      "album": "Anjaana Anjaani (From \"The Paradise\") (Telugu)",
+      "album_art": "https://yt3.googleusercontent.com/4BzcB-NNSYH0oROL2kaQWcnydbWL6GV9-wB9TSfY5M6kcfqFrJg1Pj31-125pmttkdTnuuTyq1w7iHpR=w1024-h1024-p-l90-rj",
+      "duration": 231,
+      "played_at": "2026-12-14T13:41:34.836365"
+    },
     {
       "id": "BmRX2g6-iQI",
       "title": "Radhimaa [From \"Think Indie\"] (feat. Sai Smriti)",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/0FsTXHWLuCNuXo757OvX-FJUwC754hndzcJod1CbxmIwu3Uahu1TtXOj6SvS8hDekx0wg4LFJ02mrFk8Pw=w1024-h1024-p-l90-rj",
       "duration": 256,
       "played_at": "2026-12-05T15:47:35.638205"
-    },
-    {
-      "id": "UTgvEg78TZ8",
-      "title": "Why We Thugs",
-      "artist": "Ice Cube",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/-UazCL2mr-Dk7UclOs_c_tEvfNb84gnm2Q36nEJlULznOMf8oLvIq3D6lySfT5jJuCgckEZh73-9kUA=w1024-h1024-p-l90-rj",
-      "duration": 225,
-      "played_at": "2026-12-05T15:47:35.638218"
     }
   ]
 }
