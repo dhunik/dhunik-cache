@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "7b57c408e6334732",
-  "updated_at": "2026-12-15T04:44:01.622Z",
+  "updated_at": "2026-12-15T04:44:03.934Z",
   "songs": [
+    {
+      "id": "3pkgsqxwcKY",
+      "title": "Tu Hi Hai Aashiqui",
+      "artist": "Arijit Singh",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/WH68vjo4U-Oj2ePdL9S73EEdv0g7xv466dLrym5VItjk_PBK2TWteM30EuDXn5dMiRt3s7YsK95buzE=w1024-h1024-p-l90-rj",
+      "duration": 299,
+      "played_at": "2026-12-15T10:14:04.092560"
+    },
     {
       "id": "Aokj-w3COw0",
       "title": "Humsafar",
@@ -443,15 +452,6 @@
       "album_art": "https://c.saavncdn.com/747/Jeena-Jeena-Bannet-Dosanjh-Remix-Hindi-2025-20250930144029-150x150.webp",
       "duration": 229,
       "played_at": "2026-12-12T20:28:56.697066"
-    },
-    {
-      "id": "U_nAFr9tLYg",
-      "title": "Dooron Dooron",
-      "artist": "Paresh Pahuja, Shiv Tandan, Meghdeep Bose",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/yAAM510q0Zh1GZ9lOCxGhA8OKVB3egQtPt-Nlh8jKRPaTLgPjuvS-5egEfOdmQBstNEcp_JjXMYkr1U=w1024-h1024-p-l90-rj",
-      "duration": 216,
-      "played_at": "2026-12-12T20:28:34.823257"
     }
   ]
 }
