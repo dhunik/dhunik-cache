@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "b206d1e93437a942",
-  "updated_at": "2026-12-15T04:54:37.110Z",
+  "updated_at": "2026-12-16T03:11:31.200Z",
   "songs": [
+    {
+      "id": "uitzykz8",
+      "title": "Tere Bina ",
+      "artist": "A.R. Rahman, Chinmayi, Murtuza Khan, Qadir Khan",
+      "album": "Guru",
+      "album_art": "https://c.saavncdn.com/020/Guru-Hindi-2006-20190516131307-150x150.webp",
+      "duration": 309,
+      "played_at": "2026-12-16T08:41:29.837123"
+    },
     {
       "id": "6ltaX2li",
       "title": "Rang Lageya",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/jm8eCdG8nXSZf_GCozvo4hjFs1IHiKzdIoDJmj70xIgMnj5BkX93BaFmqP1LZK_oytR1KngKuZ5edqoM=w1024-h1024-p-l90-rj",
       "duration": 185,
       "played_at": "2026-12-10T09:36:01.039717"
-    },
-    {
-      "id": "R_T2uJX2r8A",
-      "title": "KINNA SONA",
-      "artist": "SUNIL KAMATH, MITHOON, AMITABH VERMA",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/M6McoWZnuUG0uEbQ8SnvDrARMyuAgOgbJW-0j2VszQPQaK9L-vCp0ceGe5B8OUB-yfBBNtzLHIuAnNyEVg=w1024-h1024-p-l90-rj",
-      "duration": 304,
-      "played_at": "2026-12-10T09:36:01.039719"
     }
   ]
 }
