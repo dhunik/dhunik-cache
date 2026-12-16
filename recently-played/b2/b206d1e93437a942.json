@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "b206d1e93437a942",
-  "updated_at": "2026-12-16T14:39:17.845Z",
+  "updated_at": "2026-12-16T14:42:06.406Z",
   "songs": [
+    {
+      "id": "cgDe9D4BQTk",
+      "title": "Bom Diggy Diggy (From \"Sonu Ke Titu Ki Sweety\")",
+      "artist": "Zack Knight, Jasmin Walia",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/KYsJ2usJH69ZY3--fgbKneSKFGBTty3WXWCrvqd3mBWI248oc0hndO0pL2LortJ5Fsx31dMsAKLwAAQ=w1024-h1024-p-l90-rj",
+      "duration": 239,
+      "played_at": "2026-12-16T20:12:04.421300"
+    },
     {
       "id": "1bWLh-XBg8A",
       "title": "Psycho Saiyaan (From \"Saaho\")",
@@ -443,15 +452,6 @@
       "album_art": "https://c.saavncdn.com/861/Rang-Lageya-Hindi-2021-20210315162921-150x150.jpg",
       "duration": 227,
       "played_at": "2026-12-16T13:19:01.878381"
-    },
-    {
-      "id": "i1o1p_DD6TU",
-      "title": "Gehra Hua (From \"Dhurandhar\")",
-      "artist": "Shashwat Sachdev, Arijit Singh, Armaan Khan, Irshad Kamil",
-      "album": "Shashwat Sachdev, Arijit Singh, Armaan Khan, Irshad Kamil",
-      "album_art": "https://yt3.googleusercontent.com/B1p2-JcIuomNuey91o6bvshtrtw2gr0pH1bIviJxDqNZiT9et79lCgY4-pU-6FhVNWbi9FrnOtJ35t8=w1024-h1024-p-l90-rj",
-      "duration": 0,
-      "played_at": "2026-12-16T13:19:01.878391"
     }
   ]
 }
