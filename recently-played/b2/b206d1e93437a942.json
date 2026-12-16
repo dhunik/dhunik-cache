@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "b206d1e93437a942",
-  "updated_at": "2026-12-16T13:59:43.066Z",
+  "updated_at": "2026-12-16T14:02:23.246Z",
   "songs": [
+    {
+      "id": "znxqvAEkpMQ",
+      "title": "AZUL",
+      "artist": "Guru Randhawa, Gurjit Gill, Lavish Dhiman",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/yLhbDGXBtNLXSHlG1KaBk-x3L_e1Ewg1a4SQp5Om4-LHMYcpYZ-NipZf7OrcjEVkL7HxF4VZ9b2Lb4fFsA=w1024-h1024-p-l90-rj",
+      "duration": 139,
+      "played_at": "2026-12-16T19:32:21.868723"
+    },
     {
       "id": "1FdMm_O7it8",
       "title": "One Love",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/nIIENIq4TnYhAgrGTVfFw843iJAFP5MFrkIGpPGelCf8Bofux-Oa7MKFwXArRJDecBZSMzuBCAs62H0=w1024-h1024-p-l90-rj",
       "duration": 442,
       "played_at": "2026-12-16T13:19:01.878505"
-    },
-    {
-      "id": "28jj34zj",
-      "title": "Ji Ji Re Ji (From &quot;Eetha&quot;)",
-      "artist": "Ajay-Atul, Ajay Gogavale, Shreya Ghoshal, Amitabh Bhattacharya - Ji Ji Re Ji (From &quot;Eetha&quot;)",
-      "album": "Ji Ji Re Ji (From &quot;Eetha&quot;)",
-      "album_art": "https://c.saavncdn.com/881/Ji-Ji-Re-Ji-From-Eetha-Hindi-2026-20261117110734-150x150.jpg",
-      "duration": 345,
-      "played_at": "2026-12-16T13:19:01.878515"
     }
   ]
 }
