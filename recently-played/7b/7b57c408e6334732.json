@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "7b57c408e6334732",
-  "updated_at": "2026-12-16T11:37:55.269Z",
+  "updated_at": "2026-12-16T11:43:19.935Z",
   "songs": [
+    {
+      "id": "Idn7etEoimg",
+      "title": "Tu Hi Hai Aashiqui (Duet)",
+      "artist": "Palash Muchhal, Arijit Singh, Palak Muchhal",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/VWql3A5gyAOtgQP9i2xT6HhSqgZ5ukBtsWCYSK3-DFbCdcOiVxU5XMo0jydki3hzcSESub9r-G7LY6CK=w1024-h1024-p-l90-rj",
+      "duration": 301,
+      "played_at": "2026-12-16T17:13:21.150693"
+    },
     {
       "id": "IgITZfS7L_8",
       "title": "Dil Ibaadat",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/OakQjQuNPlvrXn7l-EO2y7I-4SjB1JB0nuI17oSPjHZJvCpKSRofmzOWZBStgWVSPqFtF6s8_MvYit_g=w1024-h1024-p-l90-rj",
       "duration": 216,
       "played_at": "2026-12-13T12:43:07.142555"
-    },
-    {
-      "id": "5IX-nUxDtJI",
-      "title": "Bin Tere",
-      "artist": "Vishal & Shekhar",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/WLCy6Z_QkIzOtEKkjN1DQmURaOkkwM8jc242pXNk3S8pAdXjDKvD8IIH2B4sOX0P-0hsMrLo2MmzvfwS=w1024-h1024-p-l90-rj",
-      "duration": 331,
-      "played_at": "2026-12-13T12:37:35.345705"
     }
   ]
 }
