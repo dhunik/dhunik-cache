@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "2869c5c9cf3c1f3f",
-  "updated_at": "2026-12-16T06:34:51.979Z",
+  "updated_at": "2026-12-16T06:35:01.172Z",
   "songs": [
+    {
+      "id": "HzsvZM7k",
+      "title": "Burn This Shit Down (from GTAVI: The Album)",
+      "artist": "Travis Scott, Grand Theft Auto VI ft. Playboi Carti - Burn This Shit Down (from GTAVI: The Album)",
+      "album": "Burn This Shit Down (from GTAVI: The Album)",
+      "album_art": "https://c.saavncdn.com/251/Burn-This-Shit-Down-from-GTAVI-The-Album-English-2026-20261121050813-150x150.jpg",
+      "duration": 260,
+      "played_at": "2026-12-16T12:05:01.229779"
+    },
     {
       "id": "J7p4bzqLvCw",
       "title": "Blinding Lights",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/MymU64eC7-BmhwBb5ZfmNNA7EAuSHZrLKI_YCGloq_8cOKTV_FiWv-yLzs5K_jjtBdCxZHWdc4EpJ3o=w1024-h1024-p-l90-rj",
       "duration": 308,
       "played_at": "2026-12-14T13:48:34.937229"
-    },
-    {
-      "id": "ZjODWsHFo5Y",
-      "title": "Trap Queen",
-      "artist": "Fetty Wap",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/FZd3q_lRandDhikBq7DxhmYnFPOYd2N_D3qqwlL9T1GC8FPDttZJ8SQOMmzEORAqQjwdspMHJ0rs5H82kg=w1024-h1024-p-l90-rj",
-      "duration": 223,
-      "played_at": "2026-12-14T13:48:34.937231"
     }
   ]
 }
