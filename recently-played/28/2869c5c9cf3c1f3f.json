@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "2869c5c9cf3c1f3f",
-  "updated_at": "2026-12-17T10:42:11.444Z",
+  "updated_at": "2026-12-17T10:44:24.356Z",
   "songs": [
+    {
+      "id": "IxJjY5T9yag",
+      "title": "The Box",
+      "artist": "Roddy Ricch",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/mCjduPWc4GvReWhFy04ufFgkBt9be4XRjwkeCwRZu0XaaKk1-lRqPjjQ-5gk0rMjEoBl19QZS7p-RA=w1024-h1024-p-l90-rj",
+      "duration": 197,
+      "played_at": "2026-12-17T16:14:23.669737"
+    },
     {
       "id": "2nR1zrNzgcY",
       "title": "FE!N (feat. Playboi Carti)",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/YWl2S-Qrs-qusiMd15dKZC1vpAfA8JTVf9TJlv97lYki96CANSb8hpofrDLZYQhG_iaqewv88bM2ch8=w1024-h1024-p-l90-rj",
       "duration": 304,
       "played_at": "2026-12-14T13:48:34.937221"
-    },
-    {
-      "id": "AMCwYdTJ_PE",
-      "title": "Mask Off",
-      "artist": "Future",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/OVejVpqP0cLGa4KySJCYsUVL1q9OjNf3tNUZPlZViPz_VxcxFRcAY4EmLwxfAlzvF2z_YCOj1iCC61gGjw=w1024-h1024-p-l90-rj",
-      "duration": 205,
-      "played_at": "2026-12-14T13:48:34.937223"
     }
   ]
 }
