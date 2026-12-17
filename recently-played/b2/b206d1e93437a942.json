@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "b206d1e93437a942",
-  "updated_at": "2026-12-17T04:05:28.310Z",
+  "updated_at": "2026-12-17T04:05:41.028Z",
   "songs": [
+    {
+      "id": "dAEK6OFG",
+      "title": "Pal Pal Dil Ke Paas Title Track - Arijit Singh Vocals Only",
+      "artist": "Arijit Singh, Parampara Tandon",
+      "album": "Pal Pal Dil Ke Paas Title Track - Arijit Singh Vocals Only",
+      "album_art": "https://c.saavncdn.com/670/Pal-Pal-Dil-Ke-Paas-Title-Track-Arijit-Singh-Vocals-Only-Hindi-2026-20260811180653-150x150.webp",
+      "duration": 250,
+      "played_at": "2026-12-17T09:35:39.695150"
+    },
     {
       "id": "-xuaoyUqIGU",
       "title": "Do Pal Romantic Song",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/KwRJTlsKo9aMd2BxJuLn9zau3ogGOGA1828ZSPtXbAFB3PJ4DAo1SEVFEqvVRQrCfFcYlx4tgsqlAbgZ=w1024-h1024-p-l90-rj",
       "duration": 225,
       "played_at": "2026-12-17T09:24:44.051840"
-    },
-    {
-      "id": "-N9-GPJ38PI",
-      "title": "Khaab",
-      "artist": "Akhil",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/j0itdDgARxVjXnzAcVnuZ73iuFT3y_iAqYk2A6C1tmQeoYEbqU6m5hc3DF0eSNgrpdO0M_YtiUx-lPKe-Q=w1024-h1024-p-l90-rj",
-      "duration": 202,
-      "played_at": "2026-12-17T09:24:44.051850"
     }
   ]
 }
