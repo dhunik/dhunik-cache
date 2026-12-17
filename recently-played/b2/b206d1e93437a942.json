@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "b206d1e93437a942",
-  "updated_at": "2026-12-17T04:02:37.473Z",
+  "updated_at": "2026-12-17T04:05:28.310Z",
   "songs": [
+    {
+      "id": "-xuaoyUqIGU",
+      "title": "Do Pal Romantic Song",
+      "artist": "Sahil Goan 0000",
+      "album": "Romantic Hindi Album Songs | Baaton Mein Tu | Do Pal | Love Collection 2026",
+      "album_art": "https://yt3.googleusercontent.com/wxgWkU2vZgHzSnGFzMy0MWe1NEuDF9NwBxvPErhhNpUNWTyDf5fa1A0D83y62s45gkkkuB3zlCi24szkeg=w1024-h1024-p-l90-rj",
+      "duration": 224,
+      "played_at": "2026-12-17T09:35:26.935069"
+    },
     {
       "id": "PJeoH44a",
       "title": "Taali",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/j0itdDgARxVjXnzAcVnuZ73iuFT3y_iAqYk2A6C1tmQeoYEbqU6m5hc3DF0eSNgrpdO0M_YtiUx-lPKe-Q=w1024-h1024-p-l90-rj",
       "duration": 202,
       "played_at": "2026-12-17T09:24:44.051850"
-    },
-    {
-      "id": "P0qADhQ-Ixg",
-      "title": "Lahore",
-      "artist": "Guru Randhawa",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/28fQFFJdG6_jvcPOxn3Y5aWpXDsgdG1JHee6ODLhoyqxtpFrp2pUsg--CMeR5GY27zmf8PzLKOvZR2lZpw=w1024-h1024-p-l90-rj",
-      "duration": 198,
-      "played_at": "2026-12-17T09:24:44.051860"
     }
   ]
 }
