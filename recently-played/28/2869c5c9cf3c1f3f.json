@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "2869c5c9cf3c1f3f",
-  "updated_at": "2026-12-18T15:11:48.325Z",
+  "updated_at": "2026-12-18T15:11:57.705Z",
   "songs": [
+    {
+      "id": "Ygb8BRdl2kI",
+      "title": "Stay Schemin (feat. Drake)",
+      "artist": "Rick Ross, French Montana",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/kvUCqn9k9IgCQ4LU6nWcR1F8DEtYvRhCpnqdOJDIGYzuLypjNk6i5PctOFIXZZfbfElDxf0sw8CO66InkA=w1024-h1024-p-l90-rj",
+      "duration": 268,
+      "played_at": "2026-12-18T20:41:56.674314"
+    },
     {
       "id": "6OP8SNdyWJA",
       "title": "Make It Rain",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/-j4WwZK1kQE82FnzeuYPEx2uv2SZc9eMU44NvFV6FPUNA1quRwSjizLIzYimzHBD-ex2SlVjbHddM38=w1024-h1024-p-l90-rj",
       "duration": 255,
       "played_at": "2026-12-14T13:48:34.937182"
-    },
-    {
-      "id": "MjKLPs7C",
-      "title": "RHYNO (from GTAVI: The Album)",
-      "artist": "Travis Scott, Grand Theft Auto VI ft. King Gizzard &amp; The Lizard Wizard - RHYNO (from GTAVI: The Album)",
-      "album": "RHYNO (from GTAVI: The Album)",
-      "album_art": "https://c.saavncdn.com/289/RHYNO-from-GTAVI-The-Album-English-2026-20260917193204-150x150.jpg",
-      "duration": 180,
-      "played_at": "2026-12-14T13:48:34.937184"
     }
   ]
 }
