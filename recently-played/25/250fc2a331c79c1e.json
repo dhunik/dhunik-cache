@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "250fc2a331c79c1e",
-  "updated_at": "2026-12-18T04:36:24.751Z",
+  "updated_at": "2026-12-18T04:38:00.100Z",
   "songs": [
+    {
+      "id": "3moSYXnCoYg",
+      "title": "Tu Zaroori (From \"Zid\")",
+      "artist": "Sharib Toshi, Sunidhi Chauhan",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/cPq6LOHpvw4oFqC9TskXINQc3VtOneDnPKPwwDE1ZPobfZrgLfNJ5AQw_kHt2MQ2WH_g84nt9OwhYIM=w1024-h1024-p-l90-rj",
+      "duration": 290,
+      "played_at": "2026-12-18T10:08:00.061650"
+    },
     {
       "id": "khbeNdxgEVs",
       "title": "Tum Ho Mera Pyar",
@@ -442,15 +451,6 @@
       "album": "Hum Dono",
       "album_art": "https://c.saavncdn.com/045/Hum-Dono-Hindi-1961-500x500.jpg",
       "duration": 258,
-      "played_at": "2026-11-22T13:15:58.689Z"
-    },
-    {
-      "id": "It1ySXxs",
-      "title": "Zindagi Ke Safar Mein Akele (from \"Nartakee\") (Original)",
-      "artist": "Mohd. Rafi, Ravi, Asha Bhosle",
-      "album": "Best of Mohd Rafi Hits, Vol. 1",
-      "album_art": "https://c.saavncdn.com/181/Best-of-Mohd-Rafi-Hits-Vol-1-Hindi-2025-20250116141405-150x150.webp",
-      "duration": 308,
       "played_at": "2026-11-22T13:15:58.689Z"
     }
   ]
