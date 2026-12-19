@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "1b2019e1d15d4f99",
-  "updated_at": "2026-12-19T07:08:28.306Z",
+  "updated_at": "2026-12-19T07:11:13.113Z",
   "songs": [
+    {
+      "id": "JwsJqZzWXwA",
+      "title": "Tu Zaroori",
+      "artist": "Sunidhi Chauhan, Sharib Sabri",
+      "album": "",
+      "album_art": "https://i.ytimg.com/vi/JwsJqZzWXwA/hq720.jpg?sqp=-oaymwEKCNUGEN8DIABIWg&rs=AMzJL3mqf-bkA2NPR-fauKApLbbtuzeXFA",
+      "duration": 234,
+      "played_at": "2026-12-19T12:41:12.315467"
+    },
     {
       "id": "RPFkaHG2ONA",
       "title": "Meri Jaan",
@@ -443,15 +452,6 @@
       "album_art": "https://i.ytimg.com/vi/QmlnddTQT-k/maxresdefault.jpg?sqp=-oaymwEWCIAFEOgCIAQqCggAEIAFGDwgpANIWg&rs=AMzJL3kW0e1tQ3Dzlj1hEApqL5sICq9ShQ",
       "duration": 163,
       "played_at": "2026-12-16T11:56:33.486687"
-    },
-    {
-      "id": "duOH5cKyS2A",
-      "title": "Lutt Le Gaya (From \"Dhurandhar\")",
-      "artist": "Shashwat Sachdev, Simran Choudhary",
-      "album": "Shashwat Sachdev, Simran Choudhary",
-      "album_art": "https://yt3.googleusercontent.com/md9ovLK0Sq8mpU-REuzCkWyj6pKSPUETny0goj91-WZ6uZxrCKlCgg6tDWBav1jmSIXo8jE3v-EtX6jS=w1024-h1024-p-l90-rj",
-      "duration": 0,
-      "played_at": "2026-12-16T11:56:33.486690"
     }
   ]
 }
