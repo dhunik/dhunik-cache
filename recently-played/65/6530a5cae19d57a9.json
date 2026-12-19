@@ -1,16 +1,16 @@
 {
   "v": 1,
   "user_hash": "6530a5cae19d57a9",
-  "updated_at": "2026-12-19T11:56:02.443Z",
+  "updated_at": "2026-12-19T11:56:03.400Z",
   "songs": [
     {
-      "id": "uFGreSkTMck",
-      "title": "JAAN SE GUZARTE HAIN",
-      "artist": "Khan Saab",
-      "album": "Khan Saab",
-      "album_art": "/storage/emulated/0/Android/data/com.dhunik.app/files/Music/DhunikMusic/Khan Saab - JAAN SE GUZARTE HAIN.jpg",
-      "duration": 0,
-      "played_at": "2026-12-19T17:26:01.764360"
+      "id": "dESIGVxSSCE",
+      "title": "Dhurandhar The Revenge - Aari Aari",
+      "artist": "Shashwat Sachdev",
+      "album": "",
+      "album_art": "https://i.ytimg.com/vi/dESIGVxSSCE/hq720.jpg?sqp=-oaymwEKCNUGEN8DIABIWg&rs=AMzJL3m22poMcLO54ypUEwNmwILamKixrg",
+      "duration": 164,
+      "played_at": "2026-12-19T17:26:02.824805"
     },
     {
       "id": "DEfVfXq4",
@@ -38,6 +38,15 @@
       "album_art": "/storage/emulated/0/Android/data/com.dhunik.app/files/Music/DhunikMusic/Atif Aslam Shreya Ghoshal - Tere Liye Jhankar.jpg",
       "duration": 0,
       "played_at": "2026-12-12T09:54:36.048363"
+    },
+    {
+      "id": "uFGreSkTMck",
+      "title": "JAAN SE GUZARTE HAIN",
+      "artist": "Khan Saab",
+      "album": "Khan Saab",
+      "album_art": "/storage/emulated/0/Android/data/com.dhunik.app/files/Music/DhunikMusic/Khan Saab - JAAN SE GUZARTE HAIN.jpg",
+      "duration": 0,
+      "played_at": "2026-12-12T09:49:23.826105"
     },
     {
       "id": "Th2Op6uvNXw",
