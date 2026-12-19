@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "1b2019e1d15d4f99",
-  "updated_at": "2026-12-19T07:15:06.801Z",
+  "updated_at": "2026-12-19T07:17:43.979Z",
   "songs": [
+    {
+      "id": "GX9x62kFsVU",
+      "title": "Gehra Hua",
+      "artist": "Arijit Singh, Armaan Khan, Shashwat Sachdev, Irshad Kamil",
+      "album": "",
+      "album_art": "https://i.ytimg.com/vi/GX9x62kFsVU/hq720.jpg?sqp=-oaymwEKCNUGEN8DIABIWg&rs=AMzJL3nX2UVwQYWWn7N0zEc76s2bBrw7KQ",
+      "duration": 231,
+      "played_at": "2026-12-19T12:47:42.964061"
+    },
     {
       "id": "oyaudgo5_8Y",
       "title": "Hamari Adhuri Kahani | Emraan Hashmi, Vidya Balan | Mohit Suri",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/4m82U-p2EOpxmI217ucjxWcy1lu4lGPABIIquh79Q6YKIexr8WN4P8pD4YJ87mpgE5tc6u0XJxhC-l0=w1024-h1024-p-l90-rj",
       "duration": 326,
       "played_at": "2026-12-16T11:56:33.486682"
-    },
-    {
-      "id": "BuQgRwVJglY",
-      "title": "Vaari Jaavan (From \"Dhurandhar The Revenge\") (feat. Reble)",
-      "artist": "Shashwat Sachdev, Jyoti Nooran, Jasmine Sandlas",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/o0VCkTQynMGGvlqcJiCpgRZx9RPR9AtdAA-U49rHh4gaTIO4hDo4N-t3dT_xvRVsKIlE_cHHs129GC4=w1024-h1024-p-l90-rj",
-      "duration": 250,
-      "played_at": "2026-12-16T11:56:33.486685"
     }
   ]
 }
