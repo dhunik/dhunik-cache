@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "1b2019e1d15d4f99",
-  "updated_at": "2026-12-19T06:52:28.126Z",
+  "updated_at": "2026-12-19T06:58:08.920Z",
   "songs": [
+    {
+      "id": "0v5eHPfy5Lk",
+      "title": "Barbaad (Movie: Saiyaara)",
+      "artist": "Jubin Nautiyal",
+      "album": "",
+      "album_art": "https://i.ytimg.com/vi/0v5eHPfy5Lk/hq720.jpg?sqp=-oaymwEKCNUGEN8DIABIWg&rs=AMzJL3lVRd-pKaxcxSIJMULiQh9jJhC9MQ",
+      "duration": 225,
+      "played_at": "2026-12-19T12:28:08.039808"
+    },
     {
       "id": "xE9FBL7jUGA",
       "title": "Nainowale Ne",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/au-Ac-X-rlE1nR1dq4Sz_euSqM1iaj8SnhNf3PHFM17FoTT1lTi3QZ1mi1T15pbix9fmXEWoufxQzSlT=w1024-h1024-p-l90-rj",
       "duration": 264,
       "played_at": "2026-12-16T11:56:33.486697"
-    },
-    {
-      "id": "9fw_3blcp8A",
-      "title": "Zara Sa (Trending Version)",
-      "artist": "Pritam, KK, Sayeed Quadri",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/_MOrJlsK49oeeIQbWaN_3LsrCCOPUWWP1S7w1cyFfs-gFoN0p1kP62wCwJxyJJce6EVIBVKCQvLHjsRE=w1024-h1024-p-l90-rj",
-      "duration": 72,
-      "played_at": "2026-12-16T11:56:33.486699"
     }
   ]
 }
