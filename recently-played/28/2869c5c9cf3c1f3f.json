@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "2869c5c9cf3c1f3f",
-  "updated_at": "2026-12-19T06:54:45.752Z",
+  "updated_at": "2026-12-19T06:56:42.295Z",
   "songs": [
+    {
+      "id": "IPppmmoBnP8",
+      "title": "Talk Dirty (feat. 2 Chainz)",
+      "artist": "Jason Derulo",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/rwFOjqiUCOFwBkUn2yEyLWcSd9mMLXbkyFliymatY0Qz74Veqqm2JxcmmwUTWm8dgpfM09tvjOiNwAhy=w1024-h1024-p-l90-rj",
+      "duration": 178,
+      "played_at": "2026-12-19T12:26:40.959192"
+    },
     {
       "id": "IBxcHJZjtVI",
       "title": "23 (feat. Miley Cyrus, Wiz Khalifa & Juicy J)",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/FQsPsZdaGUkT3_Q-9iilsYnS6xc0CAerb6pIhUou-skal6-jMQQ-xUigopbvfqVP_e-msHiabmCN2wCl=w1024-h1024-p-l90-rj",
       "duration": 210,
       "played_at": "2026-12-14T13:48:34.937162"
-    },
-    {
-      "id": "n0GXk_T2zs8",
-      "title": "Training Season",
-      "artist": "Dua Lipa",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/5d51ZlGjNP_Gss3Z3RKP7B98ASQ7pxvp4XI3IAQ3kniFFjgLPDPnR6_K3tYZGoMVvfJYXBtu3awwsTI=w1024-h1024-p-l90-rj",
-      "duration": 210,
-      "played_at": "2026-12-14T13:48:34.937166"
     }
   ]
 }
