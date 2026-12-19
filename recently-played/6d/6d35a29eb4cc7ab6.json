@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "6d35a29eb4cc7ab6",
-  "updated_at": "2026-12-19T18:58:34.637Z",
+  "updated_at": "2026-12-19T19:01:50.121Z",
   "songs": [
+    {
+      "id": "dcrEEGRzyWw",
+      "title": "Straight Up",
+      "artist": "Karan Aujla, Mxrci",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/NtHXUC67XhMBVy07_VPG6PqLoPKkcO1IUXRBVrscSMMg7Ub94aYMJpwfNgY8G2pwJaOezv8_x5wJ2cD5eA=w1024-h1024-p-l90-rj",
+      "duration": 215,
+      "played_at": "2026-12-20T00:31:48.738232"
+    },
     {
       "id": "KXOmWnNzyGc",
       "title": "Peene Ki Tamanna",
@@ -443,15 +452,6 @@
       "album_art": "https://c.saavncdn.com/820/Awarapan-2-Hindi-2026-20260929184517-150x150.jpg",
       "duration": 215,
       "played_at": "2026-12-14T23:26:42.730750"
-    },
-    {
-      "id": "uQQn_GHl",
-      "title": "Tujhe Bhula Diya Phir",
-      "artist": "Vishal &amp; Shekhar, Shekhar Ravjiani, Mohit Chauhan, Shruti Pathak - Anjaana Anjaani",
-      "album": "Vishal &amp; Shekhar",
-      "album_art": "https://c.saavncdn.com/113/Anjaana-Anjaani-Hindi-2010-20241205131037-150x150.jpg",
-      "duration": 281,
-      "played_at": "2026-12-14T23:26:42.730753"
     }
   ]
 }
