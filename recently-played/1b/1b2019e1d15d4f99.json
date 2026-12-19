@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "1b2019e1d15d4f99",
-  "updated_at": "2026-12-19T06:58:08.920Z",
+  "updated_at": "2026-12-19T07:01:53.632Z",
   "songs": [
+    {
+      "id": "hHuG7FIKgtc",
+      "title": "Ishq",
+      "artist": "Faheem Abdullah, Rauhan Malik",
+      "album": "",
+      "album_art": "https://i.ytimg.com/vi/hHuG7FIKgtc/hq720.jpg?sqp=-oaymwEKCNUGEN8DIABIWg&rs=AMzJL3lKKqcWIs_4vqS3b1eJRkGF4rUExA",
+      "duration": 229,
+      "played_at": "2026-12-19T12:31:52.868665"
+    },
     {
       "id": "0v5eHPfy5Lk",
       "title": "Barbaad (Movie: Saiyaara)",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/7FxbxKIussM0Pu0YJa9eXy2eN9-f8g82NFoKpeepDQavqn_Auja9TzR_9b1wgMrfHQrGDLOtQymO-PfZ=w1024-h1024-p-l90-rj",
       "duration": 238,
       "played_at": "2026-12-16T11:56:33.486695"
-    },
-    {
-      "id": "gLBoyzFnAdE",
-      "title": "Haule Haule",
-      "artist": "Sukhwinder Singh",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/au-Ac-X-rlE1nR1dq4Sz_euSqM1iaj8SnhNf3PHFM17FoTT1lTi3QZ1mi1T15pbix9fmXEWoufxQzSlT=w1024-h1024-p-l90-rj",
-      "duration": 264,
-      "played_at": "2026-12-16T11:56:33.486697"
     }
   ]
 }
