@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "2869c5c9cf3c1f3f",
-  "updated_at": "2026-12-20T06:31:16.846Z",
+  "updated_at": "2026-12-20T06:35:33.041Z",
   "songs": [
+    {
+      "id": "SKPnvIVgz-w",
+      "title": "Arcade Mammoth",
+      "artist": "Dimitri Vegas & Like Mike, W&W, Moguai",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/zP3zyefdRe-_j8yJkUpWHn6nD9yJybpxGbzELyzVZJg3FHHvPFonfnvI37Y5IYaylDuJirWkItJ8fDwt=w1024-h1024-p-l90-rj",
+      "duration": 256,
+      "played_at": "2026-12-20T12:05:31.894009"
+    },
     {
       "id": "GHiKw6y-",
       "title": "We Are One",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/SzTrww6wHzU1Y_EqXfNge_-uubUDFPT_kp8EYaK7amtcZioam3qRAjyv1oK2__TfaOAuhCWCzh4wA6mT=w1024-h1024-p-l90-rj",
       "duration": 255,
       "played_at": "2026-12-15T18:02:12.898017"
-    },
-    {
-      "id": "3moSYXnCoYg",
-      "title": "Tu Zaroori (From \"Zid\")",
-      "artist": "Sharib Toshi, Sunidhi Chauhan",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/cPq6LOHpvw4oFqC9TskXINQc3VtOneDnPKPwwDE1ZPobfZrgLfNJ5AQw_kHt2MQ2WH_g84nt9OwhYIM=w1024-h1024-p-l90-rj",
-      "duration": 290,
-      "played_at": "2026-12-14T16:17:15.665615"
     }
   ]
 }
