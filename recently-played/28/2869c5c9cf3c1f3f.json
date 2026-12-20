@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "2869c5c9cf3c1f3f",
-  "updated_at": "2026-12-20T06:25:37.055Z",
+  "updated_at": "2026-12-20T06:31:16.846Z",
   "songs": [
+    {
+      "id": "GHiKw6y-",
+      "title": "We Are One",
+      "artist": "Hardwell ft. Jolin Tsai - We Are One",
+      "album": "We Are One",
+      "album_art": "https://c.saavncdn.com/810/We-Are-One-English-2017-150x150.jpg",
+      "duration": 263,
+      "played_at": "2026-12-20T12:01:15.688597"
+    },
     {
       "id": "M0mund0l",
       "title": "Creatures Of The Night",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/cPq6LOHpvw4oFqC9TskXINQc3VtOneDnPKPwwDE1ZPobfZrgLfNJ5AQw_kHt2MQ2WH_g84nt9OwhYIM=w1024-h1024-p-l90-rj",
       "duration": 290,
       "played_at": "2026-12-14T16:17:15.665615"
-    },
-    {
-      "id": "XZEy3NQ7",
-      "title": "Aa Zara (From &quot;Murder 2&quot;)",
-      "artist": "Sunidhi Chauhan, Sangeet-Siddharth, Kumaar",
-      "album": "Emraan Hashmi Hits",
-      "album_art": "https://c.saavncdn.com/106/Emraan-Hashmi-Hits-Hindi-2026-20260905191028-150x150.webp",
-      "duration": 297,
-      "played_at": "2026-12-14T16:09:17.868007"
     }
   ]
 }
