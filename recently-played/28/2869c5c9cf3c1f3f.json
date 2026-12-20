@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "2869c5c9cf3c1f3f",
-  "updated_at": "2026-12-20T06:03:23.208Z",
+  "updated_at": "2026-12-20T06:03:25.051Z",
   "songs": [
+    {
+      "id": "DNhImA6773k",
+      "title": "Lollipop (feat. Static Major)",
+      "artist": "Lil Wayne",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/BiQmZL914h5XqmDG8sJEfgQqpajH9BMugUn9RUKIW0UvMXmTtmLSmU9TvtD2tuvAU-4W9wZeaqou-YU=w1024-h1024-p-l90-rj",
+      "duration": 302,
+      "played_at": "2026-12-20T11:33:23.981395"
+    },
     {
       "id": "BstMM-xrk8E",
       "title": "Hey Daddy (Daddy's Home)",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/4BzcB-NNSYH0oROL2kaQWcnydbWL6GV9-wB9TSfY5M6kcfqFrJg1Pj31-125pmttkdTnuuTyq1w7iHpR=w1024-h1024-p-l90-rj",
       "duration": 231,
       "played_at": "2026-12-14T13:48:34.937137"
-    },
-    {
-      "id": "BmRX2g6-iQI",
-      "title": "Radhimaa [From \"Think Indie\"] (feat. Sai Smriti)",
-      "artist": "Sai Abhyankkar, Nargis Teji, Asma Teji, Vivek",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/YpHZO1DBcGPbgywaeckHbkkiI-b4OetQDJnQtCM--usqBrKljB-9uXax23i3hHI-PiTlyyHLBdYScSeGRQ=w1024-h1024-p-l90-rj",
-      "duration": 260,
-      "played_at": "2026-12-14T13:48:34.937140"
     }
   ]
 }
