@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "2869c5c9cf3c1f3f",
-  "updated_at": "2026-12-20T06:48:05.058Z",
+  "updated_at": "2026-12-20T06:51:11.841Z",
   "songs": [
+    {
+      "id": "9EaudKAbqhA",
+      "title": "Bigroom Never Dies (feat. Mitch Crown)",
+      "artist": "Hardwell, Blasterjaxx",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/QnZsm-Aju8NUuGE7KtA5mGtjhFZ8pDAW7Sc_pVOL138_LPRQA6o6t4IdCjYMZWgCiRyXfp-V8PoOe990=w1024-h1024-p-l90-rj",
+      "duration": 176,
+      "played_at": "2026-12-20T12:21:10.632789"
+    },
     {
       "id": "atbh8iP2Zx8",
       "title": "Ocarina (Bassjackers Remix) (feat. Wolfpack)",
@@ -443,15 +452,6 @@
       "album_art": "https://c.saavncdn.com/882/UTOPIA-English-2023-20230728085013-150x150.jpg",
       "duration": 191,
       "played_at": "2026-12-16T12:11:15.873731"
-    },
-    {
-      "id": "HzsvZM7k",
-      "title": "Burn This Shit Down (from GTAVI: The Album)",
-      "artist": "Travis Scott, Grand Theft Auto VI ft. Playboi Carti - Burn This Shit Down (from GTAVI: The Album)",
-      "album": "Burn This Shit Down (from GTAVI: The Album)",
-      "album_art": "https://c.saavncdn.com/251/Burn-This-Shit-Down-from-GTAVI-The-Album-English-2026-20261121050813-150x150.jpg",
-      "duration": 260,
-      "played_at": "2026-12-16T12:05:01.229779"
     }
   ]
 }
