@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "2869c5c9cf3c1f3f",
-  "updated_at": "2026-12-20T06:47:36.116Z",
+  "updated_at": "2026-12-20T06:47:49.449Z",
   "songs": [
+    {
+      "id": "f3u4UhmFIjs",
+      "title": "BAD (Listenin' Continuous Mix) (feat. Vassy)",
+      "artist": "David Guetta",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/OGNJn7EzS3LQVtasZoekeVr79-w35G47_OUVMhxrEtZlviOX212GxJ3bR-qcwf23YWyCejqgjt3kleXcfg=w1024-h1024-p-l90-rj",
+      "duration": 211,
+      "played_at": "2026-12-20T12:17:48.304228"
+    },
     {
       "id": "F6X897DPmas",
       "title": "Repeat After Me",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/R_cjQK3wwLPEzri1jerx-79zgzGocoKvwGU3NMONaTsaMM0Idd641pfB8r5jgfpn6I8JAoFtf9RBIcI=w1024-h1024-p-l90-rj",
       "duration": 202,
       "played_at": "2026-12-16T12:04:52.066297"
-    },
-    {
-      "id": "SK4QaNiJ",
-      "title": "Power is Power",
-      "artist": "SZA, The Weeknd, Travis Scott ft. Kendrick Lamar - Power is Power",
-      "album": "Power is Power",
-      "album_art": "https://c.saavncdn.com/084/Power-is-Power-English-2019-20190418154057-150x150.jpg",
-      "duration": 211,
-      "played_at": "2026-12-16T12:01:31.875891"
     }
   ]
 }
