@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "2869c5c9cf3c1f3f",
-  "updated_at": "2026-12-20T06:38:57.153Z",
+  "updated_at": "2026-12-20T06:41:35.868Z",
   "songs": [
+    {
+      "id": "2kzRDMf8JbI",
+      "title": "Party Till We Die (feat. Andrew W.K.)",
+      "artist": "MAKJ, Timmy Trumpet",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/oVp48uxmv440MQXouvB1SdVGuiApBO6IoXjYXBoks-ygxvcgW_4YBUcCtVk1O5usAkLPjXHMGERhP3s=w1024-h1024-p-l90-rj",
+      "duration": 159,
+      "played_at": "2026-12-20T12:11:34.688424"
+    },
     {
       "id": "NJ-cOqs0t9c",
       "title": "Bella Ciao",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/dcxXIIlest09vnvKznWM9VWQXu1EL7lKxBzXGzwgmVjmMNBm1dEWT_0qn1xrEZYyKF_qRE1TLq8P_JY_mQ=w1024-h1024-p-l90-rj",
       "duration": 231,
       "played_at": "2026-12-16T11:59:46.581435"
-    },
-    {
-      "id": "B6QhPAorkGM",
-      "title": "Sebastian Ingrosso x Martin Garrix & Matisse & Sadko - Reload (Wellkrow \"Butterflies\" Edit)",
-      "artist": "Wellkrow",
-      "album": "",
-      "album_art": "https://i.ytimg.com/vi/B6QhPAorkGM/hq720.jpg?sqp=-oaymwEKCNUGEN8DIABIWg&rs=AMzJL3lkl9ePe9w2uhRtzPKzCte0uPXwrw",
-      "duration": 204,
-      "played_at": "2026-12-15T18:05:07.265109"
     }
   ]
 }
