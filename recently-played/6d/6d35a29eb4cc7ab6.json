@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "6d35a29eb4cc7ab6",
-  "updated_at": "2026-12-22T06:55:14.269Z",
+  "updated_at": "2026-12-22T06:58:30.797Z",
   "songs": [
+    {
+      "id": "CvlWnG1yiyQ",
+      "title": "Nafrat",
+      "artist": "Darshan Raval",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/4v25xPRwy1vH---p4dScFk8hgiTVuMkqz_U5ztdp1ezv021IfZSHhf6n8PBeZW8frHG9hcCXlb4OtJBP=w1024-h1024-p-l90-rj",
+      "duration": 215,
+      "played_at": "2026-12-22T12:28:29.191677"
+    },
     {
       "id": "JPfoLgd3uKg",
       "title": "Sheesha (Aakhya Mai Aakh Ghali Jo Bairan)",
@@ -443,15 +452,6 @@
       "album_art": "https://c.saavncdn.com/751/Nazar-Lagi-Hindi-2026-20260813170511-150x150.jpg",
       "duration": 207,
       "played_at": "2026-12-22T11:24:10.034254"
-    },
-    {
-      "id": "84GPI4v4",
-      "title": "TMRC (From &quot;Awarapan 2&quot;)",
-      "artist": "Mithoon, Pritam, Sayeed Quadri, Saaj Bhatt, Subodhh Sharma - Awarapan 2",
-      "album": "Mithoon, Pritam",
-      "album_art": "https://c.saavncdn.com/820/Awarapan-2-Hindi-2026-20260929184517-150x150.jpg",
-      "duration": 215,
-      "played_at": "2026-12-22T11:24:10.034258"
     }
   ]
 }
