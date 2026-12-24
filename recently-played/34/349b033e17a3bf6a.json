@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "349b033e17a3bf6a",
-  "updated_at": "2026-12-24T13:59:46.038Z",
+  "updated_at": "2026-12-24T14:03:45.980Z",
   "songs": [
+    {
+      "id": "bx7q63hsntw",
+      "title": "Dhakk Champion",
+      "artist": "Parmish Verma, Black Virus, Laddi Chahal",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/OFFzGN-kBjM-nbTT4RIAlrnlBIQnNn6smC4vsHWwazmdNSxrsu7Rnvk8p_LZ-TBSKIh1AJq92ZOdEMg=w1024-h1024-p-l90-rj",
+      "duration": 201,
+      "played_at": "2026-12-24T19:33:23.129483"
+    },
     {
       "id": "xgvxqyCc",
       "title": "Superstar",
@@ -443,15 +452,6 @@
       "album_art": "https://c.saavncdn.com/654/Sensational-Emraan-Hashmi-Hindi-2015-150x150.jpg",
       "duration": 362,
       "played_at": "2026-12-20T19:20:18.123811"
-    },
-    {
-      "id": "cli-P2pu",
-      "title": "Arz Kiya Hai | Coke Studio Bharat",
-      "artist": "Anuv Jain",
-      "album": "Arz Kiya Hai | Coke Studio Bharat",
-      "album_art": "https://c.saavncdn.com/504/Arz-Kiya-Hai-Coke-Studio-Bharat-Hindi-2025-20250818054005-150x150.webp",
-      "duration": 294,
-      "played_at": "2026-12-20T19:20:18.123812"
     }
   ]
 }
