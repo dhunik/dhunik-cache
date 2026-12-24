@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "349b033e17a3bf6a",
-  "updated_at": "2026-12-24T13:58:05.867Z",
+  "updated_at": "2026-12-24T13:59:46.038Z",
   "songs": [
+    {
+      "id": "xgvxqyCc",
+      "title": "Superstar",
+      "artist": "Parmish Verma, Paradox, Devilo",
+      "album": "Superstar",
+      "album_art": "https://c.saavncdn.com/557/Super-Star-Punjabi-2025-20250702033151-150x150.webp",
+      "duration": 218,
+      "played_at": "2026-12-24T19:29:44.968090"
+    },
     {
       "id": "dcrEEGRzyWw",
       "title": "Straight Up",
@@ -443,15 +452,6 @@
       "album_art": "https://c.saavncdn.com/504/Arz-Kiya-Hai-Coke-Studio-Bharat-Hindi-2025-20250818054005-150x150.webp",
       "duration": 294,
       "played_at": "2026-12-20T19:20:18.123812"
-    },
-    {
-      "id": "cgDe9D4BQTk",
-      "title": "Bom Diggy Diggy (From \"Sonu Ke Titu Ki Sweety\")",
-      "artist": "Zack Knight, Jasmin Walia",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/KYsJ2usJH69ZY3--fgbKneSKFGBTty3WXWCrvqd3mBWI248oc0hndO0pL2LortJ5Fsx31dMsAKLwAAQ=w1024-h1024-p-l90-rj",
-      "duration": 239,
-      "played_at": "2026-12-20T19:20:18.123814"
     }
   ]
 }
