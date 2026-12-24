@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "b12f04a216fbe20c",
-  "updated_at": "2026-12-24T09:28:03.747Z",
+  "updated_at": "2026-12-24T09:29:26.948Z",
   "songs": [
+    {
+      "id": "rIjofUph",
+      "title": "Karuna Nidhan Raua Jagat Ke Data Hai",
+      "artist": "Pujya Rajan Ji Official",
+      "album": "Karuna Nidhan Raua Jagat Ke Data Hai",
+      "album_art": "https://c.saavncdn.com/220/Karuna-Nidhan-Raua-Jagat-Ke-Data-Hai-Hindi-2025-20250912174338-150x150.webp",
+      "duration": 417,
+      "played_at": "2026-12-24T14:59:26.416028"
+    },
     {
       "id": "JflO9wk9",
       "title": "Jhoom Barabar Jhoom",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/1xqh-XUTsgt5I8DBxtXX4tNx4aav-xiTiI6gqVfira4nTdAza8S3WbYhVq4lsVVgWUgpvU8eeKPrUzI2zQ=w1024-h1024-p-l90-rj",
       "duration": 303,
       "played_at": "2026-12-22T13:14:12.821883"
-    },
-    {
-      "id": "cK9h5PVzRpk",
-      "title": "GUZARISH",
-      "artist": "JAVED ALI, A.R. RAHMAN, PRASOON JOSHI",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/2rrBcBw8smJUdyTofOS7r9RZuOdhygYclvcP4HPS1JUVeK2j8DhCvMmbK45RTtoFKFux18GvUzYlPIg9=w1024-h1024-p-l90-rj",
-      "duration": 328,
-      "played_at": "2026-12-22T13:14:12.821886"
     }
   ]
 }
