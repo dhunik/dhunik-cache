@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "b206d1e93437a942",
-  "updated_at": "2026-12-25T06:14:09.629Z",
+  "updated_at": "2026-12-25T06:17:05.845Z",
   "songs": [
+    {
+      "id": "ox7wBgVrCJs",
+      "title": "Nira Ishq",
+      "artist": "Guri",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/AJiwAZWqeMOvGTRGfubLjlXe8bR76BAhjgncocr_2lL-Etsr6ortQ8kx4w6XsGfUJAP5uXVlRf9rI_nU=w1024-h1024-p-l90-rj",
+      "duration": 182,
+      "played_at": "2026-12-25T11:47:05.024947"
+    },
     {
       "id": "9AnI9v5HKRU",
       "title": "Daru Badnaam (feat. Pratik Studio)",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/RSxV7hNHKpvTwhObiutYjIpYmAApUiG8ugnmlXUemHbh6f6rm-KOaaGDUoMCb2vScvs1IMvycoFKmpiZ=w1024-h1024-p-l90-rj",
       "duration": 197,
       "played_at": "2026-12-24T20:10:14.578742"
-    },
-    {
-      "id": "9TXw3rQN",
-      "title": "Deewane Hum Nahi (Version 1.0)",
-      "artist": "Aditya Yadav",
-      "album": "Deewane Hum Nahi",
-      "album_art": "https://c.saavncdn.com/886/Deewane-Hum-Nahi-English-2021-20210224225330-150x150.webp",
-      "duration": 230,
-      "played_at": "2026-12-24T20:10:14.578753"
     }
   ]
 }
