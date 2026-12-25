@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "6530a5cae19d57a9",
-  "updated_at": "2026-12-25T07:04:51.848Z",
+  "updated_at": "2026-12-25T07:08:29.454Z",
   "songs": [
+    {
+      "id": "dcrEEGRzyWw",
+      "title": "Straight Up",
+      "artist": "Karan Aujla, Mxrci",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/NtHXUC67XhMBVy07_VPG6PqLoPKkcO1IUXRBVrscSMMg7Ub94aYMJpwfNgY8G2pwJaOezv8_x5wJ2cD5eA=w1024-h1024-p-l90-rj",
+      "duration": 215,
+      "played_at": "2026-12-25T12:38:28.639262"
+    },
     {
       "id": "AhkSYQEF",
       "title": "Ashke",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/DvuE99Y2HeoMrCXL6RuItpSHJ0gpgSIpaLHM_1HfcZEwhDrFRLpAvyDrC0sHNCbIcUvMJIJceUYCZlKi=w1024-h1024-p-l90-rj",
       "duration": 185,
       "played_at": "2026-12-12T09:39:13.047733"
-    },
-    {
-      "id": "k0ZUYMMmUgU",
-      "title": "Scene",
-      "artist": "Vikram Sarkar, Thought",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/L0izicnX5D-5wydyDsQyCyK4wTmNJLQ9Hp8leObIWPiGvg7mIK-7pQAeBoSc1Grb-N8zYAaff5-RXNM=w1024-h1024-p-l90-rj",
-      "duration": 190,
-      "played_at": "2026-12-12T09:39:11.279272"
     }
   ]
 }
