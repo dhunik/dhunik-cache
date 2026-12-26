@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "6530a5cae19d57a9",
-  "updated_at": "2026-12-26T15:55:12.087Z",
+  "updated_at": "2026-12-26T15:55:16.579Z",
   "songs": [
+    {
+      "id": "AhkSYQEF",
+      "title": "Ashke",
+      "artist": "AUJLA SZN 1",
+      "album": "AUJLA SZN 1",
+      "album_art": "/storage/emulated/0/Android/data/com.dhunik.app/files/Music/DhunikMusic/Karan Aujla MXRCI - Ashke [AhkSYQEF].jpg",
+      "duration": 0,
+      "played_at": "2026-12-26T21:25:15.866646"
+    },
     {
       "id": "rkV7--wYUJ8",
       "title": "Toh Phir Aao - New Version (From \"Awarapan 2\")",
@@ -83,15 +92,6 @@
       "album_art": "/storage/emulated/0/Android/data/com.dhunik.app/files/Music/DhunikMusic/JAVED ALI AR RAHMAN PRASOON JOSHI - GUZARISH.jpg",
       "duration": 0,
       "played_at": "2026-12-26T20:15:44.287384"
-    },
-    {
-      "id": "AhkSYQEF",
-      "title": "Ashke",
-      "artist": "Karan Aujla, MXRCI",
-      "album": "AUJLA SZN 1",
-      "album_art": "https://c.saavncdn.com/918/AUJLA-SZN-1-Punjabi-2026-20261113120109-150x150.webp",
-      "duration": 217,
-      "played_at": "2026-12-26T19:56:52.010388"
     },
     {
       "id": "Th2Op6uvNXw",
