@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "1b2019e1d15d4f99",
-  "updated_at": "2026-12-26T05:04:59.141Z",
+  "updated_at": "2026-12-26T05:10:21.859Z",
   "songs": [
+    {
+      "id": "eXkHvT--DBU",
+      "title": "Zaalima",
+      "artist": "Arijit Singh, Harshdeep Kaur",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/4JskAQe7v1sy1L9lm8MLtKgQanhm4Y87hPhl32Ayxr0by8L2uYf6mc5XIQ2wgGpTSCBrYJrOXX19I21p=w1024-h1024-p-l90-rj",
+      "duration": 300,
+      "played_at": "2026-12-26T10:40:20.584555"
+    },
     {
       "id": "5axEfuQoTmo",
       "title": "Do U Know",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/mWsdrVu0nxzTyQFieMlhvO9YiQHyE1VERnUokGgOchZ8KcI46Eypp6MTj0XfW8_ENayLspAWTJES1Ho7iA=w1024-h1024-p-l90-rj",
       "duration": 312,
       "played_at": "2026-12-17T23:39:15.909742"
-    },
-    {
-      "id": "i1o1p_DD6TU",
-      "title": "Gehra Hua (From \"Dhurandhar\")",
-      "artist": "Shashwat Sachdev, Arijit Singh, Armaan Khan, Irshad Kamil",
-      "album": "Gehra Hua (From \"Dhurandhar\")",
-      "album_art": "https://yt3.googleusercontent.com/B1p2-JcIuomNuey91o6bvshtrtw2gr0pH1bIviJxDqNZiT9et79lCgY4-pU-6FhVNWbi9FrnOtJ35t8=w1024-h1024-p-l90-rj",
-      "duration": 363,
-      "played_at": "2026-12-17T23:38:22.716077"
     }
   ]
 }
