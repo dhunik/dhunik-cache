@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "b206d1e93437a942",
-  "updated_at": "2026-12-27T13:29:35.080Z",
+  "updated_at": "2026-12-27T13:32:40.198Z",
   "songs": [
+    {
+      "id": "znxqvAEkpMQ",
+      "title": "AZUL",
+      "artist": "Guru Randhawa, Gurjit Gill, Lavish Dhiman",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/yLhbDGXBtNLXSHlG1KaBk-x3L_e1Ewg1a4SQp5Om4-LHMYcpYZ-NipZf7OrcjEVkL7HxF4VZ9b2Lb4fFsA=w1024-h1024-p-l90-rj",
+      "duration": 139,
+      "played_at": "2026-12-27T19:02:38.438394"
+    },
     {
       "id": "9AnI9v5HKRU",
       "title": "Daru Badnaam (feat. Pratik Studio)",
@@ -443,15 +452,6 @@
       "album_art": "https://c.saavncdn.com/617/Radha-Rani-Hindi-2024-20240226145410-150x150.webp",
       "duration": 338,
       "played_at": "2026-12-24T20:10:14.578597"
-    },
-    {
-      "id": "CrnRqE8hOIc",
-      "title": "O Mere Dil Ke Chain",
-      "artist": "Kishore Kumar",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/r99cBbVris8JKN2W_gQu6CfuRga4-A1d0tqSFi1q-kl4d8RKcM41cbEN1YPQJOb2J9KxUPRJxCA41uY=w1024-h1024-p-l90-rj",
-      "duration": 274,
-      "played_at": "2026-12-24T20:10:14.578609"
     }
   ]
 }
