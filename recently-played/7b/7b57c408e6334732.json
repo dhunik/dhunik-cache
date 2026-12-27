@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "7b57c408e6334732",
-  "updated_at": "2026-12-27T14:05:00.171Z",
+  "updated_at": "2026-12-27T14:05:28.321Z",
   "songs": [
+    {
+      "id": "yiJ5k2vBtlw",
+      "title": "Teri Jhuki Nazar (Film Version)",
+      "artist": "Pritam, Shafqat Amanat Ali, Sayeed Quadri",
+      "album": "Murder 3 (Original Motion Picture Soundtrack)",
+      "album_art": "https://yt3.googleusercontent.com/kOwPjg5uAXZ90G-ih5KzEBO8T_B-EC3uZeiTZYpeSBHOm5RTiLMQh4OgjSvfcedp7Nr1BFVuGSZOzKzb=w1024-h1024-p-l90-rj",
+      "duration": 279,
+      "played_at": "2026-12-27T19:35:27.879074"
+    },
     {
       "id": "lKSvy2jP1gc",
       "title": "KABHI NA KABHI",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/w_kdE2yUtxasbI9wQ0fm32tuaPGTMzEt8YJ9_4cbOGKhLfvI2BJCZH1hBbFGgoGs6Dke0_nkn3300qFx=w1024-h1024-p-l90-rj",
       "duration": 192,
       "played_at": "2026-12-27T19:34:59.922500"
-    },
-    {
-      "id": "4LiAgLNF010",
-      "title": "JEENA MARNA",
-      "artist": "ALTAMASH FARIDI, BABLI HAQUE",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/2GqIRK0DBTxFERy0Xex3LZh5k-0q00rn7nURHfPfyguvX7pZrpS7e91lEibkrwZOz6cNFS386tykjHbIHQ=w1024-h1024-p-l90-rj",
-      "duration": 285,
-      "played_at": "2026-12-27T19:34:59.922513"
     }
   ]
 }
