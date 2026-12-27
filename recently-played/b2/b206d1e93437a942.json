@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "b206d1e93437a942",
-  "updated_at": "2026-12-27T15:36:59.455Z",
+  "updated_at": "2026-12-27T15:39:29.518Z",
   "songs": [
+    {
+      "id": "P4UnrmPFPA4",
+      "title": "Naal Nachna (From \"Dhurandhar\")",
+      "artist": "Shashwat Sachdev, Afsana Khan, Reble, Irshad Kamil",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/_ksaFVK9w3isUnNm7VD9XbRRHbyS_f7GgqDNIEZnnyw9B8FOKdkhhWC_-_QLeJqDuuDWDuwunrZ5xGOQ=w1024-h1024-p-l90-rj",
+      "duration": 156,
+      "played_at": "2026-12-27T21:09:28.032947"
+    },
     {
       "id": "qhmcMuq2Gfs",
       "title": "Naam Chale",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/2_0MIu6f5PUC3VO5R5vw_U1CTPBcRtDhbzOW1rgAd4QmiKMommcDYbL1CrV78AzP-6EkaR-MzF673WwJ0w=w1024-h1024-p-l90-rj",
       "duration": 300,
       "played_at": "2026-12-24T20:10:28.450689"
-    },
-    {
-      "id": "lg4R-_QWEUY",
-      "title": "DIL KAA JO HAAL HAI",
-      "artist": "ABHIJEET BHATTACHARYA, SHREYA GHOSHAL, LALIT PANDIT, RAJEEV BARNWAL",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/1xqh-XUTsgt5I8DBxtXX4tNx4aav-xiTiI6gqVfira4nTdAza8S3WbYhVq4lsVVgWUgpvU8eeKPrUzI2zQ=w1024-h1024-p-l90-rj",
-      "duration": 303,
-      "played_at": "2026-12-24T20:10:14.578385"
     }
   ]
 }
