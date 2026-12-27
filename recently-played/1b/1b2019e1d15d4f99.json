@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "1b2019e1d15d4f99",
-  "updated_at": "2026-12-27T09:03:10.796Z",
+  "updated_at": "2026-12-27T09:06:18.204Z",
   "songs": [
+    {
+      "id": "4dkss90fdPc",
+      "title": "Tu",
+      "artist": "Sanjoy, Talwiinder",
+      "album": "",
+      "album_art": "https://i.ytimg.com/vi/4dkss90fdPc/hq720.jpg?sqp=-oaymwEKCNUGEN8DIABIWg&rs=AMzJL3nOU0ip7otIEcd5iG3EDwsOiBZtiw",
+      "duration": 132,
+      "played_at": "2026-12-27T14:36:17.566175"
+    },
     {
       "id": "lEV0Vc5y4IQ",
       "title": "Lokan Do Do Yaar Banaye | Dil Ko Chhoo Lene Wala Punjabi Song | New Song 2026",
@@ -443,15 +452,6 @@
       "album_art": "https://i.ytimg.com/vi/oyaudgo5_8Y/hq720.jpg?sqp=-oaymwEKCNUGEN8DIABIWg&rs=AMzJL3n1sWMQXzglCrr30Z4kOwKLsoA5nw",
       "duration": 157,
       "played_at": "2026-12-19T12:45:05.908229"
-    },
-    {
-      "id": "JwsJqZzWXwA",
-      "title": "Tu Zaroori",
-      "artist": "Sunidhi Chauhan, Sharib Sabri",
-      "album": "",
-      "album_art": "https://i.ytimg.com/vi/JwsJqZzWXwA/hq720.jpg?sqp=-oaymwEKCNUGEN8DIABIWg&rs=AMzJL3mqf-bkA2NPR-fauKApLbbtuzeXFA",
-      "duration": 234,
-      "played_at": "2026-12-19T12:41:12.315467"
     }
   ]
 }
