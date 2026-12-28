@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "6d35a29eb4cc7ab6",
-  "updated_at": "2026-12-28T15:38:38.632Z",
+  "updated_at": "2026-12-28T15:42:22.815Z",
   "songs": [
+    {
+      "id": "-Sddr4IcHDM",
+      "title": "Nazar Lagi",
+      "artist": "Goldie Sohel, Asees Kaur",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/JdkbHR9pj5tkYZeXRAzu7cV-ZfVdhFf0UqggiAAeYCs7AmDf047zN0GNOQ_orktJ2RUUSNGFFjsz_9H0=w1024-h1024-p-l90-rj",
+      "duration": 208,
+      "played_at": "2026-12-28T21:12:21.201046"
+    },
     {
       "id": "DLzbk7SPxWI",
       "title": "Saamnay",
@@ -443,15 +452,6 @@
       "album_art": "https://c.saavncdn.com/417/Main-Na-Raha-Mera-From-Main-Na-Raha-Mera-Hindi-2026-20261023111033-150x150.jpg",
       "duration": 280,
       "played_at": "2026-12-28T20:40:13.025908"
-    },
-    {
-      "id": "gTg8DuTc",
-      "title": "Tujhse Bichad Ke (From &quot;Prem Keetanu&quot;)",
-      "artist": "Madhur Sharma, Rahul Mishra, Meer, Prasanna Suresh - Tujhse Bichad Ke (From &quot;Prem Keetanu&quot;)",
-      "album": "Rahul Mishra",
-      "album_art": "https://c.saavncdn.com/448/Tujhse-Bichad-Ke-From-Prem-Keetanu-Hindi-2026-20260930095713-150x150.jpg",
-      "duration": 187,
-      "played_at": "2026-12-28T20:40:13.025911"
     }
   ]
 }
