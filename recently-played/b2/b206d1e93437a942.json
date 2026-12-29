@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "b206d1e93437a942",
-  "updated_at": "2026-12-29T11:02:00.384Z",
+  "updated_at": "2026-12-29T11:21:48.025Z",
   "songs": [
+    {
+      "id": "sbNVC-v0ieU",
+      "title": "Bindani",
+      "artist": "Sarwar Khan, Anchal Bhatt",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/tQWVOTTgnq7np_09z-yQcfpfLjTiAg2DPK60meD44YOkEgamTfZ0ZRp6FGiyCpcy01y1q_b8gwE4TVg=w1024-h1024-p-l90-rj",
+      "duration": 179,
+      "played_at": "2026-12-29T16:51:44.789998"
+    },
     {
       "id": "sbYWItgvbNE",
       "title": "Rajasthani Mashup Song",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/R8Z31ueJ--00knJw8dYig6-pTWjLzNRS3-Sd6cbeJNaFOPhnbeEuLyGUjZ-84aJpnr06jPnzhFrLZxQ=w1024-h1024-p-l90-rj",
       "duration": 176,
       "played_at": "2026-12-29T11:46:50.577387"
-    },
-    {
-      "id": "i1o1p_DD6TU",
-      "title": "Gehra Hua (From \"Dhurandhar\")",
-      "artist": "Shashwat Sachdev, Arijit Singh, Armaan Khan, Irshad Kamil",
-      "album": "Shashwat Sachdev, Arijit Singh, Armaan Khan, Irshad Kamil",
-      "album_art": "https://yt3.googleusercontent.com/B1p2-JcIuomNuey91o6bvshtrtw2gr0pH1bIviJxDqNZiT9et79lCgY4-pU-6FhVNWbi9FrnOtJ35t8=w1024-h1024-p-l90-rj",
-      "duration": 0,
-      "played_at": "2026-12-29T11:46:50.577390"
     }
   ]
 }
