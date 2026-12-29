@@ -1,115 +1,61 @@
 {
   "v": 1,
   "user_hash": "7cea982d6ae0b85d",
-  "updated_at": "2026-12-29T19:39:18.174Z",
+  "updated_at": "2026-12-29T19:41:49.869Z",
   "songs": [
     {
-      "id": "_Unc0jVy",
-      "title": "Bandhu 2.0 (From \"Cocktail 2\")",
-      "artist": "Pritam, Kavita Seth, Neeraj Shridhar, Irshad Kamil",
-      "album": "Bandhu 2.0 (From \"Cocktail 2\")",
-      "album_art": "https://c.saavncdn.com/465/Bandhu-2-0-From-Cocktail-2-Hindi-2026-20260617174900-150x150.jpg",
-      "duration": 222,
-      "played_at": "2026-12-29T19:39:16.482Z"
+      "id": "Zq_IW7wv",
+      "title": "Caller Tune - New Year Trending Party 2027",
+      "artist": "Neeti Mohan, Neeraj Shridhar",
+      "album": "New Year Trending Party 2027",
+      "album_art": "https://c.saavncdn.com/887/New-Year-Trending-Party-2027-Hindi-2026-20261218130915-500x500.jpg",
+      "duration": 74,
+      "played_at": "2026-12-29T19:41:47.976Z"
     },
     {
-      "id": "OPuNmCJG",
-      "title": "Shararat (From \"Dhurandhar\")",
-      "artist": "Jasmine Sandlas, Madhubanti Bagchi, Shashwat Sachdev",
-      "album": "Shararat (From \"Dhurandhar\")",
-      "album_art": "https://c.saavncdn.com/532/Shararat-From-Dhurandhar-Hindi-2025-20251215084216-150x150.jpg",
-      "duration": 224,
-      "played_at": "2026-12-29T19:39:16.483Z"
-    },
-    {
-      "id": "7uSj-x6EIUE",
-      "title": "Dilbar (From \"Satyameva Jayate\")",
-      "artist": "Neha Kakkar, Dhvani Bhanusali, Ikka, Tanishk Bagchi",
-      "album": "Dilbar (From \"Satyameva Jayate\")",
-      "album_art": "https://yt3.googleusercontent.com/_ca2n9jCBvM2xFYc90GBO7tsaSjxr1N6qMMvsWUzlSXaQMtJAKD7X-87kp5NQdP-0OluyBprEokkV7b5=w544-h544-l90-rj",
-      "duration": 185,
-      "played_at": "2026-12-29T19:39:16.483Z"
-    },
-    {
-      "id": "UVI8KSK7nqo",
-      "title": "Bollywood Dance Party Bhangra Beats Indian Music Hindi Indian club hits non-stop desi wedding dance songs",
-      "artist": "Sing Dance",
-      "album": "Bollywood Dance Party Bhangra Beats Indian Music Hindi Indian club hits non-stop desi wedding dance songs",
-      "album_art": "https://yt3.googleusercontent.com/COz6HlQc-oB8iy0C8D272ptKKC-7qxShpi-KGC3qBpzq1a4_nZCNr6siCxcH8AUC_RkFb1DVKnJqK9U=w544-h544-l90-rj",
-      "duration": 1863,
-      "played_at": "2026-12-29T19:39:16.483Z"
-    },
-    {
-      "id": "NCUGpKOW",
-      "title": "Jhoome Jo Pathaan",
-      "artist": "Vishal & Shekhar, Arijit Singh, Sukriti Kakar, Vishal Dadlani, Shekhar Ravjiani, Kumaar",
-      "album": "Pathaan",
-      "album_art": "https://c.saavncdn.com/807/Pathaan-Hindi-2022-20221222104158-150x150.jpg",
-      "duration": 208,
-      "played_at": "2026-12-29T19:39:16.483Z"
-    },
-    {
-      "id": "h7diy4Im",
-      "title": "Ho Gaya Talli",
-      "artist": "Diljit Dosanjh, Ranbir Singh",
-      "album": "Super Singh",
-      "album_art": "https://c.saavncdn.com/993/Super-Singh-Punjabi-2017-150x150.jpg",
-      "duration": 131,
-      "played_at": "2026-12-29T19:39:16.483Z"
-    },
-    {
-      "id": "pdx_2Bz1",
-      "title": "Raat Di Gedi",
-      "artist": "Diljit Dosanjh",
-      "album": "Raat Di Gedi",
-      "album_art": "https://c.saavncdn.com/698/Raat-Di-Gedi-Punjabi-2018-20180323-150x150.jpg",
-      "duration": 198,
-      "played_at": "2026-12-29T19:39:16.483Z"
-    },
-    {
-      "id": "GeMb5VNm",
-      "title": "Water",
-      "artist": "Diljit Dosanjh, Mixsingh, Raj Ranjodh - Water",
-      "album": "Water",
-      "album_art": "https://c.saavncdn.com/925/Water-Punjabi-2025-20250214212740-150x150.jpg",
-      "duration": 197,
-      "played_at": "2026-12-29T19:39:16.483Z"
-    },
-    {
-      "id": "G1QzY-iU",
-      "title": "Patiala Peg",
-      "artist": "Diljit Dosanjh",
-      "album": "Patiala Peg",
-      "album_art": "https://c.saavncdn.com/901/Patiala-Peg-Punjabi-2014-500x500.jpg",
-      "duration": 188,
-      "played_at": "2026-12-29T19:39:16.483Z"
-    },
-    {
-      "id": "dmP9KfvQ",
-      "title": "Hass Hass",
-      "artist": "Diljit Dosanjh, Sia",
-      "album": "Hass Hass",
-      "album_art": "https://c.saavncdn.com/245/Hass-Hass-English-2023-20231026170517-500x500.jpg",
-      "duration": 153,
-      "played_at": "2026-12-29T19:39:16.483Z"
-    },
-    {
-      "id": "VIDdpvKFBLI",
-      "title": "8 ASLE (feat. Gurlez Akhtar)",
-      "artist": "Sukha, Chani Nattan, Prodgk",
-      "album": "UNDISPUTED",
-      "album_art": "https://yt3.googleusercontent.com/Wv9NBg7iDqe3zshj5YOXvtk1bCpoep561aXtYzglBYpHmFc5dcEfsG-dV8hstDuUJNf-mUcTSxJUUFE8kQ=w544-h544-l90-rj",
-      "duration": 161,
-      "played_at": "2026-12-29T19:39:16.483Z"
+      "id": "mEOPQPFK",
+      "title": "Laila Main Laila - New Year Trending Party 2027",
+      "artist": "Pawni Pandey",
+      "album": "New Year Trending Party 2027",
+      "album_art": "https://c.saavncdn.com/887/New-Year-Trending-Party-2027-Hindi-2026-20261218130915-500x500.jpg",
+      "duration": 134,
+      "played_at": "2026-12-29T19:41:47.976Z"
     },
     {
       "id": "wOTPo9Mc",
       "title": "Dilbar",
-      "artist": "Neha Kakkar, Dhvani Bhanushali, Ikka - Satyameva Jayate",
+      "artist": "Neha Kakkar, Dhvani Bhanushali",
       "album": "Satyameva Jayate",
-      "album_art": "https://c.saavncdn.com/333/Satyameva-Jayate-Hindi-2018-20180801-150x150.jpg",
+      "album_art": "https://c.saavncdn.com/333/Satyameva-Jayate-Hindi-2018-20180801-500x500.jpg",
       "duration": 184,
-      "played_at": "2026-12-29T19:39:16.483Z"
+      "played_at": "2026-12-29T19:41:47.976Z"
+    },
+    {
+      "id": "nvuKtACx",
+      "title": "Eenie Meenie (Album Version)",
+      "artist": "Justin Bieber, Sean Kingston",
+      "album": "Eenie Meenie",
+      "album_art": "https://c.saavncdn.com/997/Eenie-Meenie-2010-500x500.jpg",
+      "duration": 203,
+      "played_at": "2026-12-29T19:41:47.976Z"
+    },
+    {
+      "id": "H0IRhlNT",
+      "title": "Baby",
+      "artist": "Justin Bieber",
+      "album": "My World 2.0",
+      "album_art": "https://c.saavncdn.com/728/My-World-2-0-English-2010-20250315014144-500x500.jpg",
+      "duration": 216,
+      "played_at": "2026-12-29T19:41:47.976Z"
+    },
+    {
+      "id": "fqyZlFKkSu0",
+      "title": "Ek Toh Kum Zindagani (From \"Marjaavaan\")",
+      "artist": "Neha Kakkar, Yash Narvekar, Tanishk Bagchi",
+      "album": "Ek Toh Kum Zindagani (From \"Marjaavaan\")",
+      "album_art": "https://yt3.googleusercontent.com/dZUiYuNmNBim_l6jTTfb2qvYAfzfq4zyklZcEsrFVukRCopVPlyAk67mmMGWAn5km_2WC0Heih4lSTg-=w544-h544-l90-rj",
+      "duration": 191,
+      "played_at": "2026-12-29T19:41:47.976Z"
     },
     {
       "id": "2xI9zQnjp1A",
@@ -118,7 +64,115 @@
       "album": "Choli Ke Peeche (From \"Crew\")",
       "album_art": "https://yt3.googleusercontent.com/J8MOJBY6Tkv4hKK-9IunvOsMGxVl7k8AwCuItWpWUsn59eCZSNZB8VI1Y0m-7mJb036PGeHgDmIZGNq4=w544-h544-l90-rj",
       "duration": 174,
-      "played_at": "2026-12-29T19:39:16.483Z"
+      "played_at": "2026-12-29T19:41:47.976Z"
+    },
+    {
+      "id": "dmP9KfvQ",
+      "title": "Hass Hass",
+      "artist": "Diljit Dosanjh, Sia",
+      "album": "Hass Hass",
+      "album_art": "https://c.saavncdn.com/245/Hass-Hass-English-2023-20231026170517-500x500.jpg",
+      "duration": 153,
+      "played_at": "2026-12-29T19:41:47.976Z"
+    },
+    {
+      "id": "NCUGpKOW",
+      "title": "Jhoome Jo Pathaan",
+      "artist": "Vishal & Shekhar, Arijit Singh, Sukriti Kakar, Vishal Dadlani, Shekhar Ravjiani, Kumaar",
+      "album": "Pathaan",
+      "album_art": "https://c.saavncdn.com/807/Pathaan-Hindi-2022-20221222104158-150x150.jpg",
+      "duration": 208,
+      "played_at": "2026-12-29T19:41:47.976Z"
+    },
+    {
+      "id": "ZnJAVxj3",
+      "title": "Daddy Cool - KING Version",
+      "artist": "Sachin-Jigar, Boney M., Arijit Singh, Shilpa Rao, Kumaar",
+      "album": "KING",
+      "album_art": "https://c.saavncdn.com/105/KING-Hindi-2026-20261223091003-500x500.jpg",
+      "duration": 200,
+      "played_at": "2026-12-29T19:41:47.976Z"
+    },
+    {
+      "id": "_Unc0jVy",
+      "title": "Bandhu 2.0 (From \"Cocktail 2\")",
+      "artist": "Pritam, Kavita Seth, Neeraj Shridhar, Irshad Kamil",
+      "album": "Bandhu 2.0 (From \"Cocktail 2\")",
+      "album_art": "https://c.saavncdn.com/465/Bandhu-2-0-From-Cocktail-2-Hindi-2026-20260617174900-150x150.jpg",
+      "duration": 222,
+      "played_at": "2026-12-29T19:41:47.976Z"
+    },
+    {
+      "id": "OPuNmCJG",
+      "title": "Shararat (From \"Dhurandhar\")",
+      "artist": "Jasmine Sandlas, Madhubanti Bagchi, Shashwat Sachdev",
+      "album": "Shararat (From \"Dhurandhar\")",
+      "album_art": "https://c.saavncdn.com/532/Shararat-From-Dhurandhar-Hindi-2025-20251215084216-150x150.jpg",
+      "duration": 224,
+      "played_at": "2026-12-29T19:41:47.976Z"
+    },
+    {
+      "id": "7uSj-x6EIUE",
+      "title": "Dilbar (From \"Satyameva Jayate\")",
+      "artist": "Neha Kakkar, Dhvani Bhanusali, Ikka, Tanishk Bagchi",
+      "album": "Dilbar (From \"Satyameva Jayate\")",
+      "album_art": "https://yt3.googleusercontent.com/_ca2n9jCBvM2xFYc90GBO7tsaSjxr1N6qMMvsWUzlSXaQMtJAKD7X-87kp5NQdP-0OluyBprEokkV7b5=w544-h544-l90-rj",
+      "duration": 185,
+      "played_at": "2026-12-29T19:41:47.976Z"
+    },
+    {
+      "id": "UVI8KSK7nqo",
+      "title": "Bollywood Dance Party Bhangra Beats Indian Music Hindi Indian club hits non-stop desi wedding dance songs",
+      "artist": "Sing Dance",
+      "album": "Bollywood Dance Party Bhangra Beats Indian Music Hindi Indian club hits non-stop desi wedding dance songs",
+      "album_art": "https://yt3.googleusercontent.com/COz6HlQc-oB8iy0C8D272ptKKC-7qxShpi-KGC3qBpzq1a4_nZCNr6siCxcH8AUC_RkFb1DVKnJqK9U=w544-h544-l90-rj",
+      "duration": 1863,
+      "played_at": "2026-12-29T19:41:47.976Z"
+    },
+    {
+      "id": "h7diy4Im",
+      "title": "Ho Gaya Talli",
+      "artist": "Diljit Dosanjh, Ranbir Singh",
+      "album": "Super Singh",
+      "album_art": "https://c.saavncdn.com/993/Super-Singh-Punjabi-2017-150x150.jpg",
+      "duration": 131,
+      "played_at": "2026-12-29T19:41:47.976Z"
+    },
+    {
+      "id": "pdx_2Bz1",
+      "title": "Raat Di Gedi",
+      "artist": "Diljit Dosanjh",
+      "album": "Raat Di Gedi",
+      "album_art": "https://c.saavncdn.com/698/Raat-Di-Gedi-Punjabi-2018-20180323-150x150.jpg",
+      "duration": 198,
+      "played_at": "2026-12-29T19:41:47.976Z"
+    },
+    {
+      "id": "GeMb5VNm",
+      "title": "Water",
+      "artist": "Diljit Dosanjh, Mixsingh, Raj Ranjodh - Water",
+      "album": "Water",
+      "album_art": "https://c.saavncdn.com/925/Water-Punjabi-2025-20250214212740-150x150.jpg",
+      "duration": 197,
+      "played_at": "2026-12-29T19:41:47.976Z"
+    },
+    {
+      "id": "G1QzY-iU",
+      "title": "Patiala Peg",
+      "artist": "Diljit Dosanjh",
+      "album": "Patiala Peg",
+      "album_art": "https://c.saavncdn.com/901/Patiala-Peg-Punjabi-2014-500x500.jpg",
+      "duration": 188,
+      "played_at": "2026-12-29T19:41:47.976Z"
+    },
+    {
+      "id": "VIDdpvKFBLI",
+      "title": "8 ASLE (feat. Gurlez Akhtar)",
+      "artist": "Sukha, Chani Nattan, Prodgk",
+      "album": "UNDISPUTED",
+      "album_art": "https://yt3.googleusercontent.com/Wv9NBg7iDqe3zshj5YOXvtk1bCpoep561aXtYzglBYpHmFc5dcEfsG-dV8hstDuUJNf-mUcTSxJUUFE8kQ=w544-h544-l90-rj",
+      "duration": 161,
+      "played_at": "2026-12-29T19:41:47.976Z"
     },
     {
       "id": "uS4p2F8QUu0",
@@ -127,7 +181,7 @@
       "album": "Garmi Non Stop Dance Mix",
       "album_art": "https://yt3.googleusercontent.com/afdTHxXu9-Ono1i1pLLiRCMMp_P-7PRqIlJ0Yrt6s5dJwqO5j0KQLfzU6ca9zfCVAJgbCzDFoskl07E=w544-h544-l90-rj",
       "duration": 3601,
-      "played_at": "2026-12-29T19:39:16.483Z"
+      "played_at": "2026-12-29T19:41:47.976Z"
     },
     {
       "id": "0nonaahPP28",
@@ -136,7 +190,7 @@
       "album": "Ultimate Bollywood Dance Celebration Mix",
       "album_art": "https://yt3.googleusercontent.com/rlnk9CmfPok3skgTHWN4UaLo0JqyvoWYPFLB2_H7qfnKIWjHblTnShuXU9Xlb-sWr1EhTbDSzFzimPl1=w544-h544-l90-rj",
       "duration": 587,
-      "played_at": "2026-12-29T19:39:16.483Z"
+      "played_at": "2026-12-29T19:41:47.976Z"
     },
     {
       "id": "IPYbcAPa",
@@ -145,7 +199,7 @@
       "album": "Narayan Mil Jayega",
       "album_art": "https://c.saavncdn.com/515/Narayan-Mil-Jayega-Hindi-2023-20231219171003-150x150.jpg",
       "duration": 280,
-      "played_at": "2026-12-29T19:39:16.483Z"
+      "played_at": "2026-12-29T19:41:47.976Z"
     }
   ]
 }
