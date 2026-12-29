@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "7b57c408e6334732",
-  "updated_at": "2026-12-29T16:33:43.828Z",
+  "updated_at": "2026-12-29T16:34:21.960Z",
   "songs": [
+    {
+      "id": "C14askJ1tO8",
+      "title": "Haareya",
+      "artist": "Arijit Singh",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/2PwfflU6pRilCWP1Qidvjzwu3GCwwPpVWj-UcyRbhiokCKun9hF7hAdSQbGehlH6TjkeH9xyfacXY1Nk=w1024-h1024-p-l90-rj",
+      "duration": 215,
+      "played_at": "2026-12-29T22:04:23.477619"
+    },
     {
       "id": "nUSeZx7TYmY",
       "title": "AISA DEEWANA",
@@ -443,15 +452,6 @@
       "album_art": "https://c.saavncdn.com/045/Hum-Dono-Hindi-1961-500x500.jpg",
       "duration": 258,
       "played_at": "2026-12-27T20:47:13.098830"
-    },
-    {
-      "id": "It1ySXxs",
-      "title": "Zindagi Ke Safar Mein Akele (from \"Nartakee\") (Original)",
-      "artist": "Mohd. Rafi, Ravi, Asha Bhosle",
-      "album": "Best of Mohd Rafi Hits, Vol. 1",
-      "album_art": "https://c.saavncdn.com/181/Best-of-Mohd-Rafi-Hits-Vol-1-Hindi-2025-20250116141405-150x150.webp",
-      "duration": 308,
-      "played_at": "2026-12-27T20:47:13.098834"
     }
   ]
 }
