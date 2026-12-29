@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "1b2019e1d15d4f99",
-  "updated_at": "2026-12-29T03:54:36.969Z",
+  "updated_at": "2026-12-29T03:58:27.164Z",
   "songs": [
+    {
+      "id": "DRZHVrSmcWU",
+      "title": "Barbaad (Movie: Saiyaara)",
+      "artist": "Jubin Nautiyal, The Rish",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/Jocz2hr1r9YJoXGYqfzqsqoTRiI4a5qISmvxIEcGX4zoxwrX3nEcvB8E5ZmZ-FnUoNDPmHhCuPdOyJA=w1024-h1024-p-l90-rj",
+      "duration": 358,
+      "played_at": "2026-12-29T09:28:26.398651"
+    },
     {
       "id": "EV5982RVl6w",
       "title": "Tumhare Hi Rahenge Hum (From \"Stree 2\")",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/G3RR0EdOPnccSyzmEJd4f2zbqZLjdkZylx8sfuABaa5H-TTSslaCnCnFpMIMrUGcfnALotkLQvsnOrgkXQ=w1024-h1024-p-l90-rj",
       "duration": 293,
       "played_at": "2026-12-22T15:59:51.594628"
-    },
-    {
-      "id": "FjZksrwH",
-      "title": "Aasman Ke Neeche",
-      "artist": "Lata Mangeshkar, Kishore Kumar",
-      "album": "Jewel Thief",
-      "album_art": "https://c.saavncdn.com/784/Jewel-Thief-Hindi-1967-20200901153934-150x150.webp",
-      "duration": 236,
-      "played_at": "2026-12-22T15:55:54.933358"
     }
   ]
 }
