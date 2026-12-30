@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "7b57c408e6334732",
-  "updated_at": "2026-12-30T11:55:46.745Z",
+  "updated_at": "2026-12-30T11:55:57.120Z",
   "songs": [
+    {
+      "id": "DRZHVrSmcWU",
+      "title": "Barbaad (Movie: Saiyaara)",
+      "artist": "Jubin Nautiyal, The Rish",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/Jocz2hr1r9YJoXGYqfzqsqoTRiI4a5qISmvxIEcGX4zoxwrX3nEcvB8E5ZmZ-FnUoNDPmHhCuPdOyJA=w1024-h1024-p-l90-rj",
+      "duration": 358,
+      "played_at": "2026-12-30T17:25:57.246646"
+    },
     {
       "id": "5lKv7kdzBZs",
       "title": "HANGOVER",
@@ -443,15 +452,6 @@
       "album_art": "https://c.saavncdn.com/990/3-A-M-Hindi-2018-20180516-150x150.webp",
       "duration": 284,
       "played_at": "2026-12-27T20:47:13.098816"
-    },
-    {
-      "id": "f4S4DB1c",
-      "title": "Sajde",
-      "artist": "Shankar-Ehsaan-Loy, Arijit Singh, Nihira Joshi Deshpande, Gulzar",
-      "album": "Kill Dil",
-      "album_art": "https://c.saavncdn.com/808/Kill-Dil-Hindi-2014-20250515111308-150x150.webp",
-      "duration": 325,
-      "played_at": "2026-12-27T20:47:13.098820"
     }
   ]
 }
