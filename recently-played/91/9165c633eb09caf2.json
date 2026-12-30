@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "9165c633eb09caf2",
-  "updated_at": "2026-12-30T19:58:37.828Z",
+  "updated_at": "2026-12-30T19:58:45.366Z",
   "songs": [
+    {
+      "id": "duOH5cKyS2A",
+      "title": "Lutt Le Gaya (From \"Dhurandhar\")",
+      "artist": "Shashwat Sachdev, Simran Choudhary",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/md9ovLK0Sq8mpU-REuzCkWyj6pKSPUETny0goj91-WZ6uZxrCKlCgg6tDWBav1jmSIXo8jE3v-EtX6jS=w1024-h1024-p-l90-rj",
+      "duration": 254,
+      "played_at": "2026-12-31T01:28:43.950351"
+    },
     {
       "id": "XtZTpxnrHAc",
       "title": "Aaj Ki Raat (From \"Stree 2\")",
@@ -443,15 +452,6 @@
       "album_art": "https://c.saavncdn.com/253/Prem-Keetanu-Original-Motion-Picture-Soundtrack-Hindi-2026-20260930125108-150x150.jpg",
       "duration": 162,
       "played_at": "2026-11-24T13:47:08.179572"
-    },
-    {
-      "id": "mcbYa1Hg",
-      "title": "Pink Lips",
-      "artist": "Meet Bros Anjjan, Khushboo Grewal",
-      "album": "Hate Story 2",
-      "album_art": "https://c.saavncdn.com/622/Hate-Story-2-Hindi-2014-150x150.jpg",
-      "duration": 255,
-      "played_at": "2026-11-24T13:47:08.179575"
     }
   ]
 }
