@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "9165c633eb09caf2",
-  "updated_at": "2026-12-30T19:58:21.420Z",
+  "updated_at": "2026-12-30T19:58:29.248Z",
   "songs": [
+    {
+      "id": "XtZTpxnrHAc",
+      "title": "Aaj Ki Raat (From \"Stree 2\")",
+      "artist": "Sachin-Jigar, Amitabh Bhattacharya, Divya Kumar, Madhubanti Bagchi",
+      "album": "Aaj Ki Raat (From \"Stree 2\")",
+      "album_art": "https://yt3.googleusercontent.com/UAA-RHT1goYnsJDghUnbVrkKOwLuMgXWryI7ezcqQD6XAEusG261rgYPdnYh698cfuw6-YTI_jk9t6TRnw=w1024-h1024-p-l90-rj",
+      "duration": 229,
+      "played_at": "2026-12-31T01:28:27.818232"
+    },
     {
       "id": "lY0ImMdL",
       "title": "Aaj Ki Raat - New Remix",
@@ -443,15 +452,6 @@
       "album_art": "https://c.saavncdn.com/622/Hate-Story-2-Hindi-2014-150x150.jpg",
       "duration": 255,
       "played_at": "2026-11-24T13:47:08.179575"
-    },
-    {
-      "id": "ga0ENBkb",
-      "title": "Bass Rani",
-      "artist": "Nucleya - Bass Rani",
-      "album": "",
-      "album_art": "https://c.saavncdn.com/832/Bass-Rani-Punjabi-2016-150x150.jpg",
-      "duration": 0,
-      "played_at": "2026-11-24T13:47:08.179578"
     }
   ]
 }
