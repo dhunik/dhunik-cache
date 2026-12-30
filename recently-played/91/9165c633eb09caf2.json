@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "9165c633eb09caf2",
-  "updated_at": "2026-12-30T19:57:37.310Z",
+  "updated_at": "2026-12-30T19:57:48.422Z",
   "songs": [
+    {
+      "id": "QMd3YVegYFw",
+      "title": "Manali Trance",
+      "artist": "Hindi Dance Vibes, Queen Of Dancing, New Traditions Crew",
+      "album": "Best Hindi Dance Songs: Super Hits, Party Songs, Bolly Wood, Mashup 2023 | Chillout Electronic Remixes",
+      "album_art": "https://yt3.googleusercontent.com/xkgjaPyAk-2yPCrPUnqGYL4cpgkieydyupBsewQm7Ng4nhnVxtstUNUD0qlBaYVGusmBTinuChJU8-Xxdg=w1024-h1024-p-l90-rj",
+      "duration": 189,
+      "played_at": "2026-12-31T01:27:46.951584"
+    },
     {
       "id": "xZ3KcFF8Xq8",
       "title": "Party Anthem Fusion",
@@ -443,15 +452,6 @@
       "album_art": "https://c.saavncdn.com/990/Lekar-Hum-Deewana-Dil-Hindi-2025-20260120201154-150x150.jpg",
       "duration": 0,
       "played_at": "2026-11-24T13:47:08.179584"
-    },
-    {
-      "id": "_XlbPdte",
-      "title": "Children of the Sun",
-      "artist": "Alan Walker, Pritam, Vishal Mishra ft. Sam Martin - Children of the Sun",
-      "album": "",
-      "album_art": "https://c.saavncdn.com/469/Children-of-the-Sun-Hindi-2024-20240924174728-150x150.jpg",
-      "duration": 0,
-      "played_at": "2026-11-24T13:47:08.179587"
     }
   ]
 }
