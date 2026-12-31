@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "9165c633eb09caf2",
-  "updated_at": "2026-12-31T04:02:12.629Z",
+  "updated_at": "2026-12-31T04:02:14.554Z",
   "songs": [
+    {
+      "id": "P3qdsetQ",
+      "title": "Bol Do Na Zara",
+      "artist": "Armaan Malik - Azhar",
+      "album": "",
+      "album_art": "/storage/emulated/0/Android/data/com.dhunik.app/files/Music/DhunikMusic/Armaan Malik - Azhar - Bol Do Na Zara.jpg",
+      "duration": 0,
+      "played_at": "2026-12-31T09:31:53.564842"
+    },
     {
       "id": "VQp1eXug",
       "title": "Zara Sa",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/CFOdmLgmhhDl8C7kkhquSShDXmcUWj4b1SthCnNYAHPOJwwkxJ3BOzijsGIken8MVauVRzq_zoO0GGlb=w1024-h1024-p-l90-rj",
       "duration": 319,
       "played_at": "2026-11-24T13:47:08.179491"
-    },
-    {
-      "id": "ZaURV4XxdPI",
-      "title": "Chand Sifarish",
-      "artist": "Shaan, Kailash Kher",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/OBPltkE5tFOKdcz88V9FIa9ZGRnnmbuskOCJeZd7Krkpp2C9aNkhNFf2oE97lShU2ldOXoww8rLMtxE=w1024-h1024-p-l90-rj",
-      "duration": 276,
-      "played_at": "2026-11-24T13:47:08.179495"
     }
   ]
 }
