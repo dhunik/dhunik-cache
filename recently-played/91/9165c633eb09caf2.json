@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "9165c633eb09caf2",
-  "updated_at": "2026-12-31T15:40:50.710Z",
+  "updated_at": "2026-12-31T15:43:16.330Z",
   "songs": [
+    {
+      "id": "EiLO53mvjdU",
+      "title": "Pashmina - Trending Version",
+      "artist": "Amit Trivedi",
+      "album": "Trending Bollywood 1 Min Mix",
+      "album_art": "/storage/emulated/0/Android/data/com.dhunik.app/files/Music/DhunikMusic/Amit Trivedi - Pashmina - Trending Version [EiLO53mvjdU].jpg",
+      "duration": 0,
+      "played_at": "2026-12-31T21:13:13.159698"
+    },
     {
       "id": "IisVw5WjSKQ",
       "title": "Sauda Khara Khara - Trending Version",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/eskzwRKYaYL6IEP_UFfgu6LK3mVysXhGSXChlBnQjh-F1DaY3OdxO89eUAzGVp2TwPCTtP-K5C9msj5K=w1024-h1024-p-l90-rj",
       "duration": 172,
       "played_at": "2026-12-31T01:30:17.353220"
-    },
-    {
-      "id": "7W4vYDNR5cU",
-      "title": "Aayi Nai - Circuit Mix",
-      "artist": "DJ Anupam Tiwari, Sachin-Jigar",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/PPp4nSu9Bk7mnqytrFBu9HpduEZlVs4Mf7mCmZ-W6or6KZohK9genKqABPLu8TQwull6OOn7nnm5xevQ=w1024-h1024-p-l90-rj",
-      "duration": 180,
-      "played_at": "2026-12-31T01:30:08.888925"
     }
   ]
 }
