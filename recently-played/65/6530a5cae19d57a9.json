@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "6530a5cae19d57a9",
-  "updated_at": "2026-12-31T06:48:39.650Z",
+  "updated_at": "2026-12-31T06:50:59.681Z",
   "songs": [
+    {
+      "id": "dq6oL2dA",
+      "title": "Dhurandhar The Revenge - Aari Aari",
+      "artist": "Khan Saab, Reble, Token, Jasmine Sandlas, Sudhir Yaduvanshi, Bombay Rockers - Dhurandhar The Revenge",
+      "album": "Dhurandhar The Revenge",
+      "album_art": "https://c.saavncdn.com/581/Dhurandhar-The-Revenge-Hindi-2026-20260409161002-150x150.jpg",
+      "duration": 210,
+      "played_at": "2026-12-31T12:20:58.930578"
+    },
     {
       "id": "AhkSYQEF",
       "title": "Ashke",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/9Ot2MoDMP1Q0QmEIEk8ymbCFlsNcH7NauvC24ShrHJGclPkFcrj70zpxhsJFKUUzyKrF1Iuf36r_0oRZjA=w1024-h1024-p-l90-rj",
       "duration": 156,
       "played_at": "2026-12-12T09:39:29.237386"
-    },
-    {
-      "id": "YcDsm21VkGA",
-      "title": "Never Left",
-      "artist": "Shubh",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/hrusyYnO6VKbb8C8-pDBBia0gWyORASX536waApyDrw8HC6tstfGbLAkHesTPAJ_Iq9ZubuE_U8EqtVy=w1024-h1024-p-l90-rj",
-      "duration": 206,
-      "played_at": "2026-12-12T09:39:26.852448"
     }
   ]
 }
