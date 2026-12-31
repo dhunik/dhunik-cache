@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "9165c633eb09caf2",
-  "updated_at": "2026-12-31T15:43:16.330Z",
+  "updated_at": "2026-12-31T15:44:31.451Z",
   "songs": [
+    {
+      "id": "7lf6NW8qjdU",
+      "title": "Chham Chham Karta Aaya Mausam",
+      "artist": "Udit Narayan",
+      "album": "Trending Bollywood 1 Min Mix",
+      "album_art": "/storage/emulated/0/Android/data/com.dhunik.app/files/Music/DhunikMusic/Udit Narayan - Chham Chham Karta Aaya Mausam [7lf6NW8qjdU].jpg",
+      "duration": 0,
+      "played_at": "2026-12-31T21:14:28.380397"
+    },
     {
       "id": "EiLO53mvjdU",
       "title": "Pashmina - Trending Version",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/J8MOJBY6Tkv4hKK-9IunvOsMGxVl7k8AwCuItWpWUsn59eCZSNZB8VI1Y0m-7mJb036PGeHgDmIZGNq4=w1024-h1024-p-l90-rj",
       "duration": 174,
       "played_at": "2026-12-31T01:30:37.194412"
-    },
-    {
-      "id": "kgahN3SCXeE",
-      "title": "Jawani Jan-E-Man House Trap",
-      "artist": "DJ Percy, Asha bhosle",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/eskzwRKYaYL6IEP_UFfgu6LK3mVysXhGSXChlBnQjh-F1DaY3OdxO89eUAzGVp2TwPCTtP-K5C9msj5K=w1024-h1024-p-l90-rj",
-      "duration": 172,
-      "played_at": "2026-12-31T01:30:17.353220"
     }
   ]
 }
