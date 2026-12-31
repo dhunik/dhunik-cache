@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "9165c633eb09caf2",
-  "updated_at": "2026-12-31T15:15:31.065Z",
+  "updated_at": "2026-12-31T15:15:38.409Z",
   "songs": [
+    {
+      "id": "GNlBG3qC",
+      "title": "Thandi Hawa",
+      "artist": "Ritviz - Dev",
+      "album": "",
+      "album_art": "/storage/emulated/0/Android/data/com.dhunik.app/files/Music/DhunikMusic/Ritviz - Dev - Thandi Hawa.jpg",
+      "duration": 0,
+      "played_at": "2026-12-31T18:10:07.308793"
+    },
     {
       "id": "FMpGFBlXa-k",
       "title": "Ei Obelay (feat. Krishnendu Hari)",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/N2mUmANIWKsHpzrQRDEmS-46QtRzJiBinTh5yIihTCPjLnmRgfUOJZWfwPBIjyXFQLQUdPBm1wGtlt8XhQ=w1024-h1024-p-l90-rj",
       "duration": 312,
       "played_at": "2026-11-24T14:27:03.053094"
-    },
-    {
-      "id": "1lNERnh-ZZo",
-      "title": "Ekla Ghor",
-      "artist": "Rupam Islam, Fossils",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/HaCuPxX0dMNYjp9VRjL-CuYO_MlINZdT5jpfd256wskE7gizBOdeNiBLUTz1fF7CYArxhPh4oJ6vfS5jbg=w1024-h1024-p-l90-rj",
-      "duration": 388,
-      "played_at": "2026-11-24T14:20:04.461777"
     }
   ]
 }
