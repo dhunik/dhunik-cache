@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "6530a5cae19d57a9",
-  "updated_at": "2026-12-31T07:40:34.686Z",
+  "updated_at": "2026-12-31T09:27:56.513Z",
   "songs": [
+    {
+      "id": "AhkSYQEF",
+      "title": "Ashke",
+      "artist": "Karan Aujla, MXRCI",
+      "album": "AUJLA SZN 1",
+      "album_art": "https://c.saavncdn.com/918/AUJLA-SZN-1-Punjabi-2026-20261113120109-150x150.webp",
+      "duration": 217,
+      "played_at": "2026-12-31T14:57:55.992"
+    },
     {
       "id": "SFk-8xX0",
       "title": "Lollypop (Remix)",
@@ -110,15 +119,6 @@
       "album_art": "https://c.saavncdn.com/581/Dhurandhar-The-Revenge-Hindi-2026-20260409161002-150x150.jpg",
       "duration": 210,
       "played_at": "2026-12-31T12:20:58.930578"
-    },
-    {
-      "id": "AhkSYQEF",
-      "title": "Ashke",
-      "artist": "AUJLA SZN 1",
-      "album": "AUJLA SZN 1",
-      "album_art": "/storage/emulated/0/Android/data/com.dhunik.app/files/Music/DhunikMusic/Karan Aujla MXRCI - Ashke [AhkSYQEF].jpg",
-      "duration": 0,
-      "played_at": "2026-12-31T12:18:37.898512"
     },
     {
       "id": "3CDOd4GdcUQ",
