@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "d1afca039c66e524",
-  "updated_at": "2027-01-01T08:55:17.025Z",
+  "updated_at": "2027-01-01T11:27:37.374Z",
   "songs": [
+    {
+      "id": "lDER6fXN",
+      "title": "Ganpati Aarti (Jai Dev Jai Dev) (Ganpati 2026)",
+      "artist": "Rohan Vinayak, Amitabh Bachchan",
+      "album": "Sarkar 3",
+      "album_art": "https://c.saavncdn.com/345/Sarkar-3-Hindi-2025-20250930143719-150x150.webp",
+      "duration": 243,
+      "played_at": "2027-01-01T16:57:36.483039"
+    },
     {
       "id": "0WQLri4CDcw",
       "title": "शिवरक्षास्तोत्रम् | Shiv Raksha Stotram | Shiva Stotram | Madhvi Madhukar Jha",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/oKdQdqaKwHvIjKZcmB-Q7rUJuQh4FN9aGcKRrUKJPIy69L22C3A3hNzUYilotmwveCyA5cfW8ULXL74oVQ=w1024-h1024-p-l90-rj",
       "duration": 370,
       "played_at": "2026-12-31T11:09:24.763949"
-    },
-    {
-      "id": "wlCe8qSgj_8",
-      "title": "Shree Radha Vrindavaneshwari (Stuti)",
-      "artist": "FollowingTushar",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/0lxX8nEDOvn533lKnuSycR3sSzvp5lJCz6hELIJFqgweIPDcOtLLkRbWq8JD9ZKeFKBRXMedgBb7xFUX-g=w1024-h1024-p-l90-rj",
-      "duration": 135,
-      "played_at": "2026-12-31T11:09:24.763953"
     }
   ]
 }
