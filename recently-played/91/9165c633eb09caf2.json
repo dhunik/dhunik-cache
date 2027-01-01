@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "9165c633eb09caf2",
-  "updated_at": "2027-01-01T18:36:33.137Z",
+  "updated_at": "2027-01-01T18:36:34.684Z",
   "songs": [
+    {
+      "id": "tiuvNin5T1k",
+      "title": "Dhaagon Se Baandhaa - Trending Version",
+      "artist": "Arijit Singh, Himesh Reshammiya, Shreya Ghoshal",
+      "album": "Trending Bollywood 1 Min Mix",
+      "album_art": "/storage/emulated/0/Android/data/com.dhunik.app/files/Music/DhunikMusic/Arijit Singh Himesh Reshammiya Shreya Ghoshal - Dhaagon Se Baandhaa - Trending Version [tiuvNin5T1k].jpg",
+      "duration": 0,
+      "played_at": "2026-12-31T21:17:45.994492"
+    },
     {
       "id": "qafDbOHOztk",
       "title": "Jimmy Jimmy Jimmy Aaja",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/jJJChb4pmFaNiXA6QDClrdPpRp0gGUbmSV8Lj1s8dmaCK0-olN3UgWUfc4WRgUvmJcbXneGrvWB13cgF=w1024-h1024-p-l90-rj",
       "duration": 134,
       "played_at": "2026-12-31T01:31:02.278726"
-    },
-    {
-      "id": "JdjFD0Rp-rQ",
-      "title": "Nadiyon Paar (Let the Music Play Again) [From \"Roohi\"]",
-      "artist": "Sachin-Jigar, Rashmeet Kaur, Shamur, I.P. Singh",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/RGNs8w-LDHjEup9UL6Q3a9oA6bQF2qeYg95955kNC6gbUW_xvwbXeHvmSYOoRB8W-fqc6ASjJBV8ETVu=w1024-h1024-p-l90-rj",
-      "duration": 165,
-      "played_at": "2026-12-31T01:30:59.084142"
     }
   ]
 }
