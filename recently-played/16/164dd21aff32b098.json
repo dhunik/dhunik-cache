@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "164dd21aff32b098",
-  "updated_at": "2027-01-02T07:37:27.087Z",
+  "updated_at": "2027-01-02T07:41:00.843Z",
   "songs": [
+    {
+      "id": "9ZPY9ZopT0k",
+      "title": "Jadu Hai Nasha Hai",
+      "artist": "Shreya Ghoshal",
+      "album": "Shreya Ghoshal",
+      "album_art": "https://yt3.googleusercontent.com/b1xfEkdFpek_9PWpabCLEFnI9kRmHO7h2ZfZpJ_KfRfdHW1DjkA8af9fuN0vFzjreBTNpG8-cAPz3imO=w1024-h1024-p-l90-rj",
+      "duration": 330,
+      "played_at": "2027-01-02T13:11:01.071784"
+    },
     {
       "id": "NWteiffQNlw",
       "title": "I Met Her Again",
