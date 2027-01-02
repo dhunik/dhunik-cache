@@ -1,394 +1,169 @@
 {
   "v": 1,
   "user_hash": "d1afca039c66e524",
-  "updated_at": "2027-01-02T03:34:47.243Z",
+  "updated_at": "2027-01-02T13:03:10.392Z",
   "songs": [
     {
-      "id": "C8jPIYVL",
-      "title": "Mahishasur Mardani",
-      "artist": "Glamima",
-      "album": "Mahishasur Mardani",
-      "album_art": "https://c.saavncdn.com/579/Mahishasur-Mardani-Hindi-2026-20260223182812-150x150.webp",
-      "duration": 190,
-      "played_at": "2027-01-02T07:52:51.311369"
-    },
-    {
-      "id": "8zL3TKTW04k",
-      "title": "Mahamrityunjay Mantra",
-      "artist": "Om Voices",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/AFETd7aJaGl_jdNj3Lcmcx-v21f8Uc4_w1iK_5b_JocOZcVLkYqTw_p-5yieQYg70zJUVvoZ49tCK6TRfA=w1024-h1024-p-l90-rj",
-      "duration": 297,
-      "played_at": "2027-01-02T08:11:26.671562"
-    },
-    {
-      "id": "6Vj-rz63",
-      "title": "Mahishasura Mardini Stotram",
-      "artist": "Rita Thyagarajan, Om Voices",
-      "album": "Devi Maha Stotras",
-      "album_art": "https://c.saavncdn.com/536/Devi-Maha-Stotras-Telugu-2018-20181022-150x150.jpg",
-      "duration": 746,
-      "played_at": "2027-01-02T07:58:57.982785"
-    },
-    {
-      "id": "dHPmZG1J",
-      "title": "Mahishasura Mardini (Ayi Giri Nandini)",
-      "artist": "B. Ramana, Vijayalakshmi Sharma",
-      "album": "Mahishasura Mardhini - Devi Sthothrams - Ashtakams",
-      "album_art": "https://c.saavncdn.com/682/Mahishasura-Mardhini-Devi-Sthothrams-Ashtakams-2007-150x150.jpg",
-      "duration": 780,
-      "played_at": "2027-01-02T07:57:14.151679"
-    },
-    {
-      "id": "z5zaZgbuaR8",
-      "title": "Shree Hari Stotram",
-      "artist": "G. Gayathri Devi, Saindhavi, Priya, R. Shruti",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/ErgGSU9aERIAsD3_E8Qlefn02tyGjGqyWMuPAMNz62BqNywddwOVptbjOdYRAPPBus8R28kMsDbRWmxR=w1024-h1024-p-l90-rj",
-      "duration": 279,
-      "played_at": "2027-01-02T07:56:56.049960"
-    },
-    {
-      "id": "-Ibv-TsT",
-      "title": "Mahishasura Mardini Stotram",
-      "artist": "Kannu Here",
-      "album": "Mahishasura Mardini Stotram",
-      "album_art": "https://c.saavncdn.com/230/Mahishasura-Mardini-Stotram-Hindi-2025-20250614103044-150x150.webp",
-      "duration": 809,
-      "played_at": "2027-01-02T07:52:57.305045"
-    },
-    {
-      "id": "zZe7I6qucHM",
-      "title": "Shree Ram Chandra Kripalu Bhajman",
-      "artist": "mohit pathak",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/RZadKv38YNX5l3-lBU-yeGthdb6DdO-KUeQoKmQLD41-W1WJqiSGOn-KJqnyFJKNeZ4U79ZvitVE_aLW=w1024-h1024-p-l90-rj",
-      "duration": 206,
-      "played_at": "2027-01-02T07:52:05.268306"
-    },
-    {
-      "id": "kzSxEqrtO2w",
-      "title": "Madhurashtakam",
-      "artist": "Agam Aggarwal",
-      "album": "Madhurashtakam",
-      "album_art": "https://yt3.googleusercontent.com/Pg6tYiapMFcYZQ-OLDNYY3WYa53ZGm_Yo88kbsmZBu68ANdDFBGuAw781LOV6LK1o218Mi83Wbu--O1j=w1024-h1024-p-l90-rj",
-      "duration": 401,
-      "played_at": "2027-01-02T07:45:21.078181"
-    },
-    {
-      "id": "XxVJP9Vq",
-      "title": "Bajrang Baan",
-      "artist": "Sunil Kapoor, Gul Saxena",
-      "album": "Bajrang Baan - Zee Music Devotional",
-      "album_art": "https://c.saavncdn.com/535/Bajrang-Baan-Zee-Music-Devotional-Hindi-2019-20201016115539-150x150.webp",
-      "duration": 428,
-      "played_at": "2027-01-02T07:43:29.354602"
-    },
-    {
-      "id": "XmS9GTQuAhs",
-      "title": "Deva Shree Ganesha",
-      "artist": "Ajay-Atul",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/8R_aFURgdR4cGtk_ScZpX2UoQFqW5x7MOeFSvoh7yvdlK6UJ0tk6zEuyxxv2xhTt2-6OhqKWAsAhZeU=w1024-h1024-p-l90-rj",
-      "duration": 357,
-      "played_at": "2027-01-02T07:42:40.289549"
-    },
-    {
-      "id": "Dlj25bU6",
-      "title": "Shendur Laal Chadhayo (Aarti)",
-      "artist": "Ravindra Sathe",
-      "album": "Vaastav: The Reality",
-      "album_art": "https://c.saavncdn.com/691/Vaastav-The-Reality-Hindi-1999-20221206202815-150x150.webp",
-      "duration": 193,
-      "played_at": "2027-01-02T07:39:26.840099"
-    },
-    {
-      "id": "WF180CSZ",
-      "title": "Bhajan Jamming - Shri Krishna Govind Hare Murari(Remix By Kedrock)",
-      "artist": "Jubin Nautiyal, Tulsi Kumar, Devi Chitralekha, Sachet Tandon, Parampara Tandon, Siddharth Mohan, Kavita Seth, Raaj Aashoo, Payal Dev, Shriyansh Pratap Singh, Sachet-Parampara, Bawa Gulzar, Pankaj Narayan, Rashmi-Virag, Harshit Vishwakarma, Traditional, Manoj Muntashir, Vishal Bagh, Mohit Bajpai, Murali Agarwal",
-      "album": "Jubin Nautiyal, Tulsi Kumar, Devi Chitralekha, Sachet Tandon, Parampara Tandon, Siddharth Mohan, Kavita Seth, Raaj Aashoo, Payal Dev, Shriyansh Pratap Singh, Sachet-Parampara, Bawa Gulzar, Pankaj Narayan, Rashmi-Virag, Harshit Vishwakarma, Traditional, Manoj Muntashir, Vishal Bagh, Mohit Bajpai, Murali Agarwal",
-      "album_art": "https://c.saavncdn.com/884/Bhajan-Jamming-Shri-Krishna-Govind-Hare-Murari-Hindi-2026-20260117181011-150x150.webp",
-      "duration": 617,
-      "played_at": "2027-01-02T07:26:42.008487"
+      "id": "kX_QK6T5_4E",
+      "title": "Tum Se Tum Tak",
+      "artist": "Niyam",
+      "album": "Tum Se Tum Tak",
+      "album_art": "https://yt3.googleusercontent.com/h1b0w3PnSYN_j9FR9SQypVeHpeAc6HSsIZ1a_rY79bRHX4bTzp5jLkUWorAOBgoZb3QYLGgXvMfdOSKofA=w544-h544-l90-rj",
+      "duration": 158,
+      "played_at": "2027-01-02T13:03:07.627Z"
     },
     {
       "id": "K3l_xbpvSZc",
       "title": "Radha Naam Sankirtan at Yulla Kanda",
       "artist": "Agam Aggarwal",
-      "album": "Agam Aggarwal",
+      "album": "Radha Naam Sankirtan at Yulla Kanda",
       "album_art": "https://yt3.googleusercontent.com/u9Jr_jF58sddPm3x368jiGuQtSybQYHWtK56m_-LtTftv-6EmYv9gnUttfjPVg3aqo0k15PPgj4OEaqcww=w1024-h1024-p-l90-rj",
       "duration": 749,
-      "played_at": "2027-01-02T07:15:36.120798"
+      "played_at": "2027-01-02T13:03:07.627Z"
     },
     {
-      "id": "TsCCCOlo-aI",
-      "title": "Tere Bina Na Guzara E",
-      "artist": "Josh Brar",
-      "album": "Josh Brar",
-      "album_art": "https://yt3.googleusercontent.com/RjjrZBf898wUvc8SCwUzVO-DYuegWxlTvKaTIyRQugjGXLkD4ZM1iOyxgqZMrGvptcQfmjNeG6lwrmXUhw=w1024-h1024-p-l90-rj",
-      "duration": 221,
-      "played_at": "2027-01-02T07:11:51.980920"
+      "id": "aH8TAd2I3HE",
+      "title": "Har Jagah",
+      "artist": "kanne",
+      "album": "Har Jagah",
+      "album_art": "https://yt3.googleusercontent.com/09QDl00-TG-7Oq8PL4cA0cuQWMVovMw6XCE_AzCt7ZnKI2l67-gqO3fuNHMJHKrjSLdKxlUHYQMSieAS=w544-h544-l90-rj",
+      "duration": 231,
+      "played_at": "2027-01-02T13:03:07.627Z"
     },
     {
-      "id": "Gs08q9Gb19A",
-      "title": "Zaroor",
-      "artist": "Aparshakti Khurana, Savi Kahlon",
-      "album": "Aparshakti Khurana, Savi Kahlon",
-      "album_art": "https://yt3.googleusercontent.com/QFG49_UqHcAAf0jzJ9XHlyRw2-5nu8N496wTrDpYfZrY9dirQ6P8Ntc6eUSVJLoKDMrH93UrBPR5JNT8zw=w1024-h1024-p-l90-rj",
-      "duration": 176,
-      "played_at": "2027-01-02T01:21:54.152246"
+      "id": "hqC4Y_GA",
+      "title": "Shri Ram Jaanki Baithe Hai",
+      "artist": "Ram Kumar Lakha",
+      "album": "Shri Ram Jaanki Baithe Hai",
+      "album_art": "https://c.saavncdn.com/432/Shri-Ram-Jaanki-Baithe-Hai-Hindi-2022-20220405130730-500x500.jpg",
+      "duration": 515,
+      "played_at": "2027-01-02T13:03:07.627Z"
     },
     {
-      "id": "NWteiffQNlw",
-      "title": "I Met Her Again",
-      "artist": "Maan Panu, tav",
-      "album": "Maan Panu, tav",
-      "album_art": "https://yt3.googleusercontent.com/e18Pvvya-R8Kilbdh5-UwOhhf3Yd-BGWzvdF7oB6wzCWeiB1Uv47tInVeHMAPy8z2vYtwo6CwUQXLZO1rQ=w1024-h1024-p-l90-rj",
-      "duration": 217,
-      "played_at": "2027-01-02T01:16:59.920292"
+      "id": "IPYbcAPa",
+      "title": "Narayan Mil Jayega",
+      "artist": "Payal Dev, Jubin Nautiyal",
+      "album": "Narayan Mil Jayega",
+      "album_art": "https://c.saavncdn.com/515/Narayan-Mil-Jayega-Hindi-2023-20231219171003-150x150.jpg",
+      "duration": 280,
+      "played_at": "2027-01-02T13:03:07.627Z"
     },
     {
-      "id": "sRfXrLI3",
-      "title": "Ye Tune Kya Kiya",
-      "artist": "Pritam",
-      "album": "Once Upon A Time In Mumbaai Dobara",
-      "album_art": "https://c.saavncdn.com/243/Once-Upon-A-Time-In-Mumbaai-Dobara-2013-150x150.jpg",
-      "duration": 314,
-      "played_at": "2027-01-02T00:45:34.887886"
+      "id": "hiIEM5f-ZUA",
+      "title": "Ae Ajnabee | Coke Studio Bharat",
+      "artist": "Aditya Rikhari, Ravator, Kutle Khan",
+      "album": "Ae Ajnabee | Coke Studio Bharat",
+      "album_art": "https://yt3.googleusercontent.com/E4HmA2ncMxLTvDheazaHx4S7eAzTPQn3wnETqeExkblsjcM46ubmKEKhumavB26MrseoiFb1qWeLtKVzvA=w544-h544-l90-rj",
+      "duration": 260,
+      "played_at": "2027-01-02T13:03:07.627Z"
     },
     {
-      "id": "lDER6fXN",
-      "title": "Ganpati Aarti (Jai Dev Jai Dev) (Ganpati 2026)",
-      "artist": "Rohan Vinayak, Amitabh Bachchan",
-      "album": "Sarkar 3",
-      "album_art": "https://c.saavncdn.com/345/Sarkar-3-Hindi-2025-20250930143719-150x150.webp",
-      "duration": 243,
-      "played_at": "2027-01-01T16:57:36.483039"
+      "id": "-A_r9MKHPLw",
+      "title": "Yeh Duniya",
+      "artist": "Curtain Blue",
+      "album": "Yeh Duniya",
+      "album_art": "https://yt3.googleusercontent.com/x2k7DgCS726jNU27XGwG6JLRd9rsiE9AqF-hXDf8XfFfnxUtRDbzUZ7sCvHDSV1Bo1XJwA4LN_BaAELK=w544-h544-l90-rj",
+      "duration": 156,
+      "played_at": "2027-01-02T13:03:07.627Z"
     },
     {
-      "id": "0WQLri4CDcw",
-      "title": "शिवरक्षास्तोत्रम् | Shiv Raksha Stotram | Shiva Stotram | Madhvi Madhukar Jha",
-      "artist": "Madhvi Madhukar",
-      "album": "",
-      "album_art": "https://i.ytimg.com/vi/0WQLri4CDcw/hq720.jpg?sqp=-oaymwEKCNUGEN8DIABIWg&rs=AMzJL3lbMvkKWaidaEt_WcdDZBf_YRPpEQ",
-      "duration": 189,
-      "played_at": "2027-01-01T14:25:15.590508"
-    },
-    {
-      "id": "4tRx6gefeiY",
-      "title": "Mantra Pushpanjali",
-      "artist": "Suresh Wadkar",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/d0Yl-1SCc9f7ZiYlRaoIh5f6b90uw8AcOIy712Yz4FwOGh2mjgw84pd77JNpI9eUn7Rb-_S36xaaPfs=w1024-h1024-p-l90-rj",
-      "duration": 183,
-      "played_at": "2027-01-01T14:22:08.183554"
-    },
-    {
-      "id": "xGOHJYl0",
-      "title": "Ganpati Atharvashirsha",
-      "artist": "Suresh Wadkar",
-      "album": "Ganpati Atharvashirsha",
-      "album_art": "https://c.saavncdn.com/106/Ganpati-Atharvashirsha-Marathi-2021-20250715231510-150x150.webp",
-      "duration": 545,
-      "played_at": "2027-01-01T14:13:02.739141"
-    },
-    {
-      "id": "01cFTFP98PY",
-      "title": "Mere sohneya",
-      "artist": "Mukul Garg",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/WECUdhN1NpnR-GJ7KCDV155LcxE1h79pe_gn9AoFF8YdAhN_qHjTyvvDx0cFg5-gToitNIHF-CtxEPc=w1024-h1024-p-l90-rj",
-      "duration": 176,
-      "played_at": "2027-01-01T14:12:42.033029"
-    },
-    {
-      "id": "6XuzfXwK",
-      "title": "Sorry Sorry",
-      "artist": "Pawan Singh",
-      "album": "Bhojpuriya Raja",
-      "album_art": "https://c.saavncdn.com/936/Bhojpuriya-Raja-Bhojpuri-2016-150x150.webp",
-      "duration": 151,
-      "played_at": "2026-12-31T20:22:42.688308"
-    },
-    {
-      "id": "095cGCaU",
-      "title": "Radhe Radhe Barsane Wali Radhe",
-      "artist": "Bihari Ji",
-      "album": "Radhe Radhe Barsane Wali Radhe",
-      "album_art": "https://c.saavncdn.com/035/Radhe-Radhe-Barsane-Wali-Radhe-Hindi-2022-20220913102408-150x150.webp",
-      "duration": 2693,
-      "played_at": "2026-12-31T19:31:47.414300"
-    },
-    {
-      "id": "_bc_ip_c",
-      "title": "Kanhaiya Kanhaiya Pukara Karenge",
-      "artist": "Madhavas Rock Band",
-      "album": "Kanhaiya Kanhaiya Pukara Karenge",
-      "album_art": "https://c.saavncdn.com/007/Kanhaiya-Kanhaiya-Pukara-Karenge-Hindi-2022-20220314074503-150x150.webp",
-      "duration": 466,
-      "played_at": "2026-12-31T19:31:07.650133"
-    },
-    {
-      "id": "w4rs-ta2",
-      "title": "Kanhaiya Kanhaiya Pukara Karenge",
-      "artist": "Nandlal Chhanga",
-      "album": "Kanhaiya Kanhaiya Pukara Karenge",
-      "album_art": "https://c.saavncdn.com/872/Kanhaiya-Kanhaiya-Pukara-Karenge-Hindi-2023-20230321103507-150x150.webp",
-      "duration": 101,
-      "played_at": "2026-12-31T19:29:05.465920"
-    },
-    {
-      "id": "kX_QK6T5_4E",
-      "title": "Tum Se Tum Tak",
+      "id": "DEqnjQ2sblQ",
+      "title": "Iraada",
       "artist": "Niyam",
+      "album": "Iraada",
+      "album_art": "https://yt3.googleusercontent.com/DYN4DpRKSxYawjgokeMvmawwBYGtJV7PFV5l7ju1EJ90vXsKsuIqWFxws4Bvf7Ljwlk3gogM1Yih6z9A=w544-h544-l90-rj",
+      "duration": 260,
+      "played_at": "2027-01-02T13:03:07.627Z"
+    },
+    {
+      "id": "6F5ZpDuRu38",
+      "title": "Mainu Dekheya",
+      "artist": "Kartik-Srijan",
+      "album": "Mainu Dekheya",
+      "album_art": "https://yt3.googleusercontent.com/sdf0bYttFFfWMgfbY1smFPBJSqOqg5I2iSJfJq7YMPmekxrGpUAnVJ20pvRiN7fIyDulYKwVkyxPr0VC=w544-h544-l90-rj",
+      "duration": 249,
+      "played_at": "2027-01-02T13:03:07.627Z"
+    },
+    {
+      "id": "SccjeyVlo2g",
+      "title": "Parwaaz",
+      "artist": "Farak, 10A",
+      "album": "Deewar Ke Uss Paar",
+      "album_art": "https://yt3.googleusercontent.com/baKj1lixAtp3ph5QCFDeq9az5ScBPG9UdZxMkvAhxp4axUo1cf5-sGBPvLybuOtqNSYFobyby9cwv_U=w544-h544-l90-rj",
+      "duration": 159,
+      "played_at": "2027-01-02T13:03:07.627Z"
+    },
+    {
+      "id": "OUilrtigWGg",
+      "title": "Taare",
+      "artist": "Farak, 10A",
+      "album": "Deewar Ke Uss Paar",
+      "album_art": "https://yt3.googleusercontent.com/baKj1lixAtp3ph5QCFDeq9az5ScBPG9UdZxMkvAhxp4axUo1cf5-sGBPvLybuOtqNSYFobyby9cwv_U=w544-h544-l90-rj",
+      "duration": 155,
+      "played_at": "2027-01-02T13:03:07.627Z"
+    },
+    {
+      "id": "rREZr4oCv_g",
+      "title": "Hey Kharari",
+      "artist": "Sadhu Tiwari",
+      "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
+      "album_art": "https://yt3.googleusercontent.com/Arv93jzh4R-cY1yEusDzcPCZzUuSIpHiyggsYeR38hdWXtkKvx9TIyvR3R6G9YYry7kVe349VDwvVcLB=w544-h544-l90-rj",
+      "duration": 163,
+      "played_at": "2027-01-02T13:03:07.627Z"
+    },
+    {
+      "id": "CG_UvUINsKs",
+      "title": "Maine Tere Hi Bharose",
+      "artist": "Suneel Lodhi",
+      "album": "Hanuman Ansh (Original Motion Picture Soundtrack)",
+      "album_art": "https://yt3.googleusercontent.com/Arv93jzh4R-cY1yEusDzcPCZzUuSIpHiyggsYeR38hdWXtkKvx9TIyvR3R6G9YYry7kVe349VDwvVcLB=w544-h544-l90-rj",
+      "duration": 177,
+      "played_at": "2027-01-02T13:03:07.627Z"
+    },
+    {
+      "id": "JBrx_OoJ",
+      "title": "Aaj Bhi 2",
+      "artist": "Vishal Mishra",
+      "album": "Aaj Bhi 2",
+      "album_art": "https://c.saavncdn.com/967/Aaj-Bhi-2-Hindi-2024-20240910053147-150x150.jpg",
+      "duration": 259,
+      "played_at": "2027-01-02T13:03:07.627Z"
+    },
+    {
+      "id": "wlCe8qSgj_8",
+      "title": "Shree Radha Vrindavaneshwari (Stuti)",
+      "artist": "FollowingTushar",
       "album": "",
-      "album_art": "https://yt3.googleusercontent.com/h1b0w3PnSYN_j9FR9SQypVeHpeAc6HSsIZ1a_rY79bRHX4bTzp5jLkUWorAOBgoZb3QYLGgXvMfdOSKofA=w1024-h1024-p-l90-rj",
-      "duration": 158,
-      "played_at": "2026-12-31T17:19:02.263463"
-    },
-    {
-      "id": "xe6tbJ2Eojs",
-      "title": "Afsana",
-      "artist": "Niyam",
-      "album": "Afsana",
-      "album_art": "https://yt3.googleusercontent.com/64CExp-czWpxSVTccO1U_cPEJNTPXqyfSO-3Q-abQao_hz_38R9oNcCGIf5Avv_1B1Wp5OuH954_DrOi=w1024-h1024-p-l90-rj",
-      "duration": 186,
-      "played_at": "2026-12-31T17:15:56.329413"
-    },
-    {
-      "id": "su4lw9Adj74",
-      "title": "Hare Murari",
-      "artist": "Raj Barman",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/szk6sinY25eYdveS46KE_II8SyCumDxC8h6SGS5UVtCTcbtPh0fg_cW3Fo-c_J3nBXMV9Sh6va36pi3-=w1024-h1024-p-l90-rj",
-      "duration": 152,
-      "played_at": "2026-12-31T17:00:06.104838"
-    },
-    {
-      "id": "p4m3CzVSm_Y",
-      "title": "Shyama Aan Baso Lofi Flip",
-      "artist": "Parampara Tandon, Sachet Tandon, Iampratheek, Sachet-Parampara",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/kYWrKbD5rTQrcmSTJzaaAHjzr06l1LD3D9E5g8vTvYNnfKaobJPE_73w_LwaAqj9deQDbWWkcru8oLU=w1024-h1024-p-l90-rj",
-      "duration": 218,
-      "played_at": "2026-12-31T16:56:28.494454"
-    },
-    {
-      "id": "_Y3vCU_IBZQ",
-      "title": "Shri Ram Ki Gali Mein Tum Jana",
-      "artist": "Tulsi Kumar, Raju Das, Jai Shankar Choudhary",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/MthXRLpRK-qrrURD6EgGspXJUqYKbV1VUJnhlSkh-lOe60VRbWNAIeOjFNQXredVI1x6taRHVHFSLwVW=w1024-h1024-p-l90-rj",
-      "duration": 262,
-      "played_at": "2026-12-31T16:52:06.720496"
-    },
-    {
-      "id": "gsvBnf3Je8A",
-      "title": "Shree Krishna Janmashtami Special Mashup(Remix By Kedrock,Sd Style)",
-      "artist": "Jubin Nautiyal",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/2xMdPYRecuVgZfl5ilzx3-zxJDpdPqkHigCZzTRVXjfdFXERK6Ds8TXRt0WA3KHOEQmmeGcjbcjJ6lIt=w1024-h1024-p-l90-rj",
-      "duration": 174,
-      "played_at": "2026-12-31T16:51:52.646517"
-    },
-    {
-      "id": "UUkHFCSTS1I",
-      "title": "Shri Krishna Mashup",
-      "artist": "Payal Dev, Aditya Dev",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/JW_C6HJxR1DbRBZMWJjJdzCRwlr_XZiSCfgKzMkBwNmOrNfkCFfH_4OOpiIaJPPx-L0PoSICBRhRhQGv=w1024-h1024-p-l90-rj",
-      "duration": 264,
-      "played_at": "2026-12-31T16:50:36.713472"
-    },
-    {
-      "id": "f5yRY3GuIJQ",
-      "title": "Meri Jhopdi Ke Bhaag (Ram Aayenge)",
-      "artist": "Simpal Kharel, Raaj Aashoo, Seepi Jha",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/8RWlNeePSrTPJccoWfGoWtppr73Y0DWUFYjYWfBzy-XNw0MeG96lSEL6q01Hma0K45dD3R8CoSy8GjkUYw=w1024-h1024-p-l90-rj",
-      "duration": 180,
-      "played_at": "2026-12-31T16:49:54.621737"
-    },
-    {
-      "id": "pU-pXgrA8zE",
-      "title": "Har Har Gange (From \"Batti Gul Meter Chalu\")",
-      "artist": "Arijit Singh, Sachet-Parampara",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/LCoJYfA1hSb3zMqn-h_5Q0O4oaclbtZaLA6yY8hNcGikZc4mj3aRc2e7wXehdPrxja8zFBWgYE9gNMoT=w1024-h1024-p-l90-rj",
-      "duration": 183,
-      "played_at": "2026-12-31T16:47:47.650902"
-    },
-    {
-      "id": "HDk0QxcLBH4",
-      "title": "Bhajan Jamming - Govind Bolo Hari Gopal Bolo(Remix By Kedrock)",
-      "artist": "Jubin Nautiyal, Parampara Tandon, Sachet Tandon, Tulsi Kumar",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/Ack_cnzTdUKbIulXNLtpgfstt9UG6sRkgTnPvUUiOork8JpKVm-MHK15bi3CuJlDEM_uw1gsEDV2HlxM=w1024-h1024-p-l90-rj",
-      "duration": 487,
-      "played_at": "2026-12-31T16:47:21.083639"
-    },
-    {
-      "id": "z3aFYdRa",
-      "title": "Bhajan",
-      "artist": "Pandit Bhimsen Joshi",
-      "album": "Vocal Phenomenal Live",
-      "album_art": "https://c.saavncdn.com/908/Vocal-Phenomenal-Live-Hindi-2012-150x150.jpg",
-      "duration": 812,
-      "played_at": "2026-12-31T16:23:23.366716"
-    },
-    {
-      "id": "g3LThx6Rftw",
-      "title": "Ve Haaniyaan",
-      "artist": "Danny, Avvy Sra, Sagar",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/kyxbSnL8uk_sHtH2TSsVhiMbKm4HThBZkvab30W3v9CyKMB8ZbZ44m4fvnn4BdJdICOlIr_EpAb63zxE=w1024-h1024-p-l90-rj",
-      "duration": 240,
-      "played_at": "2026-12-31T16:23:08.961103"
-    },
-    {
-      "id": "XFOVXD1qttc",
-      "title": "Suniyan Suniyan",
-      "artist": "Juss, Mixsingh",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/1Rik9Jho_LZKBUiUnxR3h8oLhdquioSjV397tkNe66_PK7zbehd1Hy7ZAX25OebqXuTjj4bl0kFGBc_M=w1024-h1024-p-l90-rj",
-      "duration": 198,
-      "played_at": "2026-12-31T16:21:24.716327"
-    },
-    {
-      "id": "lnY-RsN1Hr0",
-      "title": "Deewaana Deewaana",
-      "artist": "A.R. Rahman",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/5AWXYskfu5i-fPpoUFIHgz3MLyPzWs7njVfig6KHVy1tdyiyeCiIkDBU00itkwriIhQmgXl6KNs9Jlvf=w1024-h1024-p-l90-rj",
-      "duration": 338,
-      "played_at": "2026-12-31T16:18:10.198265"
-    },
-    {
-      "id": "s2wDgPRtj1Y",
-      "title": "Kabhi Usey Noor Noor Kehta Hoon (Trending Version)",
-      "artist": "Diljit Dosanjh, Shankar Ehsaan Loy, Gulzar",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/fQBCabMaxPLIf5UDsMWrkoOTMUWVnqEfZXqo-c_Ra5dkHX4iAO_TVrkzqLDmvV2lg3T3u14wcJhf4-X6aA=w1024-h1024-p-l90-rj",
+      "album_art": "https://yt3.googleusercontent.com/0lxX8nEDOvn533lKnuSycR3sSzvp5lJCz6hELIJFqgweIPDcOtLLkRbWq8JD9ZKeFKBRXMedgBb7xFUX-g=w1024-h1024-p-l90-rj",
       "duration": 135,
-      "played_at": "2026-12-31T16:15:55.907807"
+      "played_at": "2027-01-02T13:03:07.627Z"
     },
     {
-      "id": "U_nAFr9tLYg",
-      "title": "Dooron Dooron",
-      "artist": "Paresh Pahuja, Shiv Tandan, Meghdeep Bose",
+      "id": "3rJ4HVA9cII",
+      "title": "Shiv Panchakshar Stotra",
+      "artist": "Religious India",
       "album": "",
-      "album_art": "https://yt3.googleusercontent.com/yAAM510q0Zh1GZ9lOCxGhA8OKVB3egQtPt-Nlh8jKRPaTLgPjuvS-5egEfOdmQBstNEcp_JjXMYkr1U=w1024-h1024-p-l90-rj",
-      "duration": 216,
-      "played_at": "2026-12-31T16:12:36.668830"
+      "album_art": "https://yt3.googleusercontent.com/v3stDwVzFWljC-e1k_-itAewn11c7rlGfaPXhD_Ci37ul7ARaqSKSZpm-7GRO_ZKk1CV1-NlVzOJhWk=w1024-h1024-p-l90-rj",
+      "duration": 162,
+      "played_at": "2027-01-02T13:03:07.627Z"
     },
     {
-      "id": "jcAn44985E0",
-      "title": "Ye Tune Kya Kiya",
-      "artist": "Pritam, Javed Bashir, Rajat Arora",
+      "id": "OwLThk-qBzA",
+      "title": "Shri Raghuvar Komal Kamal Nayan Ko Pehnao Jaimala",
+      "artist": "Indresh Upadhyay, Siddharth Amit Bhavsar, Ravindra Jain",
       "album": "",
-      "album_art": "https://yt3.googleusercontent.com/R_QicRMB-xkzL9da-ECxhlQISUiLkaWYKbBZPzm-wk7tkRtEw3PDFYqd2aUWjlpT1YWvVFPJ17NBhjWE=w1024-h1024-p-l90-rj",
-      "duration": 315,
-      "played_at": "2026-12-31T16:11:16.895038"
+      "album_art": "https://yt3.googleusercontent.com/zm1r8A6SDaWohaLBMce3emuXAEg53W80V6BKPBH-J3wRhg1gznlRt6ghfD_ykR4YRDDek1rz8fczY9R1=w1024-h1024-p-l90-rj",
+      "duration": 297,
+      "played_at": "2027-01-02T13:03:07.627Z"
+    },
+    {
+      "id": "BBKtd97j4xs",
+      "title": "Vrindavan Ramyasthan",
+      "artist": "Agam Aggarwal",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/oKdQdqaKwHvIjKZcmB-Q7rUJuQh4FN9aGcKRrUKJPIy69L22C3A3hNzUYilotmwveCyA5cfW8ULXL74oVQ=w1024-h1024-p-l90-rj",
+      "duration": 370,
+      "played_at": "2027-01-02T13:03:07.627Z"
     },
     {
       "id": "XffsuRCvg2k",
@@ -397,7 +172,7 @@
       "album": "",
       "album_art": "https://yt3.googleusercontent.com/X4kTnSnizl6MSiCuDz5PxKYSaZjhbd2OuwuKAIojTFLyv3e9xVWKRiiToAAiDT95nkxbKUqHRamf2cGn=w1024-h1024-p-l90-rj",
       "duration": 208,
-      "played_at": "2026-12-31T16:08:26.823517"
+      "played_at": "2027-01-02T13:03:07.627Z"
     },
     {
       "id": "Vug4YLiIsaU",
@@ -406,34 +181,7 @@
       "album": "",
       "album_art": "https://yt3.googleusercontent.com/jm8eCdG8nXSZf_GCozvo4hjFs1IHiKzdIoDJmj70xIgMnj5BkX93BaFmqP1LZK_oytR1KngKuZ5edqoM=w1024-h1024-p-l90-rj",
       "duration": 185,
-      "played_at": "2026-12-31T15:42:18.177134"
-    },
-    {
-      "id": "hiIEM5f-ZUA",
-      "title": "Ae Ajnabee | Coke Studio Bharat",
-      "artist": "Aditya Rikhari, Ravator, Kutle Khan",
-      "album": "Aditya Rikhari, Ravator, Kutle Khan",
-      "album_art": "https://yt3.googleusercontent.com/E4HmA2ncMxLTvDheazaHx4S7eAzTPQn3wnETqeExkblsjcM46ubmKEKhumavB26MrseoiFb1qWeLtKVzvA=w544-h544-l90-rj",
-      "duration": 260,
-      "played_at": "2026-12-31T15:31:04.186323"
-    },
-    {
-      "id": "SccjeyVlo2g",
-      "title": "Parwaaz",
-      "artist": "Farak, 10A",
-      "album": "Farak, 10A",
-      "album_art": "https://yt3.googleusercontent.com/baKj1lixAtp3ph5QCFDeq9az5ScBPG9UdZxMkvAhxp4axUo1cf5-sGBPvLybuOtqNSYFobyby9cwv_U=w544-h544-l90-rj",
-      "duration": 159,
-      "played_at": "2026-12-31T15:28:11.238734"
-    },
-    {
-      "id": "DEqnjQ2sblQ",
-      "title": "Iraada",
-      "artist": "Niyam",
-      "album": "Niyam",
-      "album_art": "https://yt3.googleusercontent.com/DYN4DpRKSxYawjgokeMvmawwBYGtJV7PFV5l7ju1EJ90vXsKsuIqWFxws4Bvf7Ljwlk3gogM1Yih6z9A=w544-h544-l90-rj",
-      "duration": 260,
-      "played_at": "2026-12-31T13:34:54.754610"
+      "played_at": "2027-01-02T13:03:07.627Z"
     },
     {
       "id": "lG3RpIqP3CU",
@@ -442,7 +190,7 @@
       "album": "Abhijeet Srivastava, Siddhant Bhosle, Shayra Apoorva",
       "album_art": "https://yt3.googleusercontent.com/74TRQ0n9U5BqxPA0Nqf110vNpHITDTjKoGpiQAmI8Uwe3apsaBaRI2RY36zwzdZp4QCnfZU1GDWjqnBQ=w544-h544-l90-rj",
       "duration": 212,
-      "played_at": "2026-12-31T13:31:22.729987"
+      "played_at": "2027-01-02T13:03:07.627Z"
     },
     {
       "id": "OpL108TfTDI",
@@ -451,7 +199,196 @@
       "album": "KD, Komal Chaudhary",
       "album_art": "https://yt3.googleusercontent.com/abzzPTgnrYj-4ZSIt7AkL__T6m2m4SoRxVjlKRPhb8fTuvooAfHZQnYZc4fqWat5sqt0MPnZ4zZ-nVE=w544-h544-l90-rj",
       "duration": 248,
-      "played_at": "2026-12-31T13:27:14.350955"
+      "played_at": "2027-01-02T13:03:07.627Z"
+    },
+    {
+      "id": "xJXKnSPQiSE",
+      "title": "Naam Tera",
+      "artist": "Ndee Kundu",
+      "album": "Ndee Kundu",
+      "album_art": "https://yt3.googleusercontent.com/3PfQSpae_IBOYZU5_ub_nmrt33TpukLRAwj1TW2l272ifzjY4ZNr8FxfZc0NT7wRIgvx5qtz8Wb9SopR=w544-h544-l90-rj",
+      "duration": 198,
+      "played_at": "2027-01-02T13:03:07.627Z"
+    },
+    {
+      "id": "Q5IxIqtMQ7c",
+      "title": "Chaand",
+      "artist": "Maahir, Kaabil, Suyash",
+      "album": "Maahir, Kaabil, Suyash",
+      "album_art": "https://yt3.googleusercontent.com/3RKc88IDErLyX7I-lYWS7JQWqxux1HqixwHjAZzZZYfikblZE_-Uob6RWeB0sSAnBtJps3VzOTV5Kzu_=w544-h544-l90-rj",
+      "duration": 198,
+      "played_at": "2027-01-02T13:03:07.627Z"
+    },
+    {
+      "id": "3ZhGgyL7rtc",
+      "title": "Long Way From Home",
+      "artist": "MC SQUARE, Radhika Bhide, Wicked Sunny, Cyril",
+      "album": "MC SQUARE, Radhika Bhide, Wicked Sunny, Cyril",
+      "album_art": "https://yt3.googleusercontent.com/UnmJkHdBIMdX3OLmF5b6XeHrbS9y0LiDk4RlTFpMWnpjxcTnbCx721ODZ528Z2FDIWVcw9cT6DYLmt4=w544-h544-l90-rj",
+      "duration": 259,
+      "played_at": "2027-01-02T13:03:07.627Z"
+    },
+    {
+      "id": "_KvMXcl5Ano",
+      "title": "Ranjheya Ve",
+      "artist": "Zain Zohaib",
+      "album": "Zain Zohaib",
+      "album_art": "https://yt3.googleusercontent.com/-uj9zg2v_2aqLB6ym1wmHjEWKT4-FIatr6bceuExDuoA99gTJq0EIkKZA1mngxYGpC9Sp0UrsAy1qSwt=w544-h544-l90-rj",
+      "duration": 279,
+      "played_at": "2027-01-02T13:03:07.627Z"
+    },
+    {
+      "id": "aH0FWovgQog",
+      "title": "Zeher",
+      "artist": "Praagya, Jvstsayin",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/At99CD0KSvKyYcY-29vCgbPa9sAxd48GBpdX_nAaGpv-U4zVKNIE2TTwT4CNZSA8YFuRgLLOqlk9i1A=w1024-h1024-p-l90-rj",
+      "duration": 187,
+      "played_at": "2027-01-02T13:03:07.627Z"
+    },
+    {
+      "id": "U04qjtXo7V0",
+      "title": "Paro",
+      "artist": "Aditya Rikhari, UNPLG'd",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/YLIBg-fDFvMkLJIpLzH1mRvLrtjo4Tm1qtQnJaLqMltMqkc9gXvxQkFU3-KYZ2ax70C5l0Fmfl3rVCCB=w1024-h1024-p-l90-rj",
+      "duration": 71,
+      "played_at": "2027-01-02T13:03:07.627Z"
+    },
+    {
+      "id": "cw-Jnb6IIEA",
+      "title": "Dilruba Dilnasheen",
+      "artist": "Rito Riba, Siddhant kaushal",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/cpA5nXLEAaMfitvetyhqN849OLE0M_97RjT0U4sDbZer9VRtdfdFcKj1uWQsK3FiwuT-ZpMgsa-hsGmZ=w1024-h1024-p-l90-rj",
+      "duration": 174,
+      "played_at": "2027-01-02T13:03:07.627Z"
+    },
+    {
+      "id": "RSHjMQeSfQY",
+      "title": "Kho Sa Gaya Hoon",
+      "artist": "OutStation",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/Q0QJNLb9u0KRnWLK728ot4_bVwhAqYm7f2OHTUlaZvQizy6K-oOXHG-2OwerLEIiOik53aJRDOnsqRqx5g=w1024-h1024-p-l90-rj",
+      "duration": 128,
+      "played_at": "2027-01-02T13:03:07.627Z"
+    },
+    {
+      "id": "2YFGwDXU",
+      "title": "Dilhaara",
+      "artist": "Outstation",
+      "album": "You Are Now Heading: OutStation",
+      "album_art": "https://c.saavncdn.com/660/You-Are-Now-Heading-OutStation-Hindi-2026-20261120010235-150x150.webp",
+      "duration": 149,
+      "played_at": "2027-01-02T13:03:07.627Z"
+    },
+    {
+      "id": "6XuzfXwK",
+      "title": "Sorry Sorry",
+      "artist": "Pawan Singh",
+      "album": "Bhojpuriya Raja",
+      "album_art": "https://c.saavncdn.com/936/Bhojpuriya-Raja-Bhojpuri-2016-150x150.webp",
+      "duration": 151,
+      "played_at": "2027-01-02T13:03:07.627Z"
+    },
+    {
+      "id": "HDk0QxcLBH4",
+      "title": "Bhajan Jamming - Govind Bolo Hari Gopal Bolo(Remix By Kedrock)",
+      "artist": "Jubin Nautiyal, Parampara Tandon, Sachet Tandon, Tulsi Kumar",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/Ack_cnzTdUKbIulXNLtpgfstt9UG6sRkgTnPvUUiOork8JpKVm-MHK15bi3CuJlDEM_uw1gsEDV2HlxM=w1024-h1024-p-l90-rj",
+      "duration": 487,
+      "played_at": "2027-01-02T13:03:07.627Z"
+    },
+    {
+      "id": "WF180CSZ",
+      "title": "Bhajan Jamming - Shri Krishna Govind Hare Murari(Remix By Kedrock)",
+      "artist": "Jubin Nautiyal, Tulsi Kumar, Devi Chitralekha, Sachet Tandon, Parampara Tandon, Siddharth Mohan, Kavita Seth, Raaj Aashoo, Payal Dev, Shriyansh Pratap Singh, Sachet-Parampara, Bawa Gulzar, Pankaj Narayan, Rashmi-Virag, Harshit Vishwakarma, Traditional, Manoj Muntashir, Vishal Bagh, Mohit Bajpai, Murali Agarwal",
+      "album": "Bhajan Jamming - Shri Krishna Govind Hare Murari",
+      "album_art": "https://c.saavncdn.com/884/Bhajan-Jamming-Shri-Krishna-Govind-Hare-Murari-Hindi-2026-20260117181011-150x150.webp",
+      "duration": 617,
+      "played_at": "2027-01-02T13:03:07.627Z"
+    },
+    {
+      "id": "z3aFYdRa",
+      "title": "Bhajan",
+      "artist": "Pandit Bhimsen Joshi",
+      "album": "Vocal Phenomenal Live",
+      "album_art": "https://c.saavncdn.com/908/Vocal-Phenomenal-Live-Hindi-2012-150x150.jpg",
+      "duration": 812,
+      "played_at": "2027-01-02T13:03:07.627Z"
+    },
+    {
+      "id": "g3LThx6Rftw",
+      "title": "Ve Haaniyaan",
+      "artist": "Danny, Avvy Sra, Sagar",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/kyxbSnL8uk_sHtH2TSsVhiMbKm4HThBZkvab30W3v9CyKMB8ZbZ44m4fvnn4BdJdICOlIr_EpAb63zxE=w1024-h1024-p-l90-rj",
+      "duration": 240,
+      "played_at": "2027-01-02T13:03:07.627Z"
+    },
+    {
+      "id": "XFOVXD1qttc",
+      "title": "Suniyan Suniyan",
+      "artist": "Juss, Mixsingh",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/1Rik9Jho_LZKBUiUnxR3h8oLhdquioSjV397tkNe66_PK7zbehd1Hy7ZAX25OebqXuTjj4bl0kFGBc_M=w1024-h1024-p-l90-rj",
+      "duration": 198,
+      "played_at": "2027-01-02T13:03:07.627Z"
+    },
+    {
+      "id": "lnY-RsN1Hr0",
+      "title": "Deewaana Deewaana",
+      "artist": "A.R. Rahman",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/5AWXYskfu5i-fPpoUFIHgz3MLyPzWs7njVfig6KHVy1tdyiyeCiIkDBU00itkwriIhQmgXl6KNs9Jlvf=w1024-h1024-p-l90-rj",
+      "duration": 338,
+      "played_at": "2027-01-02T13:03:07.627Z"
+    },
+    {
+      "id": "s2wDgPRtj1Y",
+      "title": "Kabhi Usey Noor Noor Kehta Hoon (Trending Version)",
+      "artist": "Diljit Dosanjh, Shankar Ehsaan Loy, Gulzar",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/fQBCabMaxPLIf5UDsMWrkoOTMUWVnqEfZXqo-c_Ra5dkHX4iAO_TVrkzqLDmvV2lg3T3u14wcJhf4-X6aA=w1024-h1024-p-l90-rj",
+      "duration": 135,
+      "played_at": "2027-01-02T13:03:07.627Z"
+    },
+    {
+      "id": "U_nAFr9tLYg",
+      "title": "Dooron Dooron",
+      "artist": "Paresh Pahuja, Shiv Tandan, Meghdeep Bose",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/yAAM510q0Zh1GZ9lOCxGhA8OKVB3egQtPt-Nlh8jKRPaTLgPjuvS-5egEfOdmQBstNEcp_JjXMYkr1U=w1024-h1024-p-l90-rj",
+      "duration": 216,
+      "played_at": "2027-01-02T13:03:07.627Z"
+    },
+    {
+      "id": "jcAn44985E0",
+      "title": "Ye Tune Kya Kiya",
+      "artist": "Pritam, Javed Bashir, Rajat Arora",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/R_QicRMB-xkzL9da-ECxhlQISUiLkaWYKbBZPzm-wk7tkRtEw3PDFYqd2aUWjlpT1YWvVFPJ17NBhjWE=w1024-h1024-p-l90-rj",
+      "duration": 315,
+      "played_at": "2027-01-02T13:03:07.627Z"
+    },
+    {
+      "id": "Gs08q9Gb19A",
+      "title": "Zaroor",
+      "artist": "Aparshakti Khurana, Savi Kahlon",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/QFG49_UqHcAAf0jzJ9XHlyRw2-5nu8N496wTrDpYfZrY9dirQ6P8Ntc6eUSVJLoKDMrH93UrBPR5JNT8zw=w1024-h1024-p-l90-rj",
+      "duration": 176,
+      "played_at": "2027-01-02T13:03:07.627Z"
+    },
+    {
+      "id": "TsCCCOlo-aI",
+      "title": "Tere Bina Na Guzara E",
+      "artist": "Josh Brar",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/RjjrZBf898wUvc8SCwUzVO-DYuegWxlTvKaTIyRQugjGXLkD4ZM1iOyxgqZMrGvptcQfmjNeG6lwrmXUhw=w1024-h1024-p-l90-rj",
+      "duration": 221,
+      "played_at": "2027-01-02T13:03:07.627Z"
     }
   ]
 }
