@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "d1afca039c66e524",
-  "updated_at": "2027-01-02T02:27:15.091Z",
+  "updated_at": "2027-01-02T02:28:58.711Z",
   "songs": [
+    {
+      "id": "6Vj-rz63",
+      "title": "Mahishasura Mardini Stotram",
+      "artist": "Rita Thyagarajan, Om Voices",
+      "album": "Devi Maha Stotras",
+      "album_art": "https://c.saavncdn.com/536/Devi-Maha-Stotras-Telugu-2018-20181022-150x150.jpg",
+      "duration": 746,
+      "played_at": "2027-01-02T07:58:57.982785"
+    },
     {
       "id": "dHPmZG1J",
       "title": "Mahishasura Mardini (Ayi Giri Nandini)",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/3RKc88IDErLyX7I-lYWS7JQWqxux1HqixwHjAZzZZYfikblZE_-Uob6RWeB0sSAnBtJps3VzOTV5Kzu_=w544-h544-l90-rj",
       "duration": 198,
       "played_at": "2026-12-31T13:20:38.801590"
-    },
-    {
-      "id": "3ZhGgyL7rtc",
-      "title": "Long Way From Home",
-      "artist": "MC SQUARE, Radhika Bhide, Wicked Sunny, Cyril",
-      "album": "MC SQUARE, Radhika Bhide, Wicked Sunny, Cyril",
-      "album_art": "https://yt3.googleusercontent.com/UnmJkHdBIMdX3OLmF5b6XeHrbS9y0LiDk4RlTFpMWnpjxcTnbCx721ODZ528Z2FDIWVcw9cT6DYLmt4=w544-h544-l90-rj",
-      "duration": 259,
-      "played_at": "2026-12-31T13:16:19.921183"
     }
   ]
 }
