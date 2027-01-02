@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "d1afca039c66e524",
-  "updated_at": "2027-01-02T02:23:07.964Z",
+  "updated_at": "2027-01-02T02:26:59.129Z",
   "songs": [
+    {
+      "id": "z5zaZgbuaR8",
+      "title": "Shree Hari Stotram",
+      "artist": "G. Gayathri Devi, Saindhavi, Priya, R. Shruti",
+      "album": "",
+      "album_art": "https://yt3.googleusercontent.com/ErgGSU9aERIAsD3_E8Qlefn02tyGjGqyWMuPAMNz62BqNywddwOVptbjOdYRAPPBus8R28kMsDbRWmxR=w1024-h1024-p-l90-rj",
+      "duration": 279,
+      "played_at": "2027-01-02T07:56:56.049960"
+    },
     {
       "id": "-Ibv-TsT",
       "title": "Mahishasura Mardini Stotram",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/-uj9zg2v_2aqLB6ym1wmHjEWKT4-FIatr6bceuExDuoA99gTJq0EIkKZA1mngxYGpC9Sp0UrsAy1qSwt=w544-h544-l90-rj",
       "duration": 279,
       "played_at": "2026-12-31T11:16:01.196087"
-    },
-    {
-      "id": "aH0FWovgQog",
-      "title": "Zeher",
-      "artist": "Praagya, Jvstsayin",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/At99CD0KSvKyYcY-29vCgbPa9sAxd48GBpdX_nAaGpv-U4zVKNIE2TTwT4CNZSA8YFuRgLLOqlk9i1A=w1024-h1024-p-l90-rj",
-      "duration": 187,
-      "played_at": "2026-12-31T11:09:24.763923"
     }
   ]
 }
