@@ -1,8 +1,17 @@
 {
   "v": 1,
   "user_hash": "d1afca039c66e524",
-  "updated_at": "2027-01-02T01:56:42.943Z",
+  "updated_at": "2027-01-02T02:09:27.566Z",
   "songs": [
+    {
+      "id": "Dlj25bU6",
+      "title": "Shendur Laal Chadhayo (Aarti)",
+      "artist": "Ravindra Sathe",
+      "album": "Vaastav: The Reality",
+      "album_art": "https://c.saavncdn.com/691/Vaastav-The-Reality-Hindi-1999-20221206202815-150x150.webp",
+      "duration": 193,
+      "played_at": "2027-01-02T07:39:26.840099"
+    },
     {
       "id": "WF180CSZ",
       "title": "Bhajan Jamming - Shri Krishna Govind Hare Murari(Remix By Kedrock)",
@@ -443,15 +452,6 @@
       "album_art": "https://yt3.googleusercontent.com/v3stDwVzFWljC-e1k_-itAewn11c7rlGfaPXhD_Ci37ul7ARaqSKSZpm-7GRO_ZKk1CV1-NlVzOJhWk=w1024-h1024-p-l90-rj",
       "duration": 162,
       "played_at": "2026-12-31T11:09:24.763940"
-    },
-    {
-      "id": "OwLThk-qBzA",
-      "title": "Shri Raghuvar Komal Kamal Nayan Ko Pehnao Jaimala",
-      "artist": "Indresh Upadhyay, Siddharth Amit Bhavsar, Ravindra Jain",
-      "album": "",
-      "album_art": "https://yt3.googleusercontent.com/zm1r8A6SDaWohaLBMce3emuXAEg53W80V6BKPBH-J3wRhg1gznlRt6ghfD_ykR4YRDDek1rz8fczY9R1=w1024-h1024-p-l90-rj",
-      "duration": 297,
-      "played_at": "2026-12-31T11:09:24.763946"
     }
   ]
 }
